@@ -3,121 +3,135 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ETS2LA\n"
 "POT-Creation-Date: 2026-11-26 19:49:21+0200\n"
-"PO-Revision-Date: 2026-11-26 19:49:22+0200\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-11-30 06:54+0000\n"
+"Last-Translator: Volodymyr Ivanikiv <VeysiFed@ets2la.com>\n"
+"Language-Team: Ukrainian <http://weblate.ets2la.com/projects/ets2la/ets2la/"
+"uk/>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: GetText.NET Extractor\n"
+"X-Generator: Weblate 5.14.3\n"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:139
 msgid ""
 "This setting drops redundant information while maintaining most detail "
 "objects (such as signs). Includes all hidden and AI only roads."
 msgstr ""
+"Цей параметр видаляє зайву інформацію, зберігаючи при цьому більшість "
+"детальних об’єктів (наприклад - дорожні знаки). Включає всі приховані дороги "
+"та дороги, доступні лише для штучного інтелекту."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:186
 msgid "Unknown Control ID"
-msgstr ""
+msgstr "Невідомий ідентифікатор керування"
 
 #: ../../../ETS2LA.UI/Pages/Help/ContactUs.razor:12
 msgid "Sorry"
-msgstr ""
+msgstr "Пробачте"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:322
 msgid "Stay on Top"
-msgstr ""
+msgstr "Будьте в курсі новин"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:34
 msgid "Display"
-msgstr ""
+msgstr "Дисплей"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:321
 msgid "Go to Account Settings"
-msgstr ""
+msgstr "Перейти до налаштувань облікового запису"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:63
 msgid "Overlay Interaction"
-msgstr ""
+msgstr "Взаємодія з оверлеєм"
 
 #: ../../../ETS2LA.Game/Installation.cs:458
 msgid "SDK Installation Failed"
-msgstr ""
+msgstr "Не вдалось встановити SDK"
 
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:592
 #, csharp-format
 msgid "Failed to open joystick {0}."
-msgstr ""
+msgstr "Не вдалося відкрити джойстик {0}."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Telemetry.razor:24
 msgid "Anonymous Telemetry"
-msgstr ""
+msgstr "Анонімна телеметрія"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:323
 msgid ""
 "Keep the ETS2LA window on top of other windows. If you want to use the "
 "visualization on a single monitor setup, this is recommended."
 msgstr ""
+"Переконайтесь, щоб вікно ETS2LA залишалося поверх інших вікон. Це "
+"рекомендується, якщо ви хочете використовувати візуалізацію в конфігурації з "
+"одним монітором."
 
 #: ../../../ETS2LA.Audio/AudioHandler.cs:163
 #, csharp-format
 msgid "Legacy audio path detected: {0}"
-msgstr ""
+msgstr "Виявлено застарілий аудіоканал: {0}"
 
 #: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:186
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:165
 #, csharp-format
 msgid "Control with ID '{0}' not found for updating bindings."
 msgstr ""
+"Не знайдено елемента управління з ідентифікатором «{0}» для оновлення прив’"
+"язаних клавіш."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:347
 msgid "Monitor"
-msgstr ""
+msgstr "Монітор"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:92
 msgid ""
 "Force ETS2LA to load the map on game startup. This can resolve issues where "
 "your game.log.txt is not where ETS2LA expects it."
 msgstr ""
+"Змусити ETS2LA завантажувати карту під час запуску гри. Це може вирішити "
+"проблеми, пов’язані з тим, що файл game.log.txt знаходиться не в тому місці, "
+"де його очікує ETS2LA."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:62
 msgid "Gates"
-msgstr ""
+msgstr "Ворота"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:41
 msgid "Game SDK"
-msgstr ""
+msgstr "SDK гри"
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:435
 msgid "Send log"
-msgstr ""
+msgstr "Надіслати журнал"
 
 #: ../../../ETS2LA.Game/Installation.cs:298
 #, csharp-format
 msgid "Parsing installation at '{0}' (version: {1})"
-msgstr ""
+msgstr "Аналіз установки за адресою «{0}» (версія: {1})"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:144
 msgid ""
 "When changing the speed, snap to the nearest 10. i.e. 37 -> 39 -> 40 -> 42..."
 msgstr ""
+"Змінюючи швидкість, округлюйте її до найближчої 10, тобто 37 → 39 → 40 → "
+"42..."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:246
 msgid "Register"
-msgstr ""
+msgstr "Зареєструватися"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Backup.razor:46
 msgid "Backup Now"
-msgstr ""
+msgstr "Створити резервну копію зараз"
 
 #: ../../../ETS2LA.State/Units.cs:287
 #: ../../../ETS2LA.State/Units.cs:291
 msgid "kg"
-msgstr ""
+msgstr "кг"
 
 #: ../../../ETS2LA.Controls/Defaults.cs:22
 msgid ""
@@ -125,19 +139,24 @@ msgid ""
 "assist are off, this key acts like SET. Meaning it will set the current speed to "
 "speedlimit."
 msgstr ""
+"Зменшує поточну задану швидкість на один крок. Якщо функції регулювання "
+"швидкості та допомоги в утриманні смуги руху вимкнені, ця клавіша працює як "
+"SET. Тобто вона встановить поточну швидкість на рівні обмеження швидкості."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Logs.razor:83
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:43
+#, fuzzy
 msgid "Logs"
-msgstr ""
+msgstr "Журнали"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:269
+#, fuzzy
 msgid "Become a GitHub Sponsor"
-msgstr ""
+msgstr "Станьте спонсором GitHub"
 
 #: ../../../ETS2LA.UI/Pages/Start.razor:17
 msgid "Game not found"
-msgstr ""
+msgstr "Гру не знайдено"
 
 #: ../../../ETS2LA.UI/Pages/Visualization.razor:56
 msgid "If you've not yet installed it, you can find it in the catalogue."
@@ -215,18 +234,19 @@ msgstr ""
 #, csharp-format
 msgid "found {0} road"
 msgid_plural "found {0} roads"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "знайдено {0} дорогу"
+msgstr[1] "знайдено {0} дороги"
+msgstr[2] "знайдено {0} доріг"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:164
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:169
 #, csharp-format
 msgid "Binding for control {0} ({1}) timed out."
-msgstr ""
+msgstr "Час очікування для прив’язки клавіші керування {0} ({1}) закінчився."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:158
 msgid "Remove Account"
-msgstr ""
+msgstr "Видалити обліковий запис"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:138
 #, csharp-format
@@ -3190,9 +3210,9 @@ msgstr ""
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:299
 msgid "Show Plugin Updates"
-msgstr ""
+msgstr "Показати оновлення плагіна"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:214
-#, csharp-format
+#, csharp-format, fuzzy
 msgid "Not all dependencies for plugin {0} are installed."
-msgstr ""
+msgstr "Не всі залежності для плагіна {0} встановлено."
