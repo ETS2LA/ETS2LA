@@ -1,5 +1,5 @@
-### ETS2LA C# 2026.11.5309
-- `translation` Update translations for *Polish*, *Chinese (Traditional)*, *Spanish*, *Thai*, *Lithuanian* and *Russian*.
+### ETS2LA C# 2026.12.5316
+- `translation` Update translations for *Slovak*, *Chinese (Simplified)*, *Polish* and *Ukrainian*.
 
 #### Thank you to today's sponsor... You!
 Development is possible thanks to our [sponsors](https://github.com/sponsors/Tumppi066). Please consider supporting if you like the project and have the means to do so.
