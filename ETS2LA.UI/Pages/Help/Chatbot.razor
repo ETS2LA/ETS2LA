@@ -40,6 +40,7 @@
     private string? ViewedLog;
     private string Draft = string.Empty;
     private string Status = string.Empty;
+    private string Summary = string.Empty;
     private string Error = string.Empty;
     private bool RegionBlocked;
     private void OpenRegions() { if (RegionBlocked) UserInterfaceUtils.OpenUrl("https://mandarinbot.lun011666.com/regions"); }
@@ -115,6 +116,7 @@
         Error = string.Empty;
         RegionBlocked = false;
         Status = _("Thinking...");
+        Summary = string.Empty;
 
         IsSending = true;
         Messages.Add(new ChatMessage("user", message) { Log = diagnostics });
@@ -216,6 +218,7 @@
             if (string.Equals(type, "status", StringComparison.OrdinalIgnoreCase))
             {
                 Status = DescribeStatus(root);
+                Summary = GetString(root, "summary") ?? string.Empty;
             }
             else if (string.Equals(type, "done", StringComparison.OrdinalIgnoreCase))
             {
@@ -276,11 +279,9 @@
 
     private static string DescribeStatus(JsonElement root)
     {
-        var phase = GetString(root, "phase") ?? "progress";
-        var tool = GetString(root, "tool");
+        var details = GetString(root, "phase") ?? "progress";
         var model = GetString(root, "model");
         var language = GetString(root, "language");
-        var details = tool != null ? $"Using tool: {tool}" : phase;
         if (model != null)
             details += $" ({model})";
         if (language != null)
@@ -397,7 +398,7 @@
             }
             @if (IsSending)
             {
-                <p class="description">@Status - @FormatElapsed()</p>
+                <p class="description">@(string.IsNullOrEmpty(Summary) ? Status : Summary) - @FormatElapsed()</p>
             }
             @if (!string.IsNullOrEmpty(Error))
             {
