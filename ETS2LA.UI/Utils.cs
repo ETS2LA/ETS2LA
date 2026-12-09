@@ -67,8 +67,15 @@ public static class UserInterfaceUtils
         #endif
     }
 
+    public static bool? RestartAsked;
+
     public static void AskForRestart(string title, string message)
     {
+        if (RestartAsked != null)
+        {
+            RestartAsked = true;
+            return;
+        }
         if(UserInterface.Current.Window.ShowMessageOnTop(
             _("Restart Required"), 
             _("Changing this option requires a restart of ETS2LA to take effect. Restart now?"), 
