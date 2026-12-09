@@ -287,6 +287,8 @@
         OverlaySettingsHandler.Current.Save();
 
         FontSizeHasChanged = true;
+        if (UserInterfaceUtils.RestartAsked != null)
+            UserInterfaceUtils.RestartAsked = true;
         InvokeAsync(StateHasChanged);
     }
 

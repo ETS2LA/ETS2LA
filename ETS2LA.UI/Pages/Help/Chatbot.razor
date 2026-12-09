@@ -9,6 +9,8 @@
 @using System.Diagnostics
 @using System.Text
 @using System.Text.Json
+@using System.Text.Json.Serialization
+@using System.Reflection
 @using ETS2LA.UI.Shared.Components
 @using Markdig
 @using ETS2LA.Logging
@@ -43,6 +45,7 @@
     private string Summary = string.Empty;
     private string Error = string.Empty;
     private bool RegionBlocked;
+    private List<SettingPage>? settingPages = Messages.Any(message => message.Changes.Count > 0) ? FindSettingPages() : null;
     private void OpenRegions() { if (RegionBlocked) UserInterfaceUtils.OpenUrl("https://mandarinbot.lun011666.com/regions"); }
     private static bool IsSending;
 
@@ -58,6 +61,12 @@
         await JS.InvokeVoidAsync("chatInput.attach", inputElement, selfReference);
     }
 
+    protected override void OnAfterRender(bool firstRender)
+    {
+        if (firstRender && settingPages != null)
+            StateHasChanged();
+    }
+
     public void Dispose()
     {
         selfReference?.Dispose();
@@ -70,7 +79,7 @@
         await InvokeAsync(StateHasChanged);
     }
 
-    private object GetStateInfo()
+    private object GetStateInfo(string settingAccess = "ask")
     {
         var state = new
         {
@@ -93,6 +102,10 @@
                     installed = g.IsSDKInstalled(g.Version),
                     version = g.Version
                 }).ToArray(),
+            setting_access = settingAccess,
+            settings = settingAccess == "write" ? Settings().ToArray() : null,
+            setting_history = settingAccess != "write" ? null : Messages.LastOrDefault(message => message.Changes.Count > 0)?.Changes
+                .Select(change => new { id = change.Before.Id, name = change.Before.Name, unit = change.Before.Unit, before = change.Before.Value, after = change.After.Value }),
             comment_from_client = "This ETS2LA client cannot send images, videos or other media. The user can only answer in text."
         };
 
@@ -100,7 +113,7 @@
     }
 
     private Task SendMessage() => SendRequest(Draft.Trim());
-    private async Task SendRequest(string message, string diagnostics = "")
+    private async Task SendRequest(string message, string diagnostics = "", string settingAccess = "ask")
     {
         if (string.IsNullOrEmpty(message) || IsSending)
             return;
@@ -127,6 +140,12 @@
 
         try
         {
+            if (settingAccess == "write")
+            {
+                settingPages = FindSettingPages();
+                await Task.Yield();
+            }
+
             using var client = new HttpClient { Timeout = Timeout.InfiniteTimeSpan };
             using var request = new HttpRequestMessage(HttpMethod.Post, Endpoint);
             request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", CurrentUser.JwtToken);
@@ -138,7 +157,7 @@
                     .Take(Messages.Count - 2)
                     .Select(item => new { role = item.Role, text = item.Text })
                     .ToArray(),
-                state = GetStateInfo(),
+                state = GetStateInfo(settingAccess),
                 stream = true
             });
 
@@ -153,6 +172,8 @@
             await ReadEvents(response, assistant, requestCancellation.Token);
             if (RegionBlocked)
                 throw new InvalidOperationException(_("This service is not available in your region. <span class=\"hover:underline hover:cursor-pointer\">Click here to see supported regions.</span>"));
+            if (settingAccess == "write" && assistant.SettingChanges is { } changes)
+                assistant.Changes = await ApplySettings(changes);
             Status = string.Empty;
         }
         catch (OperationCanceledException) when (requestCancellation?.IsCancellationRequested == true)
@@ -166,11 +187,93 @@
         }
         finally
         {
+            UserInterfaceUtils.RestartAsked = null;
             requestCancellation?.Dispose();
             requestCancellation = null;
             IsSending = false;
         }
     }
+
+    private Task Authorize(string settingAccess)
+    {
+        var request = Messages[^2];
+        Messages.RemoveRange(Messages.Count - 2, 2);
+        return SendRequest(request.Text, request.Log, settingAccess);
+    }
+
+    private static readonly string[] SettingRoutes = ["/settings/assists", "/settings/data", "/settings/display", "/settings/audio", "/settings/experiments", "/settings/telemetry"];
+
+    private static List<SettingPage> FindSettingPages() =>
+        PluginBackend.Current.PluginHandler.PluginAssemblies.Append(typeof(App).Assembly)
+            .SelectMany(assembly => assembly.ExportedTypes)
+            .SelectMany(type => type.GetCustomAttributes<RouteAttribute>().Select(route => new SettingPage(route.Template, type)))
+            .Where(page => page.Route.StartsWith("/plugins/adjustments/") || SettingRoutes.Contains(page.Route))
+            .ToList();
+
+    private IEnumerable<Setting> Settings() => settingPages!.SelectMany(page => page.Controls.Select((control, index) =>
+    {
+        var id = $"{page.Route}#{index}";
+        Setting Choice(string title, string description, IReadOnlyList<string> options, int selected, EventCallback<int> changed, EventCallback<int> onSelect) =>
+            new(id, title, description, options.ElementAtOrDefault(selected) ?? "", control, async value =>
+            {
+                var chosen = options.ToList().IndexOf(value.GetString()!);
+                if (chosen < 0)
+                    return;
+                await changed.InvokeAsync(chosen);
+                await onSelect.InvokeAsync(chosen);
+            }, Choices: options.ToArray());
+
+        return control switch
+        {
+            Slider { Disabled: false } slider => new Setting(id, slider.Title, slider.Description, slider.Value, control, async value =>
+            {
+                var number = Math.Clamp(value.GetSingle(), slider.Min, slider.Max);
+                await slider.ValueChanged.InvokeAsync(number);
+                await slider.ValueSubmitted.InvokeAsync(number);
+            }, slider.Suffix, slider.Min, slider.Max, slider.Step),
+            Shared.Components.Switch toggle => new Setting(id, toggle.Title, toggle.Description, toggle.Value, control, async value =>
+            {
+                await toggle.ValueChanged.InvokeAsync(value.GetBoolean());
+                await toggle.OnToggle.InvokeAsync(value.GetBoolean());
+            }),
+            Dropdown { Disabled: false, Multiple: true } dropdown => new Setting(id, dropdown.Title, dropdown.Description,
+                dropdown.SelectedIndices.Select(selected => dropdown.Options[selected]).ToArray(), control, async value =>
+                {
+                    var chosen = value.EnumerateArray().Select(item => dropdown.Options.ToList().IndexOf(item.GetString()!)).Where(item => item >= 0).ToArray();
+                    await dropdown.SelectedIndicesChanged.InvokeAsync(chosen);
+                    await dropdown.OnMultiple.InvokeAsync(chosen);
+                }, Choices: dropdown.Options.ToArray()),
+            Dropdown { Disabled: false } dropdown => Choice(dropdown.Title, dropdown.Description, dropdown.Options, dropdown.SelectedIndex, dropdown.SelectedIndexChanged, dropdown.OnSelect),
+            Listbox { Disabled: false } listbox => Choice(listbox.Title, listbox.Description, listbox.Options, listbox.SelectedIndex, listbox.SelectedIndexChanged, listbox.OnSelect),
+            _ => null
+        };
+    }).OfType<Setting>());
+
+    private async Task<List<SettingChange>> ApplySettings(JsonElement changes)
+    {
+        var applied = new List<SettingChange>();
+        foreach (var change in changes.EnumerateArray())
+        {
+            var id = change.GetProperty("id").GetString();
+            var before = Settings().First(setting => setting.Id == id);
+            UserInterfaceUtils.RestartAsked = false;
+            await before.Write(change.GetProperty("value"));
+            var after = Settings().First(setting => setting.Id == id);
+            if (Text(after) != Text(before))
+                applied.Add(new(before, after, UserInterfaceUtils.RestartAsked == true));
+        }
+        return applied;
+    }
+
+    private static string Text(Setting setting) => setting.Value switch
+    {
+        bool on => on ? "ON" : "OFF",
+        float number => $"{number:0.##} {setting.Unit}".Trim(),
+        string[] chosen => string.Join(", ", chosen),
+        var value => value.ToString()!
+    };
+
+    private EventCallback<T> Relay<T>(EventCallback<T> callback) => EventCallback.Factory.Create<T>(this, value => callback.InvokeAsync(value));
 
     private async Task ReadEvents(HttpResponseMessage response, ChatMessage assistant, CancellationToken cancellationToken)
     {
@@ -227,6 +330,9 @@
                     return;
                 assistant.Text = text;
                 assistant.RequestLog = root.TryGetProperty("request_log", out var requestLog) && requestLog.ValueKind == JsonValueKind.True;
+                assistant.AskSettingAccess = GetString(root, "outcome") == "settings_access";
+                if (root.TryGetProperty("setting_changes", out var changes))
+                    assistant.SettingChanges = changes.Clone();
                 Status = string.Empty;
             }
             else if (string.Equals(type, "out_of_scope", StringComparison.OrdinalIgnoreCase))
@@ -349,8 +455,33 @@
         public string Role { get; } = role;
         public string Text { get; set; } = text;
         public bool RequestLog { get; set; }
+        public bool AskSettingAccess { get; set; }
+        public JsonElement? SettingChanges { get; set; }
+        public List<SettingChange> Changes { get; set; } = new();
         public string Log { get; init; } = string.Empty;
     }
+
+    private sealed record SettingPage(string Route, Type Type)
+    {
+        public List<ComponentBase> Controls { get; } = new();
+    }
+
+    private sealed record Setting(string Id, string Name, string Description, object Value, [property: JsonIgnore] ComponentBase Control, [property: JsonIgnore] Func<JsonElement, Task> Write,
+        string? Unit = null, float? Min = null, float? Max = null, float? Step = null, string[]? Choices = null);
+
+    private sealed record SettingChange(Setting Before, Setting After, bool Restart);
+}
+
+@if (settingPages != null)
+{
+    <div hidden>
+        @foreach (var page in settingPages)
+        {
+            <CascadingValue @key="page" Name="ChatbotControls" Value="page.Controls" IsFixed="true">
+                <DynamicComponent Type="page.Type" />
+            </CascadingValue>
+        }
+    </div>
 }
 
 <div class="flex h-full w-full flex-col gap-4 p-5 px-8">
@@ -368,9 +499,57 @@
             @foreach (var message in Messages)
             {
                 <div class="max-w-[85%] rounded-md p-3 @(message.Role == "user" ? "ml-auto bg-accent text-white" : "mr-auto bg-control-bg")">
-                    @if (message.Role == "assistant" && !string.IsNullOrWhiteSpace(message.Text))
+                    @if (message.Role == "assistant" && (!string.IsNullOrWhiteSpace(message.Text) || message.AskSettingAccess))
                     {
                         <div class="[&_p]:mb-2 [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 [&_code]:rounded-sm [&_code]:bg-bg-dark [&_code]:px-1 whitespace-normal [&_a]:text-text-accent">@((MarkupString)Markdown.ToHtml(message.Text, MarkdownPipeline))</div>
+                        @foreach (var change in message.Changes)
+                        {
+                            var now = Settings().FirstOrDefault(setting => setting.Id == change.Before.Id && setting.Name == change.Before.Name);
+                            <div class="mt-3 rounded-sm border border-bg-darker bg-control-bg-dark p-3">
+                                @switch (now?.Control)
+                                {
+                                    case Slider slider:
+                                        <Slider Title="@slider.Title" Description="@slider.Description" Suffix="@slider.Suffix" Min="slider.Min" Max="slider.Max" Step="slider.Step"
+                                                Value="slider.Value" ValueChanged="slider.ValueChanged" ValueSubmitted="Relay(slider.ValueSubmitted)" />
+                                        break;
+                                    case Shared.Components.Switch toggle:
+                                        <Switch Class="gap-8" Title="@toggle.Title" Description="@toggle.Description"
+                                                Value="toggle.Value" ValueChanged="toggle.ValueChanged" OnToggle="Relay(toggle.OnToggle)" />
+                                        break;
+                                    case Dropdown dropdown:
+                                        <Dropdown Class="gap-8" Title="@dropdown.Title" Description="@dropdown.Description" Options="dropdown.Options" Multiple="dropdown.Multiple"
+                                                  SelectedIndex="dropdown.SelectedIndex" SelectedIndexChanged="dropdown.SelectedIndexChanged" OnSelect="Relay(dropdown.OnSelect)"
+                                                  SelectedIndices="dropdown.SelectedIndices" SelectedIndicesChanged="dropdown.SelectedIndicesChanged" OnMultiple="Relay(dropdown.OnMultiple)" />
+                                        break;
+                                    case Listbox listbox:
+                                        <Listbox Class="gap-8" Title="@listbox.Title" Description="@listbox.Description" Options="listbox.Options"
+                                                 SelectedIndex="listbox.SelectedIndex" SelectedIndexChanged="listbox.SelectedIndexChanged" OnSelect="Relay(listbox.OnSelect)" />
+                                        break;
+                                    default:
+                                        <p>@change.Before.Name</p>
+                                        break;
+                                }
+                                <p class="description mt-1">@Text(change.Before) &rarr; @Text(now ?? change.After)</p>
+                                @if (change.Restart)
+                                {
+                                    <p class="text-warning mt-1">@_("Restart Required")</p>
+                                }
+                            </div>
+                        }
+                        @if (message.Changes.Any(change => change.Restart))
+                        {
+                            <button type="button" class="button button-accent w-full! mt-3" @onclick="UserInterfaceUtils.Restart">@_("Restart ETS2LA")</button>
+                        }
+                        @if (message.AskSettingAccess)
+                        {
+                            <div class="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-sm border border-bg-darker bg-control-bg-dark p-3">
+                                <p>@_("Allow the chatbot to change your settings for this request?")</p>
+                                <div class="flex gap-2">
+                                    <button type="button" class="button button-accent" disabled="@(IsSending || message != Messages.LastOrDefault())" @onclick="@(() => Authorize("write"))">@_("Allow")</button>
+                                    <button type="button" class="button" disabled="@(IsSending || message != Messages.LastOrDefault())" @onclick="@(() => Authorize("none"))">@_("Deny")</button>
+                                </div>
+                            </div>
+                        }
                         @if (message.RequestLog && message == Messages.LastOrDefault())
                         {
                             <button type="button" class="button mt-3"

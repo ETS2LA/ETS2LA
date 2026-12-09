@@ -45,6 +45,9 @@
     [Parameter]
     public string Class { get; set; } = string.Empty;
 
+    [CascadingParameter(Name = "ChatbotControls")]
+    public List<ComponentBase>? ChatbotControls { get; set; }
+
     private ElementReference sliderInput;
     private float? PreviewValue { get; set; }
     private double PreviewPosition { get; set; }
@@ -146,6 +149,7 @@
     protected override void OnInitialized()
     {
         base.OnInitialized();
+        ChatbotControls?.Add(this);
         if (HighlightValue.HasValue)
         {
             Task.Run(async () =>
