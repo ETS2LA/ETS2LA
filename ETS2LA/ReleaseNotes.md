@@ -1,7 +1,6 @@
-### ETS2LA C# 2026.12.5317
-- \`feature\` **Lun** - Chatbot can now change settings, and will display it's thinking status.
+### ETS2LA C# 2026.12.5322
+- `feature` **Lun** - Chatbot can now change settings, and will display it's thinking status.
 
-Then push with [release] in the commit name and it'll make a release <:Okay:1112057016471535696>
 #### Thank you to today's sponsor... You!
 Development is possible thanks to our [sponsors](https://github.com/sponsors/Tumppi066). Please consider supporting if you like the project and have the means to do so.
 
