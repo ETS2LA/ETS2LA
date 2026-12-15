@@ -1,10 +1,11 @@
 # Volodymyr Ivanikiv <VeysiFed@ets2la.com>, 2026.
+# Tema <tema@ets2la.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: ETS2LA\n"
 "POT-Creation-Date: 2026-11-26 19:49:21+0200\n"
-"PO-Revision-Date: 2026-11-30 06:54+0000\n"
-"Last-Translator: Volodymyr Ivanikiv <VeysiFed@ets2la.com>\n"
+"PO-Revision-Date: 2026-12-15 07:12+0000\n"
+"Last-Translator: Tema <tema@ets2la.com>\n"
 "Language-Team: Ukrainian <http://weblate.ets2la.com/projects/ets2la/ets2la/"
 "uk/>\n"
 "Language: uk\n"
@@ -160,68 +161,72 @@ msgstr "Гру не знайдено"
 
 #: ../../../ETS2LA.UI/Pages/Visualization.razor:56
 msgid "If you've not yet installed it, you can find it in the catalogue."
-msgstr ""
+msgstr "Якщо ви ще не встановили його, знайдете в каталозі."
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Catalogue.razor:175
 #, csharp-format
 msgid "Installed {0}"
-msgstr ""
+msgstr "Встановлено {0}"
 
 #: ../../../ETS2LA.Game/Installation.cs:265
 #, csharp-format
 msgid "Error loading map data from '{0}': {1}"
-msgstr ""
+msgstr "Помилка завантаження даних карти з '{0}': {1}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:53
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:13
 msgid "Medium"
-msgstr ""
+msgstr "Середній"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:202
 msgid "Maximum Speed"
-msgstr ""
+msgstr "Максимальна швидкість"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:60
 msgid ""
 "Your username may only contain letters, numbers, underscores, hyphens and "
 "periods, and must start and end with a letter or number."
 msgstr ""
+"Ім'я користувача може містити лише літери, цифри, підкреслення, дефіси та "
+"крапки і має починатися й закінчуватися літерою або цифрою."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:403
 msgid ""
 "When the game reports itself being paused, ETS2LA won't render AR elements."
 msgstr ""
+"Коли гра повідомляє, що вона призупинена, ETS2LA не відображатиме "
+"AR-елементи."
 
 #: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:104
 #, csharp-format
 msgid "Connected joystick: [bold]{0}[/] [gray italic]({1})[/]"
-msgstr ""
+msgstr "Підключено джойстик: [bold]{0}[/] [gray italic]({1})[/]"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:212
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:215
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:240
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:243
 msgid "Username"
-msgstr ""
+msgstr "Ім'я користувача"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:205
 #, csharp-format
 msgid "Starting binding for control {0} ({1})"
-msgstr ""
+msgstr "Початок прив'язки для керування {0} ({1})"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:387
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:426
 #, csharp-format
 msgid "Failed to enable dependency: {0}"
-msgstr ""
+msgstr "Не вдалося увімкнути залежність: {0}"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:70
 msgid "Main"
-msgstr ""
+msgstr "Головна"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:303
 msgid "Only Show Official News"
-msgstr ""
+msgstr "Показувати лише офіційні новини"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:180
 #, csharp-format
@@ -229,6 +234,8 @@ msgid ""
 "Version {0} of plugin with ID {1} is not compatible with the current "
 "application version or operating system."
 msgstr ""
+"Версія {0} плагіна з ID {1} не сумісна з поточною версією програми або "
+"операційною системою."
 
 #: ../../../ETS2LA.Game/Installation.cs:337
 #, csharp-format
@@ -253,55 +260,60 @@ msgstr "Видалити обліковий запис"
 msgid ""
 "Library plugin with ID [gray]{0}[/] is already loaded, skipping duplicate."
 msgstr ""
+"Плагін бібліотеки з ID [gray]{0}[/] уже завантажено, дублікат пропущено."
 
 #: ../../../ETS2LA.Game/Output/Output.cs:102
 msgid "Successfully opened memory for output."
-msgstr ""
+msgstr "Успішно відкрито пам'ять для виводу."
 
 #: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:71
 msgid "Dashboard"
-msgstr ""
+msgstr "Панель приладів"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:158
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:86
 msgid "Update Available"
-msgstr ""
+msgstr "Доступне оновлення"
 
 #: ../../../ETS2LA.Game/SDK/Navigation.cs:92
 msgid "Error in navigation update loop."
-msgstr ""
+msgstr "Помилка в циклі оновлення навігації."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:145
 msgid ""
 "Warning: Your system has less than 16GB of RAM. You can only select up to "
 "Medium."
 msgstr ""
+"Попередження: у вашій системі менше 16 ГБ ОЗП. Ви можете вибрати щонайбільше "
+"Середній рівень."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:314
 msgid "Window Zoom"
-msgstr ""
+msgstr "Масштаб вікна"
 
 #: ../../../ETS2LA.Overlay/Window/Console.cs:53
 msgid "Show More Logs"
-msgstr ""
+msgstr "Показати більше журналів"
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:100
 msgid ""
 "Cracked games or demos will block our SDK from loading. They do not work, and "
 "we don't intend to fix this."
 msgstr ""
+"Зламані ігри або демоверсії блокують завантаження нашого SDK. Вони не "
+"працюють, і ми не збираємося це виправляти."
 
 #: ../../../ETS2LA.UI/Pages/Help/ContactUs.razor:19
 msgid "Contact us on Discord"
-msgstr ""
+msgstr "Зв'язатися з нами в Discord"
 
 #: ../../../ETS2LA.State/Units.cs:254
 msgid "km/h"
-msgstr ""
+msgstr "км/год"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:159
 msgid "Overlay is disabled in settings, skipping initialization."
-msgstr ""
+msgstr "Оверлей вимкнено в налаштуваннях, ініціалізацію пропущено."
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/OverlayStep.razor:23
 msgid ""
@@ -309,29 +321,34 @@ msgid ""
 "these overlay elements using <span class=\"text-text-accent font-bold\">Overlay "
 "Interaction</span>. Try it!"
 msgstr ""
+"ETS2LA відображатиме інформацію поверх гри. Ви можете взаємодіяти з цими "
+"елементами оверлея за допомогою <span class=\"text-text-accent font-bold\""
+">Взаємодії з оверлеєм</span>. Спробуйте!"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/WelcomeStep.razor:78
 msgid "If you can't interact with the Window, press CTRL+R."
-msgstr ""
+msgstr "Якщо ви не можете взаємодіяти з вікном, натисніть CTRL+R."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:136
 msgid "The step size for changing the cruise control speed."
-msgstr ""
+msgstr "Крок зміни швидкості круїз-контролю."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:45
 msgid "Please enter a username."
-msgstr ""
+msgstr "Будь ласка, введіть ім'я користувача."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:50
 #, csharp-format
 msgid "Your username must be at least {0} characters long."
-msgstr ""
+msgstr "Ім'я користувача має бути не коротшим за {0} символів."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:342
 msgid ""
 "Allow ETS2LA's overlay to run on Wayland. Wayland might cause compatibility "
 "issues, however you might want to try to enable this option."
 msgstr ""
+"Дозволити оверлею ETS2LA працювати у Wayland. Wayland може спричиняти "
+"проблеми з сумісністю, але ви можете спробувати увімкнути цю опцію."
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:311
 #: ../../../ETS2LA.UI/Pages/Home.razor:322
@@ -342,47 +359,52 @@ msgstr ""
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:189
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:194
 msgid "Press anywhere outside the dialog to close it."
-msgstr ""
+msgstr "Натисніть будь-де поза діалогом, щоб закрити його."
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/WelcomeStep.razor:56
 msgid "Welcome to ETS2LA!"
-msgstr ""
+msgstr "Ласкаво просимо до ETS2LA!"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:87
 msgid "Account Removal Failed"
-msgstr ""
+msgstr "Не вдалося видалити обліковий запис"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PluginStep.razor:51
 msgid ""
 "<span class=\"text-text-accent\"))>Success!</span> You can find more plugins "
 "in the catalogue later."
 msgstr ""
+"<span class=\"text-text-accent\"))>Успіх!</span> Більше плагінів ви зможете "
+"знайти в каталозі пізніше."
 
 #: ../../../ETS2LA.Game/Installation.cs:303
 msgid "Initializing..."
-msgstr ""
+msgstr "Ініціалізація..."
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/EnsureGameClosed.razor:48
 msgid ""
 "Please ensure <span class=\"text-text-accent font-bold\">ETS2 and ATS are "
 "closed</span>. You can start the game after completing the onboarding process."
 msgstr ""
+"Будь ласка, переконайтеся, що <span class=\"text-text-accent font-bold\""
+">ETS2 та ATS закриті</span>. Ви зможете запустити гру після завершення "
+"початкового налаштування."
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:454
 #: ../../../ETS2LA.Overlay/Overlay.cs:463
 #, csharp-format
 msgid "Error rendering window {0}: {1}"
-msgstr ""
+msgstr "Помилка відображення вікна {0}: {1}"
 
 #: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:317
 #, csharp-format
 msgid "Failed to refresh joysticks: {0}"
-msgstr ""
+msgstr "Не вдалося оновити список джойстиків: {0}"
 
 #: ../../../ETS2LA.Game/Installation.cs:181
 #, csharp-format
 msgid "Error loading '{0}': {1}"
-msgstr ""
+msgstr "Помилка завантаження '{0}': {1}"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/SDKStep.razor:13
 msgid ""
@@ -390,147 +412,156 @@ msgid ""
 "font-bold\">SDK</span> to get started. Please install the SDK for <span "
 "class=\"text-text-accent font-bold\">at least one game</span> to continue."
 msgstr ""
+"ETS2LA потребує встановлення <span class=\"text-text-accent font-bold\">SDK</"
+"span>, щоб почати роботу. Будь ласка, встановіть SDK <span class=\"text-text-"
+"accent font-bold\">хоча б для однієї гри</span>, щоб продовжити."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Experiments.razor:40
 msgid "Enable Memory Output for Pedals"
-msgstr ""
+msgstr "Увімкнути вивід пам'яті для педалей"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:290
 #, csharp-format
 msgid "Successfully updated plugin with ID {0}."
-msgstr ""
+msgstr "Плагін з ID {0} успішно оновлено."
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/FinishStep.razor:33
 msgid "Look in the top left corner."
-msgstr ""
+msgstr "Погляньте в лівий верхній кут."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:44
 msgid "Failed to log out. Please try again."
-msgstr ""
+msgstr "Не вдалося вийти. Спробуйте ще раз."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:182
 msgid "Update Information"
-msgstr ""
+msgstr "Інформація про оновлення"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:46
 msgid "Visual"
-msgstr ""
+msgstr "Візуалізація"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:40
 msgid "Additional"
-msgstr ""
+msgstr "Додатково"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PluginStep.razor:56
 msgid "Install Plugins"
-msgstr ""
+msgstr "Встановити плагіни"
 
 #: ../../../ETS2LA.Overlay/Window/Console.cs:57
 msgid "Show Fewer Logs"
-msgstr ""
+msgstr "Показати менше журналів"
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:146
 msgid "Your login token is invalid or expired."
-msgstr ""
+msgstr "Ваш токен входу недійсний або термін дії минув."
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/DisclaimerStep1.razor:21
 msgid "I won't leave ETS2LA unattended"
-msgstr ""
+msgstr "Я не залишу ETS2LA без нагляду"
 
 #: ../../../ETS2LA.Networking/Updates/Handler.cs:81
 #, csharp-format
 msgid "Error while downloading update: {0}"
-msgstr ""
+msgstr "Помилка під час завантаження оновлення: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:74
 msgid "Keyboard"
-msgstr ""
+msgstr "Клавіатура"
 
 #: ../../../ETS2LA.Game/Program.cs:174
 #, csharp-format
 msgid "No game executable found in '{0}', not adding it as an installation."
 msgstr ""
+"Виконуваного файлу гри не знайдено в '{0}', він не доданий як встановлення."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:44
 msgid "Chime"
-msgstr ""
+msgstr "Дзвоник"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:667
 msgid "Failed to create GLFW window"
-msgstr ""
+msgstr "Не вдалося створити вікно GLFW"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:15
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:23
 msgid "Fast"
-msgstr ""
+msgstr "Швидко"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:191
 msgid "Install Update and Restart"
-msgstr ""
+msgstr "Встановити оновлення та перезапустити"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:152
 msgid "Curve Quality"
-msgstr ""
+msgstr "Якість кривих"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:150
 msgid ""
 "Adjust how ETS2LA will respond to necessary steering changes. This for "
 "example controls how quickly ETS2LA will lane-change."
 msgstr ""
+"Регулює, наскільки швидко ETS2LA реагуватиме на необхідні зміни керма. "
+"Наприклад, це визначає, як швидко ETS2LA змінюватиме смугу руху."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:54
 msgid "Logout Successful"
-msgstr ""
+msgstr "Вихід виконано успішно"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:338
 #, csharp-format
 msgid "Successfully uninstalled plugin with ID {0}."
-msgstr ""
+msgstr "Плагін з ID {0} успішно видалено."
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:180
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:119
 msgid "No Update Available"
-msgstr ""
+msgstr "Оновлень немає"
 
 #: ../../../ETS2LA.Game/Installation.cs:216
 msgid "Exclude Mod"
-msgstr ""
+msgstr "Виключити мод"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:354
 msgid "Performance Overlay"
-msgstr ""
+msgstr "Оверлей продуктивності"
 
 #: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:88
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:641
 #, csharp-format
 msgid "Disconnected joystick: [gray italic]({0})[/]"
-msgstr ""
+msgstr "Відключений джойстик: [gray italic]({0})[/]"
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Catalogue.razor:204
 #, csharp-format
 msgid "Update to {0}"
-msgstr ""
+msgstr "Оновити до {0}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:244
 #, csharp-format
 msgid ""
 "When receiving a speedlimit of {0} {1}, we will set the speed to {2} {3}."
 msgstr ""
+"При отриманні обмеження швидкості {0} {1} ми встановимо швидкість {2} {3}."
 
 #: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:201
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:180
 #, csharp-format
 msgid "Control with ID '{0}' not found for updating axis behavior."
-msgstr ""
+msgstr "Не знайдено керування з ID '{0}' для оновлення поведінки осі."
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:47
 msgid "Networking"
-msgstr ""
+msgstr "Мережа"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:53
 msgid ""
 "By clicking <span class=\"font-bold\">Continue</span>, you agree to the "
 "transfer of your possible account information to an international recipient."
 msgstr ""
+"Натискаючи <span class=\"font-bold\">Продовжити</span>, ви погоджуєтесь на "
+"передачу можливої інформації про обліковий запис міжнародному одержувачу."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:157
 #, csharp-format
@@ -538,151 +569,169 @@ msgid ""
 "Press a button or move an axis on your input device to bind it to this "
 "control. This will time out in {0} seconds."
 msgstr ""
+"Натисніть кнопку або перемістіть вісь на вашому пристрої введення, щоб "
+"прив'язати його до цього керування. Час очікування: {0} секунд."
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Manager.razor:185
 msgid "Enable All"
-msgstr ""
+msgstr "Увімкнути всі"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:29
 msgid "Data Parsing"
-msgstr ""
+msgstr "Аналіз даних"
 
 #: ../../../ETS2LA.UI/Pages/Error.razor:21
 msgid ""
 "Service unavailable. The server is currently unable to handle the request due "
 "to temporary overloading or maintenance."
 msgstr ""
+"Сервіс недоступний. Сервер зараз не може обробити запит через тимчасове "
+"перевантаження або технічне обслуговування."
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Manager.razor:222
 msgid "Enabled"
-msgstr ""
+msgstr "Увімкнено"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:177
 msgid ""
 "How early ETS2LA will attempt to respond to possible collisions. Turning this "
 "to off will disable collision avoidance regardless of your enabled plugins."
 msgstr ""
+"Наскільки завчасно ETS2LA намагатиметься реагувати на можливі зіткнення. "
+"Вимкнення цієї опції вимкне уникнення зіткнень незалежно від увімкнених "
+"плагінів."
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:39
 msgid "The selected file does not exist."
-msgstr ""
+msgstr "Вибраний файл не існує."
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/ControlsStep.razor:42
 #, csharp-format
 msgid "Assists Enabled: <span class=\"text-text-accent font-bold\">{0}</span>"
 msgstr ""
+"Увімкнені помічники: <span class=\"text-text-accent font-bold\">{0}</span>"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:304
 msgid ""
 "Only show news articles from official sources, such as the ETS2LA team or "
 "it's developers."
 msgstr ""
+"Показувати лише новини з офіційних джерел, таких як команда ETS2LA або її "
+"розробники."
 
 #: ../../../ETS2LA.Game/Output/Output.cs:103
 msgid ""
 "Memory not available for output, please ensure the game is running and "
 "reinstall the SDK if necessary."
 msgstr ""
+"Пам'ять недоступна для виводу. Переконайтеся, що гра запущена, і за потреби "
+"перевстановіть SDK."
 
 #: ../../../ETS2LA.State/Program.cs:259
 msgid "All driving assists have been disabled."
-msgstr ""
+msgstr "Усі помічники водіння вимкнено."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:99
 msgid "Translating release notes..."
-msgstr ""
+msgstr "Переклад приміток до випуску..."
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:365
 msgid ""
 "This chatbot is provided for free by <span "
 "class=\"text-text-l\">Lun011666</span>.<br/>For the sake of the community, we ask you not to abuse access."
 msgstr ""
+"Цей чат-бот надається безкоштовно завдяки <span class=\"text-text-l\""
+">Lun011666</span>.<br/>Заради спільноти просимо вас не зловживати доступом."
 
 #: ../../../ETS2LA.Game/Program.cs:222
 #: ../../../ETS2LA.Game/Program.cs:252
 #, csharp-format
 msgid "Failed to read version from '{0}': {1}"
-msgstr ""
+msgstr "Не вдалося прочитати версію з '{0}': {1}"
 
 #: ../../../ETS2LA.UI/IPC.cs:56
 msgid "Are you sure?"
-msgstr ""
+msgstr "Ви впевнені?"
 
 #: ../../../ETS2LA.Game/Installation.cs:225
 #, csharp-format
 msgid "Mod '{0}' has been excluded from future parsing."
-msgstr ""
+msgstr "Мод '{0}' виключено з подальшого аналізу."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:101
 #, csharp-format
 msgid "You have successfully logged in as {0}."
-msgstr ""
+msgstr "Ви успішно увійшли як {0}."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:392
 msgid "Render AR Elements"
-msgstr ""
+msgstr "Відображати AR-елементи"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:186
 msgid "Unchanged / Unavailable"
-msgstr ""
+msgstr "Без змін / Недоступно"
 
 #: ../../../ETS2LA.Controls/Defaults.cs:42
 msgid ""
 "This key is used to select in UI menus. It also acts as the approval key for "
 "any notifications."
 msgstr ""
+"Ця клавіша використовується для вибору в меню інтерфейсу. Також вона є "
+"клавішею підтвердження для будь-яких повідомлень."
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:207
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:483
 #, csharp-format
 msgid "LoaderException: {0}"
-msgstr ""
+msgstr "LoaderException: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:97
 msgid "Data Fidelity"
-msgstr ""
+msgstr "Точність даних"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:277
 #, csharp-format
 msgid "Failed to uninstall current version of plugin with ID {0}."
-msgstr ""
+msgstr "Не вдалося видалити поточну версію плагіна з ID {0}."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:52
 msgid "Error retrieving monitor names"
-msgstr ""
+msgstr "Помилка отримання назв моніторів"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:52
 msgid "Early"
-msgstr ""
+msgstr "Рано"
 
 #: ../../../ETS2LA.UI/Pages/Error.razor:20
 msgid ""
 "Bad gateway. The server, while acting as a gateway or proxy, received an "
 "invalid response from an inbound server."
 msgstr ""
+"Помилка шлюзу. Сервер, діючи як шлюз або проксі, отримав недійсну відповідь "
+"від вхідного сервера."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:247
 msgid "Already have an account? Log in here."
-msgstr ""
+msgstr "Вже є обліковий запис? Увійдіть тут."
 
 #: ../../../ETS2LA.UI/Pages/Error.razor:17
 msgid "The server timed out waiting for the request from the client."
-msgstr ""
+msgstr "Сервер не дочекався запиту від клієнта (час очікування минув)."
 
 #: ../../../ETS2LA.State/Program.cs:383
 #: ../../../ETS2LA.State/Program.cs:433
 msgid "Assists Enabled"
-msgstr ""
+msgstr "Помічники увімкнені"
 
 #: ../../../ETS2LA.Backend/Program.cs:61
 msgid "Backend shutdown complete."
-msgstr ""
+msgstr "Завершення роботи бекенду виконано."
 
 #: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:141
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:121
 #, csharp-format
 msgid "Control with ID '{0}' not found for event subscription."
-msgstr ""
+msgstr "Не знайдено керування з ID '{0}' для підписки на подію."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:232
 msgid ""
@@ -690,56 +739,61 @@ msgid ""
 "class=\"text-text-accent\">Do not close the page before you have added the code. We cannot "
 "recover accounts once they are created!</span>"
 msgstr ""
+"Будь ласка, додайте OTP-код у ваш додаток-автентифікатор.<br/><span class"
+"=\"text-text-accent\">Не закривайте сторінку, поки не додасте код. Ми не "
+"зможемо відновити облікові записи після їх створення!</span>"
 
 #: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:166
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:156
 #, csharp-format
 msgid "Unregistered control: {0} ({1})"
-msgstr ""
+msgstr "Скасована реєстрація керування: {0} ({1})"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:84
 msgid "Contact Us"
-msgstr ""
+msgstr "Зв'язатися з нами"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:146
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:74
 msgid "An error occurred while checking for updates."
-msgstr ""
+msgstr "Сталася помилка під час перевірки оновлень."
 
 #: ../../../ETS2LA.Game/Installation.cs:438
 #, csharp-format
 msgid "Copied '{0}' to '{1}'"
-msgstr ""
+msgstr "'{0}' скопійовано до '{1}'"
 
 #: ../../../ETS2LA.Overlay/Window/Console.cs:49
 msgid "Clear Console"
-msgstr ""
+msgstr "Очистити консоль"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:339
 msgid "show"
-msgstr ""
+msgstr "показати"
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:29
 msgid "Select core.scs"
-msgstr ""
+msgstr "Виберіть core.scs"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:581
 msgid "Failed to init ImGui Impl OpenGL3"
-msgstr ""
+msgstr "Не вдалося ініціалізувати ImGui Impl OpenGL3"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:371
 msgid "Support Multiple Viewports"
-msgstr ""
+msgstr "Підтримка кількох в'юпортів"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:267
 msgid ""
 "Consider supporting us by becoming a <span class=\"font-bold "
 "text-text-l\">GitHub Sponsor</span> to cover ongoing development and operational costs."
 msgstr ""
+"Розгляньте можливість підтримки нас, ставши <span class=\"font-bold text-"
+"text-l\">Спонсором GitHub</span>, щоб покрити витрати на розробку та роботу."
 
 #: ../../../ETS2LA.UI/Pages/Error.razor:36
 msgid "You took a wrong turn!"
-msgstr ""
+msgstr "Ви поїхали не в той бік!"
 
 #: ../../../ETS2LA.State/Program.cs:320
 #, csharp-format
@@ -747,26 +801,28 @@ msgid ""
 "Target speed changed. Current speedlimit: {0} {1}. Offsets are carried over "
 "on speedlimit change."
 msgstr ""
+"Цільову швидкість змінено. Поточне обмеження швидкості: {0} {1}. Зміщення "
+"зберігаються при зміні обмеження швидкості."
 
 #: ../../../ETS2LA.State/Program.cs:110
 msgid "Adaptive Cruise Control Only"
-msgstr ""
+msgstr "Тільки адаптивний круїз-контроль"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:620
 msgid "Initializing GLFW..."
-msgstr ""
+msgstr "Ініціалізація GLFW..."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:391
 msgid "3D Renderer"
-msgstr ""
+msgstr "3D-рендерер"
 
 #: ../../../ETS2LA.Game/Installation.cs:518
 msgid "SDK Uninstallation Failed"
-msgstr ""
+msgstr "Не вдалося видалити SDK"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:381
 msgid "Max Overlay Framerate"
-msgstr ""
+msgstr "Макс. FPS оверлея"
 
 #: ../../../ETS2LA.UI/Pages/Error.razor:38
 #, csharp-format
@@ -774,18 +830,21 @@ msgid ""
 "How did you get here? What were you even thinking?{0}Do tell us in the "
 "{1}Discord Server{2} or on {3}GitHub{4}."
 msgstr ""
+"Як ви сюди потрапили? Про що ви взагалі думали?{0}Розкажіть нам у "
+"{1}Discord-сервері{2} або на {3}GitHub{4}."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:363
 msgid "You must restart ETS2LA for the font size change to take effect."
 msgstr ""
+"Щоб зміна розміру шрифту набула чинності, потрібно перезапустити ETS2LA."
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Catalogue.razor:208
 msgid "Uninstall"
-msgstr ""
+msgstr "Видалити"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:210
 msgid "Enabled Traffic Rules"
-msgstr ""
+msgstr "Увімкнені правила дорожнього руху"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Telemetry.razor:25
 msgid ""
@@ -793,15 +852,18 @@ msgid ""
 "system specs, crashes, and other usage data. Your data cannot be identified "
 "with any personal information."
 msgstr ""
+"Анонімна телеметрія допомагає нам покращувати ETS2LA, надаючи інформацію про "
+"характеристики систем користувачів, збої та інші дані використання. Ваші "
+"дані не можна ідентифікувати з будь-якою особистою інформацією."
 
 #: ../../../ETS2LA.Game/Installation.cs:504
 msgid "SDK Uninstalled"
-msgstr ""
+msgstr "SDK видалено"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:12
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:20
 msgid "Low"
-msgstr ""
+msgstr "Низький"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/DisclaimerStep2.razor:17
 msgid ""
@@ -810,15 +872,19 @@ msgid ""
 "class=\"text-text-accent font-bold\">Please check with your community <i>before</i> using "
 "ETS2LA.</span>"
 msgstr ""
+"Крім того, деякі спільноти, як-от VTC, трекери вакансій та таблиці лідерів, "
+"можуть заборонити окремі функції або ETS2LA повністю. <span class=\"text-"
+"text-accent font-bold\">Будь ласка, з'ясуйте у своїй спільноті <i>перед</i> "
+"використанням ETS2LA.</span>"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:328
 #, csharp-format
 msgid "Apparent plugin directory {0} does not exist."
-msgstr ""
+msgstr "Вказана директорія плагінів {0} не існує."
 
 #: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:72
 msgid "Visualization"
-msgstr ""
+msgstr "Візуалізація"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:226
 #, csharp-format
@@ -829,44 +895,44 @@ msgstr[1] ""
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:54
 msgid "Late"
-msgstr ""
+msgstr "Пізно"
 
 #: ../../../ETS2LA.UI/Pages/Visualization.razor:55
 msgid "Please enable the Visualization Sockets plugin."
-msgstr ""
+msgstr "Будь ласка, увімкніть плагін Visualization Sockets."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:99
 msgid "Your account has been successfully removed."
-msgstr ""
+msgstr "Ваш обліковий запис успішно видалено."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:91
 msgid "Force Map Load"
-msgstr ""
+msgstr "Примусове завантаження карти"
 
 #: ../../../ETS2LA.Game/Installation.cs:519
 #, csharp-format
 msgid "Failed to uninstall SDK version '{0}' from '{1}': {2}"
-msgstr ""
+msgstr "Не вдалося видалити версію SDK '{0}' з '{1}': {2}"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:177
 msgid "Failed to initialize overlay, ImGui initialization failed."
-msgstr ""
+msgstr "Не вдалося ініціалізувати оверлей: помилка ініціалізації ImGui."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:187
 msgid "Speed Limit Warning"
-msgstr ""
+msgstr "Попередження про обмеження швидкості"
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:242
 msgid "Your account is not allowed to use the chatbot."
-msgstr ""
+msgstr "Ваш обліковий запис не може використовувати чат-бот."
 
 #: ../../../ETS2LA.State/Program.cs:240
 msgid "Speed limit changed"
-msgstr ""
+msgstr "Обмеження швидкості змінено"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:65
 msgid "Your username may not contain repeated separators."
-msgstr ""
+msgstr "Ім'я користувача не може містити повторювані роздільники."
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:159
 #, csharp-format
@@ -877,133 +943,137 @@ msgstr[1] ""
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:573
 msgid "Failed to init ImGui Impl GLFW"
-msgstr ""
+msgstr "Не вдалося ініціалізувати ImGui Impl GLFW"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:90
 #, csharp-format
 msgid "Failed to discover Dlls: {0}"
-msgstr ""
+msgstr "Не вдалося виявити DLL: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Catalogue.razor:179
 msgid "Not Installed"
-msgstr ""
+msgstr "Не встановлено"
 
 #: ../../../ETS2LA.State/Units.cs:278
 msgid "gal"
-msgstr ""
+msgstr "gal"
 
 #: ../../../ETS2LA.Game/SDK/Camera.cs:100
 msgid "Error in camera update loop."
-msgstr ""
+msgstr "Помилка в циклі оновлення камери."
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Manager.razor:247
 msgid "Enable"
-msgstr ""
+msgstr "Увімкнути"
 
 #: ../../../ETS2LA.Game/Installation.cs:261
 #, csharp-format
 msgid "Loading map data from '{0}'"
-msgstr ""
+msgstr "Завантаження даних карти з '{0}'"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:106
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:115
 msgid "Warning: Insufficient RAM"
-msgstr ""
+msgstr "Попередження: недостатньо ОЗП"
 
 #: ../../../ETS2LA.Game/Installation.cs:269
 msgid "Error Loading Map Data"
-msgstr ""
+msgstr "Помилка завантаження даних карти"
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:416
 msgid ""
 "The following information is sent along with each message to help the chatbot "
 "provide better answers. It does not contain any personal information."
 msgstr ""
+"Наступна інформація надсилається разом з кожним повідомленням, щоб чат-бот "
+"давав кращі відповіді. Вона не містить особистої інформації."
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:270
 #, csharp-format
 msgid "No update available for plugin with ID {0}."
-msgstr ""
+msgstr "Немає оновлення для плагіна з ID {0}."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:135
 msgid "Speed Control Step Size"
-msgstr ""
+msgstr "Крок регулювання швидкості"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:13
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:21
 msgid "Slow"
-msgstr ""
+msgstr "Повільно"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:112
 msgid "Login Failed"
-msgstr ""
+msgstr "Помилка входу"
 
 #: ../../../ETS2LA.UI/Pages/Error.razor:13
 msgid ""
 "Authentication is required. The client must authenticate itself to get the "
 "requested response."
 msgstr ""
+"Потрібна автентифікація. Клієнт має автентифікуватися, щоб отримати запитану "
+"відповідь."
 
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:622
 #, csharp-format
 msgid "Connected joystick: [bold]{0}[/] [gray italic]({1}, {2})[/]"
-msgstr ""
+msgstr "Підключено джойстик: [bold]{0}[/] [gray italic]({1}, {2})[/]"
 
 #: ../../../ETS2LA.Networking/Updates/Handler.cs:68
 #, csharp-format
 msgid "Error while checking for updates: {0}"
-msgstr ""
+msgstr "Помилка під час перевірки оновлень: {0}"
 
 #: ../../../ETS2LA.Game/Installation.cs:207
 msgid "Error Unpacking Mod"
-msgstr ""
+msgstr "Помилка розпакування моду"
 
 #: ../../../ETS2LA.Game/Installation.cs:36
 msgid "Undetermined"
-msgstr ""
+msgstr "Не визначено"
 
 #: ../../../ETS2LA.State/Units.cs:184
 msgid "meters per second"
-msgstr ""
+msgstr "метрів на секунду"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:61
 msgid "Traffic Lights"
-msgstr ""
+msgstr "Світлофори"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:653
 msgid "No monitors detected, overlay cannot be initialized."
-msgstr ""
+msgstr "Монітори не виявлено, оверлей не може бути ініціалізований."
 
 #: ../../../ETS2LA.Networking/Updates/Handler.cs:54
 msgid "Update check skipped, using already cached result."
-msgstr ""
+msgstr "Перевірку оновлень пропущено, використано кешований результат."
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:314
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:318
 msgid "Unable to read the current log."
-msgstr ""
+msgstr "Неможливо прочитати поточний журнал."
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:166
 msgid "Open Update Page"
-msgstr ""
+msgstr "Відкрити сторінку оновлення"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:299
 #, csharp-format
 msgid "Installed plugin with ID {0} not found."
-msgstr ""
+msgstr "Встановлений плагін з ID {0} не знайдено."
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:35
 msgid "Audio"
-msgstr ""
+msgstr "Аудіо"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:124
 msgid "Login Error"
-msgstr ""
+msgstr "Помилка входу"
 
 #: ../../../ETS2LA.Overlay/Window/StateWindow.cs:50
 #, csharp-format
 msgid "{0} m/s ({1} in {2})"
-msgstr ""
+msgstr "{0} м/с ({1} у {2})"
 
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:290
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:303
@@ -1011,57 +1081,61 @@ msgstr ""
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:337
 #, csharp-format
 msgid "Received input from unknown joystick with instance ID {0}."
-msgstr ""
+msgstr "Отримано введення від невідомого джойстика з ID екземпляра {0}."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:159
 msgid ""
 "Adjust how quickly ETS2LA will respond to desired changes in acceleration. "
 "Emergency braking is not affected."
 msgstr ""
+"Регулює, наскільки швидко ETS2LA реагуватиме на бажані зміни прискорення. "
+"Екстрене гальмування не зачіпається."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:302
 msgid "Display Units"
-msgstr ""
+msgstr "Одиниці відображення"
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Manager.razor:257
 msgid "Adjustments"
-msgstr ""
+msgstr "Налаштування"
 
 #: ../../../ETS2LA.Overlay/Window/StateWindow.cs:35
 msgid "State Info"
-msgstr ""
+msgstr "Інформація про стан"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:235
 msgid "Back to Login"
-msgstr ""
+msgstr "Повернутися до входу"
 
 #: ../../../ETS2LA.UI/Pages/Help/ContactUs.razor:16
 msgid "Contact us on GitHub"
-msgstr ""
+msgstr "Зв'язатися з нами на GitHub"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:263
 #, csharp-format
 msgid "Error in AR rendering: {0}"
-msgstr ""
+msgstr "Помилка AR-відображення: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:161
 msgid ""
 "Some 3rd party websites might want access to your account.<br/>You can press "
 "the button below to display your JWT token."
 msgstr ""
+"Деякі сторонні вебсайти можуть бажати доступу до вашого облікового запису.<"
+"br/>Натисніть кнопку нижче, щоб показати ваш JWT-токен."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:193
 msgid "If you're streaming or recording, now's the time to hide this window."
-msgstr ""
+msgstr "Якщо ви робите стрім або запис, зараз час приховати це вікно."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:176
 msgid "Collision Avoidance"
-msgstr ""
+msgstr "Уникнення зіткнень"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:645
 #, csharp-format
 msgid "Monitor {0}: {1}"
-msgstr ""
+msgstr "Монітор {0}: {1}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:336
 msgid ""
@@ -1069,116 +1143,132 @@ msgid ""
 "cost of breaking all features that rely on the overlay, including AR and the "
 "HUD."
 msgstr ""
+"Повністю вимикає оверлей. Це вирішить проблему чорного екрана, але зламає "
+"всі функції, що залежать від оверлея, зокрема AR та HUD."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:201
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:86
 msgid "Overrides"
-msgstr ""
+msgstr "Перевизначення"
 
 #: ../../../ETS2LA.State/Program.cs:258
 msgid "Assists Disabled"
-msgstr ""
+msgstr "Помічники вимкнено"
 
 #: ../../../ETS2LA.Networking/Settings/Client.cs:26
 msgid ""
 "Cannot save settings to cloud: User is not logged in or JWT token is missing."
 msgstr ""
+"Неможливо зберегти налаштування у хмару: користувач не увійшов або відсутній "
+"JWT-токен."
 
 #: ../../../ETS2LA.UI/Pages/Error.razor:18
 msgid ""
 "Too many requests. You have sent too many requests in a given amount of time."
 msgstr ""
+"Забагато запитів. Ви надіслали занадто багато запитів за певний проміжок "
+"часу."
 
 #: ../../../ETS2LA.UI/IPC.cs:56
 msgid ""
 "This will disconnect ETS2LA from the game and close the window. You can "
 "minimize the window to keep ETS2LA running."
 msgstr ""
+"Це відключить ETS2LA від гри та закриє вікно. Можете згорнути вікно, щоб "
+"ETS2LA продовжував працювати."
 
 #: ../../../ETS2LA.Overlay/Window/VisionCameras.cs:31
 #, csharp-format
 msgid "Camera {0} ({1}x{2})"
-msgstr ""
+msgstr "Камера {0} ({1}x{2})"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:162
 msgid "Display JWT Token"
-msgstr ""
+msgstr "Показати JWT-токен"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:81
 msgid "Invalid Input"
-msgstr ""
+msgstr "Недійсне введення"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:133
 msgid ""
 "This setting only loads roads and intersections visible on the in game map. "
 "It discards all other information."
 msgstr ""
+"Цей параметр завантажує лише дороги та перехрестя, видимі на "
+"внутрішньоігровій карті. Він відкидає всю іншу інформацію."
 
 #: ../../../ETS2LA.Audio/AudioHandler.cs:259
 #, csharp-format
 msgid "Invalid audio job: {0}, does the file exist?"
-msgstr ""
+msgstr "Недійсне аудіозавдання: {0}, файл існує?"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:148
 #, csharp-format
 msgid "Failed to load library plugin from [gray]{0}[/]: {1}"
-msgstr ""
+msgstr "Не вдалося завантажити плагін бібліотеки з [gray]{0}[/]: {1}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:21
 msgid "Game"
-msgstr ""
+msgstr "Гра"
 
 #: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:182
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:172
 #, csharp-format
 msgid "Updated bindings for control: {0} ({1}) to Device: {2}, Control: {3}"
 msgstr ""
+"Оновлено прив'язки для керування: {0} ({1}) до пристрою: {2}, керування: {3}"
 
 #: ../../../ETS2LA.State/Program.cs:273
 msgid ""
 "Driving mode changed, press Cancel/MODE again to cycle through the modes."
 msgstr ""
+"Режим водіння змінено, натисніть Cancel/MODE ще раз, щоб перемикати режими."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:196
 msgid "Pause When Unstable"
-msgstr ""
+msgstr "Пауза при нестабільності"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:402
 msgid "Stop Rendering When Game is Paused"
-msgstr ""
+msgstr "Зупиняти рендеринг, коли гра на паузі"
 
 #: ../../../ETS2LA.Audio/AudioHandler.cs:150
 #, csharp-format
 msgid "File not found: {0}"
-msgstr ""
+msgstr "Файл не знайдено: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Catalogue.razor:133
 msgid "Restart Now"
-msgstr ""
+msgstr "Перезапустити зараз"
 
 #: ../../../ETS2LA.State/Program.cs:241
 #, csharp-format
 msgid "New limit {0} {1}"
-msgstr ""
+msgstr "Нове обмеження {0} {1}"
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:332
 msgid "Log sent. Click here to view it."
-msgstr ""
+msgstr "Журнал надіслано. Натисніть тут, щоб переглянути."
 
 #: ../../../ETS2LA.Audio/AudioHandler.cs:226
 #, csharp-format
 msgid "Error playing audio file {0}: {1}"
-msgstr ""
+msgstr "Помилка відтворення аудіофайлу {0}: {1}"
 
 #: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:242
 msgid "Controls Backend shutdown complete, all controls saved."
 msgstr ""
+"Завершення роботи бекенду керування виконано, усі елементи керування "
+"збережено."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:303
 msgid ""
 "The units ETS2LA will use when displaying information to a user. Scientific "
 "has only slight differences to metric."
 msgstr ""
+"Одиниці, які ETS2LA використовуватиме для відображення інформації "
+"користувачу. Наукові лише трохи відрізняються від метричних."
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:411
 msgid ""
@@ -1186,18 +1276,24 @@ msgid ""
 "class=\"text-text-l\">Shift+Enter</span>. Some basic information is sent along "
 "with each message, <span class=\"text-text-l\">click to display</span>."
 msgstr ""
+"Надсилайте за допомогою <span class=\"text-text-l\">Enter</span>, новий "
+"рядок — <span class=\"text-text-l\">Shift+Enter</span>. Разом із кожним "
+"повідомленням надсилається деяка базова інформація, <span class=\"text-text-"
+"l\">натисніть, щоб показати</span>."
 
 #: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:170
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:149
 #, csharp-format
 msgid "Control with ID '{0}' not found for unregistration."
-msgstr ""
+msgstr "Не знайдено керування з ID '{0}' для скасування реєстрації."
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:230
 msgid ""
 "I'm sorry, but I cannot answer that question. Please ask something else "
 "ETS2LA related."
 msgstr ""
+"Вибачте, але я не можу відповісти на це питання. Будь ласка, запитайте щось "
+"інше, пов'язане з ETS2LA."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:116
 msgid ""
@@ -1205,61 +1301,66 @@ msgid ""
 "amounts of RAM, and may cause your system to become unstable. Please select a "
 "lower fidelity."
 msgstr ""
+"У вашій системі менше 16 ГБ ОЗП. Висока точність даних використовує значну "
+"кількість ОЗП і може зробити систему нестабільною. Будь ласка, виберіть "
+"нижчу точність."
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:251
 #, csharp-format
 msgid "Failed to shutdown plugin {0}: {1}"
-msgstr ""
+msgstr "Не вдалося зупинити плагін {0}: {1}"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:118
 #, csharp-format
 msgid "Plugin with ID {0} not found in available plugins."
-msgstr ""
+msgstr "Плагін з ID {0} не знайдено серед доступних плагінів."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:188
 msgid "Confirm Account Removal"
-msgstr ""
+msgstr "Підтвердження видалення облікового запису"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:187
 msgid ""
 "Removing your account will delete all your data from our servers. This action "
 "cannot be undone."
 msgstr ""
+"Видалення облікового запису безповоротно видалить усі ваші дані з наших "
+"серверів."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:187
 msgid "Unknown File"
-msgstr ""
+msgstr "Невідомий файл"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:162
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:163
 msgid "Excluded Mods"
-msgstr ""
+msgstr "Виключені моди"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:77
 msgid "Manager"
-msgstr ""
+msgstr "Керування"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:29
 msgid "Near"
-msgstr ""
+msgstr "Близько"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:27
 msgid "Driving"
-msgstr ""
+msgstr "Водіння"
 
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:51
 msgid "Failed to initialize SDL3 input backend."
-msgstr ""
+msgstr "Не вдалося ініціалізувати бекенд введення SDL3."
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/WelcomeStep.razor:29
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:261
 #, csharp-format
 msgid "{0} not found in supported languages."
-msgstr ""
+msgstr "{0} не знайдено серед підтримуваних мов."
 
 #: ../../../ETS2LA.Overlay/Window/StateWindow.cs:43
 msgid "Assists Enabled: "
-msgstr ""
+msgstr "Помічники увімкнено: "
 
 #: ../../../ETS2LA.Game/Installation.cs:335
 #, csharp-format
@@ -1270,60 +1371,63 @@ msgstr[1] ""
 
 #: ../../../ETS2LA.State/Units.cs:239
 msgid "Pascals"
-msgstr ""
+msgstr "Паскалі"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:112
 msgid "Account Removal Error"
-msgstr ""
+msgstr "Помилка видалення облікового запису"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/FinishStep.razor:24
 msgid "You can enable the plugins we installed in a previous step here."
-msgstr ""
+msgstr "Тут ви можете увімкнути плагіни, встановлені на попередньому кроці."
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:519
 #, csharp-format
 msgid "Failed to disable {0}: {1}"
-msgstr ""
+msgstr "Не вдалося вимкнути {0}: {1}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:225
 msgid "Login"
-msgstr ""
+msgstr "Вхід"
 
 #: ../../../ETS2LA.Game/Installation.cs:444
 msgid "SDK Installed"
-msgstr ""
+msgstr "SDK встановлено"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:181
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:186
 #, csharp-format
 msgid "Bound control {0} ({1}) to device {2} and control {3}"
-msgstr ""
+msgstr "Прив'язано керування {0} ({1}) до пристрою {2} та керування {3}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:37
 msgid "Current Speed"
-msgstr ""
+msgstr "Поточна швидкість"
 
 #: ../../../ETS2LA.State/Units.cs:182
 msgid "miles per hour"
-msgstr ""
+msgstr "миль за годину"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:376
 msgid "Limit Overlay Framerate"
-msgstr ""
+msgstr "Обмежити FPS оверлея"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:239
 msgid ""
 "You'll be asked to save an OTP authentication code after registration. We do "
 "not store or ask for passwords, as those aren't required for authentication."
 msgstr ""
+"Після реєстрації вас попросять зберегти OTP-код автентифікації. Ми не "
+"зберігаємо і не запитуємо паролі, оскільки вони не потрібні для "
+"автентифікації."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Audio.razor:38
 msgid "Test Audio"
-msgstr ""
+msgstr "Перевірити звук"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:83
 msgid "Wiki / FAQ"
-msgstr ""
+msgstr "Вікі / FAQ"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:52
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:57
@@ -1331,11 +1435,13 @@ msgid ""
 "By clicking <span class=\"font-bold\">Continue</span>, you agree to our "
 "Privacy Policy."
 msgstr ""
+"Натискаючи <span class=\"font-bold\">Продовжити</span>, ви погоджуєтесь з "
+"нашою Політикою конфіденційності."
 
 #: ../../../ETS2LA.Game/Installation.cs:465
 #, csharp-format
 msgid "Failed to install SDK from '{0}' to '{1}': {2}"
-msgstr ""
+msgstr "Не вдалося встановити SDK з '{0}' до '{1}': {2}"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:64
 msgid ""
@@ -1343,75 +1449,81 @@ msgid ""
 "interact with it. NOTE: Interaction with items below the overlay is not "
 "possible during this time."
 msgstr ""
+"Коли цю клавішу утримують, оверлей отримує введення мишею і дозволяє вам "
+"взаємодіяти з ним. ПРИМІТКА: взаємодія з елементами під оверлеєм у цей час "
+"неможлива."
 
 #: ../../../ETS2LA.UI/Pages/Error.razor:16
 msgid ""
 "The request method is recognized by the server but is not supported by the "
 "target resource."
 msgstr ""
+"Метод запиту розпізнається сервером, але не підтримується цільовим ресурсом."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:185
 msgid "Binding Successful"
-msgstr ""
+msgstr "Прив'язку успішно виконано"
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Manager.razor:243
 msgid "Disable"
-msgstr ""
+msgstr "Вимкнути"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/ControlsStep.razor:40
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:36
 msgid "Controls"
-msgstr ""
+msgstr "Керування"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:110
 #, csharp-format
 msgid "Unknown manifest type: {0}"
-msgstr ""
+msgstr "Невідомий тип маніфесту: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:353
 msgid "Overlay Font Size"
-msgstr ""
+msgstr "Розмір шрифту оверлея"
 
 #: ../../../ETS2LA.Game/Installation.cs:181
 msgid ""
 "Ensure you don't have any mods installed in the root directory. Those have to "
 "be installed in Documents/Euro Truck Simulator 2/mod."
 msgstr ""
+"Переконайтеся, що у вас немає модів у кореневій директорії. Їх потрібно "
+"встановлювати в Documents/Euro Truck Simulator 2/mod."
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Catalogue.razor:110
 #: ../../../ETS2LA.UI/Pages/Plugins/Manager.razor:157
 msgid "Search for plugins..."
-msgstr ""
+msgstr "Пошук плагінів..."
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:28
 msgid "Assists"
-msgstr ""
+msgstr "Помічники"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/SDKStep.razor:12
 msgid "SDK Installation"
-msgstr ""
+msgstr "Встановлення SDK"
 
 #: ../../../ETS2LA.State/Units.cs:256
 msgid "mph"
-msgstr ""
+msgstr "миль/год"
 
 #: ../../../ETS2LA.State/Units.cs:226
 #: ../../../ETS2LA.State/Units.cs:300
 msgid "°F"
-msgstr ""
+msgstr "°F"
 
 #: ../../../ETS2LA.State/Units.cs:313
 msgid "Pa"
-msgstr ""
+msgstr "Па"
 
 #: ../../../ETS2LA.Game/Telemetry/Program.cs:152
 msgid "Game Telemetry"
-msgstr ""
+msgstr "Телеметрія гри"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:55
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:130
 msgid "Key"
-msgstr ""
+msgstr "Клавіша"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:136
 msgid ""
@@ -1419,34 +1531,40 @@ msgid ""
 "objects (such as signs). Doesn't include any roads / intersections not shown in the "
 "in game map."
 msgstr ""
+"Цей параметр відкидає зайву інформацію, зберігаючи більшість детальних "
+"об'єктів (наприклад, знаки). Не включає дороги та перехрестя, не показані на "
+"внутрішньоігровій карті."
 
 #: ../../../ETS2LA.State/Units.cs:235
 #: ../../../ETS2LA.State/Units.cs:309
 msgid "bar"
-msgstr ""
+msgstr "бар"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:98
 msgid "Account Removed"
-msgstr ""
+msgstr "Обліковий запис видалено"
 
 #: ../../../ETS2LA.Game/Telemetry/Program.cs:153
 msgid ""
 "Couldn't connect to the game. Please open ETS2 or ATS and enable the SDK."
 msgstr ""
+"Не вдалося підключитися до гри. Відкрийте ETS2 або ATS та увімкніть SDK."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:57
 msgid "Button"
-msgstr ""
+msgstr "Кнопка"
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:101
 msgid "Add Game Manually"
-msgstr ""
+msgstr "Додати гру вручну"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:377
 msgid ""
 "In most situations, over half of ETS2LA's CPU use is consumed by the overlay. "
 "Limiting the framerate will reduce CPU usage."
 msgstr ""
+"У більшості випадків понад половину використання процесора ETS2LA споживає "
+"оверлей. Обмеження частоти кадрів зменшить навантаження на процесор."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:142
 msgid ""
@@ -1454,121 +1572,140 @@ msgid ""
 "class=\"text-warning\">Warning: Extreme uses significant amounts of RAM, "
 "expect over 10GB of usage.</span>"
 msgstr ""
+"Цей параметр включає всі доступні дані, більшість яких зайва. <span class"
+"=\"text-warning\">Попередження: режим Extreme використовує значну кількість "
+"ОЗП, очікуйте понад 10 ГБ.</span>"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:263
 msgid "GitHub Sponsorship"
-msgstr ""
+msgstr "Спонсорство GitHub"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PluginStep.razor:52
 msgid "Restart and Continue"
-msgstr ""
+msgstr "Перезапустити та продовжити"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:398
 msgid ""
 "Using simplified graphics can improve performance on lower-end hardware, or "
 "fix situations in which advanced features like shaders are not supported."
 msgstr ""
+"Спрощена графіка може підвищити продуктивність на слабшому обладнанні або "
+"вирішити ситуації, коли не підтримуються розширені функції, як-от шейдери."
 
 #: ../../../ETS2LA.Game/Installation.cs:312
 #, csharp-format
 msgid "Failed to load map for installation at '{0}'"
-msgstr ""
+msgstr "Не вдалося завантажити карту для встановлення за адресою '{0}'"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:80
 msgid "Not Connected"
-msgstr ""
+msgstr "Не підключено"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:187
 #, csharp-format
 msgid "Plugin with ID [gray]{0}[/] is already loaded, skipping duplicate."
-msgstr ""
+msgstr "Плагін з ID [gray]{0}[/] уже завантажено, дублікат пропущено."
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:181
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:120
 msgid "You are running the latest version."
-msgstr ""
+msgstr "Ви використовуєте найновішу версію."
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:227
 #, csharp-format
 msgid "Failed to download plugin with ID {0} from {1}. Status code: {2}"
-msgstr ""
+msgstr "Не вдалося завантажити плагін з ID {0} з {1}. Код стану: {2}"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:300
 msgid ""
 "Show news articles about plugin updates, be that official or 3rd party "
 "plugins."
-msgstr ""
+msgstr "Показувати новини про оновлення плагінів, офіційних чи сторонніх."
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Catalogue.razor:146
 #: ../../../ETS2LA.UI/Pages/Plugins/Manager.razor:198
 msgid "No plugins found."
-msgstr ""
+msgstr "Плагінів не знайдено."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:127
 msgid ""
 "When pressing the SET keybind, what should ETS2LA set as the current cruise "
 "control speed?"
 msgstr ""
+"Натискаючи клавішу SET, яку швидкість круїз-контролю ETS2LA має встановити "
+"як поточну?"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:328
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:341
 msgid "Allow Wayland"
-msgstr ""
+msgstr "Дозволити Wayland"
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:52
 msgid "The selected directory does not exist."
-msgstr ""
+msgstr "Вибрана директорія не існує."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:153
 msgid ""
 "Adjust the quality of the curves used for path planning and visualization. By "
 "default this matches the game."
 msgstr ""
+"Регулює якість кривих, що використовуються для планування шляху та "
+"візуалізації. За замовчуванням відповідає грі."
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/EnsureGameClosed.razor:47
 msgid "Before we begin."
-msgstr ""
+msgstr "Перш ніж почати."
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:153
 msgid ""
 "This service is not available in your region. <span class=\"hover:underline "
 "hover:cursor-pointer\">Click here to see supported regions.</span>"
 msgstr ""
+"Цей сервіс недоступний у вашому регіоні. <span class="
+"\"hover:underline hover:cursor-pointer\">Натисніть тут, щоб переглянути "
+"підтримувані регіони.</span>"
 
 #: ../../../ETS2LA.Networking/Updates/Handler.cs:94
 #, csharp-format
 msgid "Error while applying update: {0}"
-msgstr ""
+msgstr "Помилка під час застосування оновлення: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:167
 msgid "Following Distance"
-msgstr ""
+msgstr "Дистанція слідування"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:56
 msgid "Check For Updates"
-msgstr ""
+msgstr "Перевірити оновлення"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:49
 msgid "Telemetry"
-msgstr ""
+msgstr "Телеметрія"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:372
 msgid ""
 "This allows ETS2LA to render in multiple viewports, meaning you can move "
 "overlay windows to any monitor."
 msgstr ""
+"Це дозволяє ETS2LA відображати в кількох в'юпортах, тобто ви можете "
+"перемістити вікна оверлея на будь-який монітор."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:164
 msgid ""
 "Select mods that you want to exclude from the data. This can be useful if you "
 "have a mod that is causing issues with the data."
 msgstr ""
+"Виберіть моди, які хочете виключити з даних. Це корисно, якщо якийсь мод "
+"спричиняє проблеми з даними."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:98
 msgid ""
 "Adjust the level of detail of the game data we use. Higher values use more "
 "RAM, but include more information. All levels drive the same."
 msgstr ""
+"Регулює рівень деталізації ігрових даних, які ми використовуємо. Вищі "
+"значення використовують більше ОЗП, але містять більше інформації. Усі рівні "
+"керують однаково."
 
 #: ../../../ETS2LA.Game/Installation.cs:339
 #, csharp-format
@@ -1579,51 +1716,55 @@ msgstr[1] ""
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:55
 msgid "Open Source"
-msgstr ""
+msgstr "Відкрите програмне забезпечення"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:246
 #, csharp-format
 msgid "<span class=\"font-semibold\">{0}</span> until {1}"
-msgstr ""
+msgstr "<span class=\"font-semibold\">{0}</span> до {1}"
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Manager.razor:199
 msgid "Did you remember to restart after installing them?"
-msgstr ""
+msgstr "Ви пам'ятали перезапустити після їх встановлення?"
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:424
 msgid ""
 "User folder paths are hidden automatically. Review the log for other personal "
 "information before sending."
 msgstr ""
+"Шляхи до папок користувача приховуються автоматично. Перед надсиланням "
+"перегляньте журнал на наявність іншої особистої інформації."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Audio.razor:31
 msgid "Volume"
-msgstr ""
+msgstr "Гучність"
 
 #: ../../../ETS2LA.Game/Data/Classes.cs:131
 #, csharp-format
 msgid "Parsing sector {0} of {1}..."
-msgstr ""
+msgstr "Обробка сектора {0} з {1}..."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:48
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:69
 msgid "Unbound"
-msgstr ""
+msgstr "Не прив'язано"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/ControlsStep.razor:41
 msgid ""
 "ETS2LA uses a control setup that should be similar to real life systems. You "
 "can rebind the default controls on the right side."
 msgstr ""
+"ETS2LA використовує схему керування, схожу на реальні системи. Ви можете "
+"переприв'язати стандартні керування праворуч."
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:284
 #, csharp-format
 msgid "Failed to install latest version of plugin with ID {0}."
-msgstr ""
+msgstr "Не вдалося встановити останню версію плагіна з ID {0}."
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/DisclaimerStep2.razor:21
 msgid "I understand, now let me in!"
-msgstr ""
+msgstr "Я розумію, тепер впустіть мене!"
 
 #: ../../../ETS2LA.UI/Pages/Error.razor:51
 #, csharp-format
@@ -1631,6 +1772,8 @@ msgid ""
 "If you think this is a bug, please report it in the {0}Discord Server{1} or "
 "on {2}GitHub{3}."
 msgstr ""
+"Якщо ви вважаєте це помилкою, повідомте нам у {0}Discord-сервері{1} або на "
+"{2}GitHub{3}."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:151
 #, csharp-format
@@ -1638,16 +1781,20 @@ msgid ""
 "You have successfully registered as {0}. Please add the OTP code to your "
 "authentication app."
 msgstr ""
+"Ви успішно зареєструвалися як {0}. Додайте OTP-код у ваш "
+"додаток-автентифікатор."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:335
 msgid "Disable Overlay"
-msgstr ""
+msgstr "Вимкнути оверлей"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:409
 msgid ""
 "The maximum distance at which 3D elements will be rendered. Lowering this can "
 "be used to improve performance on lower-end hardware."
 msgstr ""
+"Максимальна відстань, на якій відображаються 3D-елементи. Зниження цього "
+"значення може покращити продуктивність на слабшому обладнанні."
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:101
 #, csharp-format
@@ -1659,44 +1806,48 @@ msgstr[1] ""
 #: ../../../ETS2LA.State/Program.cs:138
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:16
 msgid "Metric"
-msgstr ""
+msgstr "Метричні"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:355
 msgid ""
 "The font size of the overlay. This can be used to scale the overlay to your "
 "monitor's DPI settings."
 msgstr ""
+"Розмір шрифту оверлея. Використовується для масштабування оверлея під DPI-"
+"налаштування монітора."
 
 #: ../../../ETS2LA.Game/Telemetry/Program.cs:123
 msgid "Error in telemetry update loop."
-msgstr ""
+msgstr "Помилка в циклі оновлення телеметрії."
 
 #: ../../../ETS2LA.UI/Pages/Error.razor:19
 msgid ""
 "Internal server error. The server encountered an unexpected condition that "
 "prevented it from fulfilling the request."
 msgstr ""
+"Внутрішня помилка сервера. Сервер зіткнувся з неочікуваною умовою, яка "
+"завадила виконати запит."
 
 #: ../../../ETS2LA.Game/Data/Utils.cs:45
 #, csharp-format
 msgid "Road template for {0} not found in SII file."
-msgstr ""
+msgstr "Шаблон дороги для {0} не знайдено у файлі SII."
 
 #: ../../../ETS2LA.Game/Installation.cs:87
 #, csharp-format
 msgid "Failed to read log file at '{0}': {1}"
-msgstr ""
+msgstr "Не вдалося прочитати файл журналу за адресою '{0}': {1}"
 
 #: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:197
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:186
 #, csharp-format
 msgid "Updated axis behavior for control: {0} ({1}) to {2}"
-msgstr ""
+msgstr "Оновлено поведінку осі для керування: {0} ({1}) до {2}"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:511
 #, csharp-format
 msgid "Disabled plugin: [bold]{0}[/]"
-msgstr ""
+msgstr "Вимкнено плагін: [bold]{0}[/]"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/ControlsStep.razor:48
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/OverlayStep.razor:27
@@ -1706,60 +1857,62 @@ msgstr ""
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/SDKStep.razor:17
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/SecondWebsiteNotice.razor:28
 msgid "Continue"
-msgstr ""
+msgstr "Продовжити"
 
 #: ../../../ETS2LA.Controls/Defaults.cs:31
 msgid "Cancel/MODE"
-msgstr ""
+msgstr "Cancel/MODE"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:480
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:488
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:493
 #, csharp-format
 msgid "Failed enable {0}: {1}"
-msgstr ""
+msgstr "Не вдалося увімкнути {0}: {1}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:158
 msgid "Acceleration Response"
-msgstr ""
+msgstr "Реакція на прискорення"
 
 #: ../../../ETS2LA.Game/SDK/ParkedVehicles.cs:78
 msgid "Error in parked vehicles update loop."
-msgstr ""
+msgstr "Помилка в циклі оновлення припаркованих транспортних засобів."
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:466
 msgid "The plugin was enabled successfully."
-msgstr ""
+msgstr "Плагін успішно увімкнено."
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:36
 msgid ""
 "• If you create an account, we transfer your account information to an "
 "international recipient."
 msgstr ""
+"• Якщо ви створюєте обліковий запис, ми передаємо інформацію про нього "
+"міжнародному одержувачу."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:174
 msgid "Update Settings"
-msgstr ""
+msgstr "Налаштування оновлень"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:250
 #, csharp-format
 msgid "<span class=\"font-semibold\">{0}</span> at {1}"
-msgstr ""
+msgstr "<span class=\"font-semibold\">{0}</span> о {1}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:14
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:22
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:30
 msgid "Normal"
-msgstr ""
+msgstr "Нормально"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:221
 msgid "ETS2LA will offset the speedlimit by this amount."
-msgstr ""
+msgstr "ETS2LA змістить обмеження швидкості на цю величину."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:156
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:186
 msgid "Unknown Control"
-msgstr ""
+msgstr "Невідоме керування"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:367
 msgid ""
@@ -1767,95 +1920,106 @@ msgid ""
 "mode when you press it's keybind. When disabled, the overlay will only be "
 "interactive while you hold down the keybind."
 msgstr ""
+"Коли увімкнено, оверлей перемикається між режимом взаємодії та невзаємодії "
+"при натисканні клавіші. Коли вимкнено, оверлей активний лише поки "
+"утримується клавіша."
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:214
 msgid "Latest News"
-msgstr ""
+msgstr "Останні новини"
 
 #: ../../../ETS2LA.State/Units.cs:215
 msgid "pounds"
-msgstr ""
+msgstr "фунтів"
 
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:61
 #, csharp-format
 msgid "Failed to initialize SDL3 controls backend: {0}"
-msgstr ""
+msgstr "Не вдалося ініціалізувати бекенд керування SDL3: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Error.razor:15
 msgid ""
 "The server cannot find the requested resource. The URL may be misspelled, or "
 "the resource has been removed."
 msgstr ""
+"Сервер не може знайти запитаний ресурс. Можливо, URL містить помилку або "
+"ресурс видалено."
 
 #: ../../../ETS2LA.Game/Installation.cs:459
 #, csharp-format
 msgid "Failed to install SDK version '{0}' to '{1}': {2}"
-msgstr ""
+msgstr "Не вдалося встановити версію SDK '{0}' до '{1}': {2}"
 
 #: ../../../ETS2LA.Networking/Updates/Handler.cs:169
 #, csharp-format
 msgid "Failed to read bundled update source marker: {0}"
-msgstr ""
+msgstr "Не вдалося прочитати вбудований маркер джерела оновлень: {0}"
 
 #: ../../../ETS2LA.State/Units.cs:202
 #: ../../../ETS2LA.State/Units.cs:206
 msgid "liters"
-msgstr ""
+msgstr "літрів"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:134
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:159
 #, csharp-format
 msgid "No valid versions found for plugin with ID {0}."
-msgstr ""
+msgstr "Не знайдено дійсних версій для плагіна з ID {0}."
 
 #: ../../../ETS2LA.Controls/Defaults.cs:32
 msgid ""
 "Will disable ETS2LA's assists when pressed. If assists are already disabled, "
 "this key will switch between driving modes."
 msgstr ""
+"Вимикає помічників ETS2LA при натисканні. Якщо помічники вже вимкнені, ця "
+"клавіша перемикає режими водіння."
 
 #: ../../../ETS2LA.Networking/Settings/Client.cs:71
 #, csharp-format
 msgid "Failed to save settings to cloud: {0}"
-msgstr ""
+msgstr "Не вдалося зберегти налаштування у хмару: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:150
 msgid "Binding thread started with no control to bind."
-msgstr ""
+msgstr "Потік прив'язки запущено без елемента керування для прив'язки."
 
 #: ../../../ETS2LA.Game/Installation.cs:167
 #, csharp-format
 msgid ""
 "Installation at '{0}' is not currently running, waiting for load of profile."
 msgstr ""
+"Встановлення за адресою '{0}' зараз не запущено, очікування завантаження "
+"профілю."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:135
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:151
 msgid "Downloading Update"
-msgstr ""
+msgstr "Завантаження оновлення"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Backup.razor:37
 msgid ""
 "When enabled, your settings will be automatically saved to the cloud when you "
 "exit ETS2LA."
 msgstr ""
+"Коли увімкнено, ваші налаштування автоматично зберігаються у хмару при "
+"виході з ETS2LA."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:397
 msgid "Simplified Graphics"
-msgstr ""
+msgstr "Спрощена графіка"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:113
 msgid "Failed to log in. Please check your credentials and try again."
-msgstr ""
+msgstr "Не вдалося увійти. Перевірте свої дані та спробуйте ще раз."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:149
 msgid "Steering Sensitivity"
-msgstr ""
+msgstr "Чутливість керма"
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Manager.razor:226
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:204
 msgid "Disabled"
-msgstr ""
+msgstr "Вимкнено"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:213
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:371
@@ -1865,100 +2029,101 @@ msgstr ""
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:465
 #, csharp-format
 msgid "{0}"
-msgstr ""
+msgstr "{0}"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:130
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:59
 msgid ""
 "This might take a while depending on your internet connection and the source."
 msgstr ""
+"Це може тривати деякий час залежно від вашого інтернет-з'єднання та джерела."
 
 #: ../../../ETS2LA.Networking/Updates/Handler.cs:62
 msgid "No updates available."
-msgstr ""
+msgstr "Оновлень немає."
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:358
 msgid "Please log in to use the chatbot."
-msgstr ""
+msgstr "Увійдіть, будь ласка, щоб скористатися чатботом."
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:268
 #, csharp-format
 msgid "Error rendering overlay: {0}"
-msgstr ""
+msgstr "Помилка відображення оверлея: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Experiments.razor:45
 msgid "You may need to restart the game to apply this change."
-msgstr ""
+msgstr "Можливо, потрібно перезапустити гру, щоб застосувати цю зміну."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:45
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:55
 msgid "Off"
-msgstr ""
+msgstr "Вимкнено"
 
 #: ../../../ETS2LA.State/Units.cs:276
 #: ../../../ETS2LA.State/Units.cs:280
 msgid "L"
-msgstr ""
+msgstr "Л"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:125
 msgid ""
 "An error occurred while trying to log in. Please try again later. Error: "
-msgstr ""
+msgstr "Під час входу сталася помилка. Спробуйте пізніше. Помилка: "
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PluginStep.razor:62
 msgid "Installing..."
-msgstr ""
+msgstr "Встановлення..."
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:62
 msgid "Failed to add game"
-msgstr ""
+msgstr "Не вдалося додати гру"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:561
 #, csharp-format
 msgid "Font file not found at {0}"
-msgstr ""
+msgstr "Файл шрифту не знайдено за шляхом {0}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:92
 msgid "No release notes available."
-msgstr ""
+msgstr "Нотатки до випуску відсутні."
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Catalogue.razor:170
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:194
 msgid "Changelog"
-msgstr ""
+msgstr "Список змін"
 
 #: ../../../ETS2LA.State/Program.cs:71
 #, csharp-format
 msgid "Detected a switch to {0}, waiting for its game data to be parsed."
-msgstr ""
+msgstr "Виявлено перемикання на {0}, очікування обробки ігрових даних."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:382
 #, csharp-format
 msgid "Currently running at {0} FPS."
-msgstr ""
+msgstr "Зараз працює на {0} FPS."
 
 #: ../../../ETS2LA.Game/Installation.cs:224
 msgid "Mod Excluded"
-msgstr ""
+msgstr "Мод виключено"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:175
 #, csharp-format
 msgid "Version {0} not found for plugin with ID {1}."
-msgstr ""
+msgstr "Версію {0} для плагіна з ID {1} не знайдено."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:69
 msgid ""
 "An error occurred while trying to log out. Please try again later. Error: "
-msgstr ""
+msgstr "Під час виходу сталася помилка. Спробуйте пізніше. Помилка: "
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:39
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:45
 msgid "Invalid file"
-msgstr ""
+msgstr "Недійсний файл"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:100
 msgid "Login Successful"
-msgstr ""
+msgstr "Вхід успішний"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:120
 #, csharp-format
@@ -1969,36 +2134,42 @@ msgstr[1] ""
 
 #: ../../../ETS2LA.Overlay/Window/Console.cs:17
 msgid "Console"
-msgstr ""
+msgstr "Консоль"
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:58
 msgid "The game has been added successfully."
-msgstr ""
+msgstr "Гру успішно додано."
 
 #: ../../../ETS2LA.UI/Pages/Error.razor:12
 msgid ""
 "The server could not understand the request due to invalid syntax or "
 "corrupted request data."
 msgstr ""
+"Сервер не зміг зрозуміти запит через недійсний синтаксис або пошкоджені дані "
+"запиту."
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:168
 #, csharp-format
 msgid "No versions available for plugin with ID {0}."
-msgstr ""
+msgstr "Немає доступних версій для плагіна з ID {0}."
 
 #: ../../../ETS2LA.Game/Program.cs:72
 #, csharp-format
 msgid ""
 "Manually added game at '{0}' no longer contains a game executable, skipping."
 msgstr ""
+"Вручну додана гра за шляхом '{0}' більше не містить виконуваного файлу гри, "
+"пропущено."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:68
 msgid "Logout Error"
-msgstr ""
+msgstr "Помилка виходу"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:226
 msgid "Don't have an account?<br/>Register a new one now, no emails required!"
 msgstr ""
+"Немає облікового запису?<br/>Зареєструйте новий зараз, електронна пошта не "
+"потрібна!"
 
 #: ../../../ETS2LA.Game/Program.cs:57
 #, csharp-format
@@ -2010,29 +2181,29 @@ msgstr[1] ""
 #: ../../../ETS2LA.State/Program.cs:140
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:18
 msgid "Scientific"
-msgstr ""
+msgstr "Наукові"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/SDKStep.razor:21
 msgid "Waiting..."
-msgstr ""
+msgstr "Очікування..."
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:339
 msgid "hide"
-msgstr ""
+msgstr "приховати"
 
 #: ../../../ETS2LA.Networking/Updates/Handler.cs:61
 #, csharp-format
 msgid "Update available: {0}"
-msgstr ""
+msgstr "Доступне оновлення: {0}"
 
 #: ../../../ETS2LA.Game/SDK/Traffic.cs:129
 msgid "Error in traffic update loop."
-msgstr ""
+msgstr "Помилка в циклі оновлення трафіку."
 
 #: ../../../ETS2LA.Shared/Shared.cs:120
 #, csharp-format
 msgid "Error in plugin {0} Tick: {1}"
-msgstr ""
+msgstr "Помилка в плагіні {0} Tick: {1}"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PluginStep.razor:43
 msgid ""
@@ -2040,77 +2211,81 @@ msgid ""
 "font-bold\">recommended</span> plugins. These contain everything you need to get "
 "driving."
 msgstr ""
+"Для швидкого старту встановіть наші <span class=\"text-text-accent font-"
+"bold\">рекомендовані</span> плагіни. Вони містять усе необхідне для їзди."
 
 #: ../../../ETS2LA.Game/Installation.cs:270
 #, csharp-format
 msgid "An error occurred while loading map data: {0}"
-msgstr ""
+msgstr "Сталася помилка під час завантаження даних карти: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Start.razor:17
 msgid "The selected game executable was not found."
-msgstr ""
+msgstr "Вибраний виконуваний файл гри не знайдено."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:207
 msgid "No update available."
-msgstr ""
+msgstr "Оновлення недоступне."
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:143
 #, csharp-format
 msgid "Loaded library plugin: [gray]{0}[/] from [gray]{1}[/]."
-msgstr ""
+msgstr "Завантажено плагін бібліотеки: [gray]{0}[/] з [gray]{1}[/]."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Backup.razor:36
 msgid "Backup on Exit"
-msgstr ""
+msgstr "Резервне копіювання при виході"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:219
 msgid "Enter the OTP generated by your authenticator app."
-msgstr ""
+msgstr "Введіть OTP-код, згенерований вашим додатком-автентифікатором."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:70
 #, csharp-format
 msgid "The username {0} is reserved. Please choose a different username."
-msgstr ""
+msgstr "Ім'я користувача {0} зарезервоване. Виберіть інше."
 
 #: ../../../ETS2LA.UI/Pages/Start.razor:33
 msgid "Select the game you wish to start."
-msgstr ""
+msgstr "Виберіть гру, яку хочете запустити."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:63
 msgid "Speed Limits"
-msgstr ""
+msgstr "Обмеження швидкості"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:148
 msgid "Responsiveness"
-msgstr ""
+msgstr "Швидкість реакції"
 
 #: ../../../ETS2LA.Game/Installation.cs:302
 #: ../../../ETS2LA.Game/Data/Classes.cs:130
 msgid "Parsing Map Data"
-msgstr ""
+msgstr "Обробка даних карти"
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:81
 msgid "SDKs need to be installed."
-msgstr ""
+msgstr "Потрібно встановити SDK."
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Catalogue.razor:124
 msgid "Hide Installed"
-msgstr ""
+msgstr "Приховати встановлені"
 
 #: ../../../ETS2LA.Networking/Settings/Client.cs:80
 msgid ""
 "Cannot load settings from cloud: User is not logged in or JWT token is "
 "missing."
 msgstr ""
+"Неможливо завантажити налаштування з хмари: користувач не увійшов або "
+"відсутній JWT-токен."
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:166
 msgid "Failed to initialize overlay, OpenGL initialization failed."
-msgstr ""
+msgstr "Не вдалося ініціалізувати оверлей: помилка ініціалізації OpenGL."
 
 #: ../../../ETS2LA.Backend/PluginHandler/Settings.cs:58
 #, csharp-format
 msgid "Plugin '{0}' is missing its DLL at '{1}' and has been removed."
-msgstr ""
+msgstr "Плагін '{0}' не має своєї DLL за адресою '{1}' і був видалений."
 
 #: ../../../ETS2LA.Controls/Defaults.cs:12
 msgid ""
@@ -2118,45 +2293,52 @@ msgid ""
 "key acts like RES. Meaning it will resume the last set target speed. If a "
 "last target speed was not set, this key acts like SET."
 msgstr ""
+"Збільшує поточну задану швидкість на один крок. Якщо помічники вимкнені, ця "
+"клавіша діє як RES: відновлює останню задану швидкість. Якщо остання задана "
+"швидкість не була встановлена, вона працює як SET."
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:48
 msgid "Account"
-msgstr ""
+msgstr "Обліковий запис"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:307
 msgid "Translate News Articles"
-msgstr ""
+msgstr "Перекладати новини"
 
 #: ../../../ETS2LA.Game/Program.cs:149
 #, csharp-format
 msgid "Found {0} (version: {1}) at '{2}'"
-msgstr ""
+msgstr "Знайдено {0} (версія: {1}) за адресою '{2}'"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:393
 msgid ""
 "We can render elements in the game world using the overlay. This will use "
 "additional CPU and GPU resources."
 msgstr ""
+"Ми можемо відображати елементи в ігровому світі за допомогою оверлея. Це "
+"використовуватиме додаткові ресурси ЦП і ГП."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:211
 msgid ""
 "Select which traffic rules ETS2LA should obey. More might be added later, and "
 "all plugins won't necessarily support all rules."
 msgstr ""
+"Виберіть, яких правил дорожнього руху ETS2LA має дотримуватися. Згодом "
+"можуть додати більше, і не всі плагіни підтримуватимуть усі правила."
 
 #: ../../../ETS2LA.State/Units.cs:180
 msgid "kilometers per hour"
-msgstr ""
+msgstr "кілометрів за годину"
 
 #: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:152
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:133
 #, csharp-format
 msgid "Control with ID '{0}' not found for event unsubscription."
-msgstr ""
+msgstr "Не знайдено керування з ID '{0}' для скасування підписки на подію."
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:377
 msgid "Share log"
-msgstr ""
+msgstr "Поділитися журналом"
 
 #: ../../../ETS2LA.Game/Installation.cs:208
 #, csharp-format
@@ -2164,81 +2346,85 @@ msgid ""
 "An error occurred while unpacking mod '{0}'. Parsing will continue, however "
 "information contained in this mod won't be available to ETS2LA."
 msgstr ""
+"Під час розпакування моду '{0}' сталася помилка. Обробка триватиме, але "
+"інформація з цього моду не буде доступна ETS2LA."
 
 #: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:85
 msgid "Chatbot"
-msgstr ""
+msgstr "Чатбот"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:156
 #, csharp-format
 msgid "Binding {0}"
-msgstr ""
+msgstr "Прив'язка {0}"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:271
 #, csharp-format
 msgid "Failed to unload plugin load context: {0}"
-msgstr ""
+msgstr "Не вдалося вивантажити контекст завантаження плагіна: {0}"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:193
 #, csharp-format
 msgid "No download URL found for plugin with ID {0} in region {1}."
-msgstr ""
+msgstr "Не знайдено URL завантаження для плагіна з ID {0} у регіоні {1}."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:271
 msgid ""
 "Changing the display language requires a restart of ETS2LA to take effect. "
 "Restart now?"
 msgstr ""
+"Зміна мови відображення набуде чинності після перезапуску ETS2LA. "
+"Перезапустити зараз?"
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Catalogue.razor:168
 #, csharp-format
 msgid "Update to {0} from {1}"
-msgstr ""
+msgstr "Оновити до {0} з {1}"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:46
 msgid "Open Externally"
-msgstr ""
+msgstr "Відкрити зовні"
 
 #: ../../../ETS2LA.UI/Utils.cs:84
 msgid "Restarting ETS2LA..."
-msgstr ""
+msgstr "Перезапуск ETS2LA..."
 
 #: ../../../ETS2LA.Backend/Program.cs:47
 msgid "ETS2LA is running."
-msgstr ""
+msgstr "ETS2LA працює."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:186
 msgid "Warnings"
-msgstr ""
+msgstr "Попередження"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/WelcomeStep.razor:70
 msgid "Restart"
-msgstr ""
+msgstr "Перезапустити"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:76
 msgid "Plugins"
-msgstr ""
+msgstr "Плагіни"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:473
 msgid "Close"
-msgstr ""
+msgstr "Закрити"
 
 #: ../../../ETS2LA.State/Units.cs:289
 msgid "lbs"
-msgstr ""
+msgstr "фунтів"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:504
 #, csharp-format
 msgid "Tried to disable {0}, but it was not found among loaded plugins."
-msgstr ""
+msgstr "Спроба вимкнути {0}, але серед завантажених плагінів його не знайдено."
 
 #: ../../../ETS2LA.State/Program.cs:111
 msgid "Full Self-Driving"
-msgstr ""
+msgstr "Повне самоводіння"
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Catalogue.razor:212
 msgid "Install"
-msgstr ""
+msgstr "Встановити"
 
 #: ../../../ETS2LA.Networking/Updates/Handler.cs:104
 #, csharp-format
@@ -2246,167 +2432,174 @@ msgid ""
 "Tried to change update source to '{0}', but it was not found among available "
 "sources."
 msgstr ""
+"Спроба змінити джерело оновлень на '{0}', але серед доступних джерел його не "
+"знайдено."
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:145
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:73
 msgid "Error Checking for Updates"
-msgstr ""
+msgstr "Помилка перевірки оновлень"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:38
 msgid "Speed Limit"
-msgstr ""
+msgstr "Обмеження швидкості"
 
 #: ../../../ETS2LA.Overlay/Window/VisionCameras.cs:15
 msgid "Vision Cameras"
-msgstr ""
+msgstr "Камери бачення"
 
 #: ../../../ETS2LA.UI/Pages/Help/ContactUs.razor:13
 msgid "This page hasn't been created yet, but it's coming <i>soon</i>."
-msgstr ""
+msgstr "Цю сторінку ще не створено, але вона <i>незабаром</i> з'явиться."
 
 #: ../../../ETS2LA.Game/Installation.cs:245
 #, csharp-format
 msgid "This might take a while... ({0}/{1})"
-msgstr ""
+msgstr "Це може тривати деякий час... ({0}/{1})"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/WelcomeStep.razor:57
 msgid ""
 "Please complete this <span class=\"text-text-accent font-bold\">short</span> "
 "onboarding process to get started."
 msgstr ""
+"Проробіть, будь ласка, цю <span class=\"text-text-accent font-bold\""
+">коротку</span> процедуру початкового налаштування, щоб почати."
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/SDKReminderStep.razor:16
 msgid "Remember!"
-msgstr ""
+msgstr "Запам'ятайте!"
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Manager.razor:181
 msgid "Disable All"
-msgstr ""
+msgstr "Вимкнути все"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:105
 msgid ""
 "Failed to fetch available plugins. Please check your internet connection."
 msgstr ""
+"Не вдалося отримати список доступних плагінів. Перевірте інтернет-з'єднання."
 
 #: ../../../ETS2LA.State/Units.cs:193
 msgid "feet"
-msgstr ""
+msgstr "футів"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:686
 #, csharp-format
 msgid "Overlay is disabled in settings, skipping window registration for {0}."
-msgstr ""
+msgstr "Оверлей вимкнено в налаштуваннях, реєстрацію вікна для {0} пропущено."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Audio.razor:30
 msgid "Audio Settings"
-msgstr ""
+msgstr "Налаштування звуку"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:50
 msgid "Backup"
-msgstr ""
+msgstr "Резервна копія"
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:158
 msgid "Request cancelled."
-msgstr ""
+msgstr "Запит скасовано."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:175
 msgid "Registration Failed"
-msgstr ""
+msgstr "Реєстрація не вдалася"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/EnsureGameClosed.razor:32
 msgid "Please close the game before continuing with the onboarding process."
-msgstr ""
+msgstr "Закрийте, будь ласка, гру, перш ніж продовжити початкове налаштування."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:150
 msgid "Registration Successful"
-msgstr ""
+msgstr "Реєстрація успішна"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:55
 #, csharp-format
 msgid "Your username must be at most {0} characters long."
-msgstr ""
+msgstr "Ім'я користувача має містити щонайбільше {0} символів."
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:262
 #, csharp-format
 msgid "Successfully installed plugin {0} ({1}, {2})"
-msgstr ""
+msgstr "Успішно встановлено плагін {0} ({1}, {2})"
 
 #: ../../../ETS2LA.Game/Installation.cs:292
 #, csharp-format
 msgid "Installation at '{0}' has already been parsed."
-msgstr ""
+msgstr "Встановлення за шляхом '{0}' уже оброблено."
 
 #: ../../../ETS2LA.Controls/Defaults.cs:11
 msgid "Increase/RES"
-msgstr ""
+msgstr "Збільшення/RES"
 
 #: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:108
 #, csharp-format
 msgid "Failed to acquire joystick [gray italic]({0})[/]: {1}"
-msgstr ""
+msgstr "Не вдалося отримати джойстик [gray italic]({0})[/]: {1}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:31
 msgid "Far"
-msgstr ""
+msgstr "Далеко"
 
 #: ../../../ETS2LA.UI/Pages/Help/ContactUs.razor:14
 msgid "For now, please contact us on GitHub or Discord."
-msgstr ""
+msgstr "Наразі звертайтеся до нас на GitHub або в Discord."
 
 #: ../../../ETS2LA.State/Units.cs:228
 #: ../../../ETS2LA.State/Units.cs:302
 msgid "K"
-msgstr ""
+msgstr "К"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:313
 msgid "Window"
-msgstr ""
+msgstr "Вікно"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/WelcomeStep.razor:79
 msgid ""
 "If you see a fully black screen, see the FAQ at <span class=\"description "
 "hover:underline\">ets2la.com</span>."
 msgstr ""
+"Якщо ви бачите повністю чорний екран, перегляньте FAQ на <span class="
+"\"description hover:underline\">ets2la.com</span>."
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:215
 #: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:90
 msgid "Settings"
-msgstr ""
+msgstr "Налаштування"
 
 #: ../../../ETS2LA.Game/Installation.cs:185
 msgid "Error Loading File"
-msgstr ""
+msgstr "Помилка завантаження файлу"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:159
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:87
 #, csharp-format
 msgid "A new update is available: {0}"
-msgstr ""
+msgstr "Доступне нове оновлення: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:87
 msgid "Force Base Map Name"
-msgstr ""
+msgstr "Примусова назва базової карти"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:42
 msgid "Experiments"
-msgstr ""
+msgstr "Експерименти"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Backup.razor:35
 msgid "Backup Settings"
-msgstr ""
+msgstr "Налаштування резервного копіювання"
 
 #: ../../../ETS2LA.State/Units.cs:204
 msgid "gallons"
-msgstr ""
+msgstr "галонів"
 
 #: ../../../ETS2LA.State/Units.cs:265
 #: ../../../ETS2LA.State/Units.cs:269
 msgid "m"
-msgstr ""
+msgstr "м"
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:81
 msgid "SDKs are currently installed."
-msgstr ""
+msgstr "SDK зараз встановлено."
 
 #: ../../../ETS2LA.UI/Utils.cs:73
 #: ../../../ETS2LA.UI/Pages/Settings/Backup.razor:27
@@ -2417,48 +2610,52 @@ msgstr ""
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:270
 #: ../../../ETS2LA.UI/Pages/Settings/Telemetry.razor:16
 msgid "Restart Required"
-msgstr ""
+msgstr "Потрібен перезапуск"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/SDKReminderStep.razor:21
 msgid "I understand"
-msgstr ""
+msgstr "Розумію"
 
 #: ../../../ETS2LA.Game/Installation.cs:325
 #, csharp-format
 msgid "No map data found for installation at '{0}'. Is the installation valid?"
 msgstr ""
+"Даних карти для встановлення за шляхом '{0}' не знайдено. Встановлення "
+"дійсне?"
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:109
 msgid "Please log in before using the chatbot."
-msgstr ""
+msgstr "Увійдіть, будь ласка, перш ніж користуватися чатботом."
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:446
 #, csharp-format
 msgid "Error rendering context menu for window {0}: {1}"
-msgstr ""
+msgstr "Помилка відображення контекстного меню для вікна {0}: {1}"
 
 #: ../../../ETS2LA.Audio/AudioHandler.cs:222
 msgid "Audio playback canceled"
-msgstr ""
+msgstr "Відтворення звуку скасовано"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/SecondWebsiteNotice.razor:24
 msgid ""
 "Our application is regularly stolen and cloned by vibe coders. If you have "
 "paid for access, you may have been scammed."
 msgstr ""
+"Наш застосунок регулярно крадуть і клонують vibe-програмісти. Якщо ви "
+"заплатили за доступ, вас могли обдурити."
 
 #: ../../../ETS2LA.State/Units.cs:213
 #: ../../../ETS2LA.State/Units.cs:217
 msgid "kilograms"
-msgstr ""
+msgstr "кілограмів"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:162
 msgid "Username Taken"
-msgstr ""
+msgstr "Ім'я користувача зайняте"
 
 #: ../../../ETS2LA.State/Units.cs:267
 msgid "ft"
-msgstr ""
+msgstr "фт"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:323
 #, csharp-format
@@ -2466,12 +2663,15 @@ msgid ""
 "Failed to clean plugin shadow directory [gray]{0}[/], it will be removed on "
 "the next startup: {1}"
 msgstr ""
+"Не вдалося очистити тіньову теку плагіна [gray]{0}[/], її буде видалено під "
+"час наступного запуску: {1}"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:390
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:429
 #, csharp-format
 msgid "Cannot enable plugin {0} because dependency {1} failed to enable."
 msgstr ""
+"Неможливо увімкнути плагін {0}, оскільки залежність {1} не вдалося увімкнути."
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:118
 #, csharp-format
@@ -2482,27 +2682,29 @@ msgstr[1] ""
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:407
 msgid "Max Render Distance"
-msgstr ""
+msgstr "Максимальна дальність відображення"
 
 #: ../../../ETS2LA.UI/Pages/Error.razor:22
 msgid ""
 "Gateway timeout. The server was acting as a gateway or proxy and did not "
 "receive a timely response from the upstream server."
 msgstr ""
+"Час очікування шлюзу вичерпано. Сервер діяв як шлюз або проксі та не отримав "
+"вчасної відповіді від вищого сервера."
 
 #: ../../../ETS2LA.State/Units.cs:237
 #: ../../../ETS2LA.State/Units.cs:311
 msgid "psi"
-msgstr ""
+msgstr "psi"
 
 #: ../../../ETS2LA.Game/Installation.cs:186
 #, csharp-format
 msgid "An error occurred while loading file '{0}': {1}"
-msgstr ""
+msgstr "Під час завантаження файлу '{0}' сталася помилка: {1}"
 
 #: ../../../ETS2LA.Controls/Defaults.cs:41
 msgid "Next/OK"
-msgstr ""
+msgstr "Далі/OK"
 
 #: ../../../ETS2LA/Program.cs:68
 msgid ""
@@ -2510,38 +2712,43 @@ msgid ""
 "you use 3rd party plugins. Select Yes to continue anyway and accept the "
 "risk."
 msgstr ""
+"ETS2LA працює з правами системного адміністратора. Це створює ризик для "
+"вашої системи, якщо ви використовуєте сторонні плагіни. Виберіть «Так», щоб "
+"продовжити та прийняти ризик."
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PluginStep.razor:42
 msgid "Recommended Plugins"
-msgstr ""
+msgstr "Рекомендовані плагіни"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:88
 msgid "Failed to remove account. Please try again."
-msgstr ""
+msgstr "Не вдалося видалити обліковий запис. Спробуйте ще раз."
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:58
 msgid "Game added"
-msgstr ""
+msgstr "Гру додано"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:203
 msgid ""
 "The maximum speed ETS2LA will accelerate to. It might still drift over this "
 "limit due to momentum."
 msgstr ""
+"Максимальна швидкість, до якої ETS2LA розганятиметься. Через інерцію вона "
+"все ж може перевищити цю межу."
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:33
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Політика конфіденційності"
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:260
 #, csharp-format
 msgid "You are permanently banned.<br/>Reason: {0}"
-msgstr ""
+msgstr "Вас назавжди заблоковано.<br/>Причина: {0}"
 
 #: ../../../ETS2LA.Game/Installation.cs:370
 #, csharp-format
 msgid "Unloading parsed map data for installation at '{0}'"
-msgstr ""
+msgstr "Вивантаження оброблених даних карти для встановлення за шляхом '{0}'"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:88
 msgid ""
@@ -2549,10 +2756,13 @@ msgid ""
 "your mods are not loading properly, try enabling this option. This is known "
 "to be required for RusMap."
 msgstr ""
+"Деякі моди додають окремі карти, як-от japan.mbd або russia.mbd. Якщо ваші "
+"моди завантажуються неправильно, спробуйте увімкнути цю опцію. Відомо, що "
+"вона потрібна для RusMap."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:15
 msgid "Extreme"
-msgstr ""
+msgstr "Максимальна"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:312
 #, csharp-format
@@ -2560,42 +2770,49 @@ msgid ""
 "Cannot uninstall plugin with ID {0} because the following installed plugins "
 "depend on it: {1}"
 msgstr ""
+"Неможливо видалити плагін з ID {0}, оскільки від нього залежать такі "
+"встановлені плагіни: {1}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:156
 #, csharp-format
 msgid ""
 "You are currently logged in as <span class=\"text-text-l\">{0}</span>. [{1}]"
-msgstr ""
+msgstr "Ви зараз увійшли як <span class=\"text-text-l\">{0}</span>. [{1}]"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Backup.razor:43
 msgid "Restore from Cloud"
-msgstr ""
+msgstr "Відновити з хмари"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:197
 msgid ""
 "We will pause the game when we detect instability or the steering is "
 "unresponsive / disables itself for other reasons."
 msgstr ""
+"Гра буде призупинена, якщо виявлено нестабільність або керування не реагує "
+"чи вимикається з інших причин."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Experiments.razor:37
 msgid ""
 "Render the vision cameras in the game world. This is useful for debugging, "
 "but can cause performance issues."
 msgstr ""
+"Відображати камери бачення ігровому світі. Корисно для налагодження, але "
+"може погіршити продуктивність."
 
 #: ../../../ETS2LA.Game/Installation.cs:498
 #, csharp-format
 msgid "Deleted '{0}'"
-msgstr ""
+msgstr "Видалено '{0}'"
 
 #: ../../../ETS2LA.Game/Telemetry/Program.cs:159
 msgid "Open SDK Settings"
-msgstr ""
+msgstr "Відкрити налаштування SDK"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/ControlsStep.razor:44
 #, csharp-format
 msgid "Target Speed: <span class=\"text-text-accent font-bold\">{0} {1}</span>"
 msgstr ""
+"Цільова швидкість: <span class=\"text-text-accent font-bold\">{0} {1}</span>"
 
 #: ../../../ETS2LA.Game/SDK/Camera.cs:130
 #: ../../../ETS2LA.Game/SDK/Navigation.cs:122
@@ -2604,52 +2821,54 @@ msgstr ""
 #: ../../../ETS2LA.Game/SDK/Traffic.cs:159
 #, csharp-format
 msgid "Error initializing memory mapped file: {0}"
-msgstr ""
+msgstr "Помилка ініціалізації файлу з відображенням у пам'яті: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/ControlsStep.razor:43
 #, csharp-format
 msgid "Assist Mode: <span class=\"text-text-accent font-bold\">{0}</span>"
-msgstr ""
+msgstr "Режим помічника: <span class=\"text-text-accent font-bold\">{0}</span>"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:204
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:212
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:217
 #, csharp-format
 msgid "Failed to load plugin from [gray]{0}[/]: {1}"
-msgstr ""
+msgstr "Не вдалося завантажити плагін з [gray]{0}[/]: {1}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Telemetry.razor:28
 msgid "View Public Telemetry"
-msgstr ""
+msgstr "Переглянути публічну телеметрію"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Audio.razor:32
 msgid "Adjust the volume of the audio output."
-msgstr ""
+msgstr "Регулює гучність звукового виводу."
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:117
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:288
 msgid "Thinking..."
-msgstr ""
+msgstr "Міркування..."
 
 #: ../../../ETS2LA.Networking/Updates/Handler.cs:135
 #, csharp-format
 msgid ""
 "Selected update source '{0}' not found, defaulting to first available source."
 msgstr ""
+"Вибране джерело оновлень '{0}' не знайдено, використано перше доступне "
+"джерело."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:126
 msgid "SET Behaviour"
-msgstr ""
+msgstr "Поведінка SET"
 
 #: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:133
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:113
 #, csharp-format
 msgid "Registered control: {0} [gray italic]({1})[/]"
-msgstr ""
+msgstr "Зареєстровано керування: {0} [gray italic]({1})[/]"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:366
 msgid "Keybind is Toggle"
-msgstr ""
+msgstr "Комбінація клавіш — перемикач"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/SDKReminderStep.razor:17
 msgid ""
@@ -2657,35 +2876,38 @@ msgid ""
 "font-bold\">every game update</span>. You'll find the installation page in the "
 "settings."
 msgstr ""
+"Вам доведеться перевстановлювати SDK після <span class=\"text-text-accent "
+"font-bold\">кожного оновлення гри</span>. Сторінку встановлення ви знайдете "
+"в налаштуваннях."
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:62
 msgid "Please see the logs for more information."
-msgstr ""
+msgstr "Дивіться журнали для докладнішої інформації."
 
 #: ../../../ETS2LA.Game/Telemetry/Program.cs:168
 msgid "Start Game"
-msgstr ""
+msgstr "Запустити гру"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Controls.razor:168
 msgid "Binding Timed Out"
-msgstr ""
+msgstr "Прив'язка скасована за часом"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:276
 #: ../../../ETS2LA.UI/Pages/Home.razor:288
 msgid "Thank you to the following people for their ongoing support:"
-msgstr ""
+msgstr "Дякуємо таким людям за постійну підтримку:"
 
 #: ../../../ETS2LA.UI/Pages/Plugins/Catalogue.razor:132
 msgid "Changes will take effect after restarting the application."
-msgstr ""
+msgstr "Зміни набудуть чинності після перезапуску застосунку."
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/FinishStep.razor:28
 msgid "Use this button to extend the sidebar."
-msgstr ""
+msgstr "Використовуйте цю кнопку, щоб розширити бічну панель."
 
 #: ../../../ETS2LA.State/Program.cs:112
 msgid "Lane Assist Only"
-msgstr ""
+msgstr "Лише асистент смуги"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/DisclaimerStep1.razor:17
 msgid ""
@@ -2693,97 +2915,102 @@ msgid ""
 "find issues with it's driving and safety. <span class=\"text-text-accent "
 "font-bold\">Do not leave ETS2LA unattended, especially in multiplayer.</span>"
 msgstr ""
+"Це вельми експериментальна програма. ETS2LA не ідеальна, тому ви зіткнетеся "
+"з проблемами водіння й безпеки. <span class=\"text-text-accent font-bold\""
+">Не залишайте ETS2LA без нагляду, особливо в багатокористувацькому "
+"режимі.</span>"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/SecondWebsiteNotice.razor:23
 msgid "Scammer Notice"
-msgstr ""
+msgstr "Попередження про шахраїв"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:442
 #, csharp-format
 msgid "Tried to enable {0}, but it was not found among loaded plugins."
-msgstr ""
+msgstr "Спроба увімкнути {0}, але серед завантажених плагінів його не знайдено."
 
 #: ../../../ETS2LA.Networking/Settings/Client.cs:98
 #: ../../../ETS2LA.Networking/Settings/Client.cs:111
 #, csharp-format
 msgid "Failed to load settings from cloud: {0}"
-msgstr ""
+msgstr "Не вдалося завантажити налаштування з хмари: {0}"
 
 #: ../../../ETS2LA.Game/Installation.cs:186
 msgid ""
 "Parsing will continue, however information contained in this file won't be "
 "available to ETS2LA."
 msgstr ""
+"Обробка триватиме, але інформація з цього файлу не буде доступна ETS2LA."
 
 #: ../../../ETS2LA.UI/Shared/Components/Dropdown.razor:95
 msgid "No options selected"
-msgstr ""
+msgstr "Опції не вибрано"
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:45
 msgid "The selected file is not a core.scs file."
-msgstr ""
+msgstr "Вибраний файл не є файлом core.scs."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Backup.razor:40
 msgid "Manual Backup and Restore"
-msgstr ""
+msgstr "Ручне резервне копіювання та відновлення"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:55
 msgid "You have successfully logged out."
-msgstr ""
+msgstr "Ви успішно вийшли з облікового запису."
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:81
 msgid "This game was found at"
-msgstr ""
+msgstr "Цю гру знайдено за шляхом"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:308
 msgid "Translated by:"
-msgstr ""
+msgstr "Переклав:"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:96
 msgid "Data Quality"
-msgstr ""
+msgstr "Якість даних"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/OverlayStep.razor:22
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:334
 msgid "Overlay"
-msgstr ""
+msgstr "Оверлей"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:279
 #, csharp-format
 msgid "Error in AR OpenGL pass: {0}"
-msgstr ""
+msgstr "Помилка в OpenGL-проході AR: {0}"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:33
 msgid "General"
-msgstr ""
+msgstr "Загальні"
 
 #: ../../../ETS2LA.Game/Installation.cs:525
 #, csharp-format
 msgid "Failed to uninstall SDK from '{0}' to '{1}': {2}"
-msgstr ""
+msgstr "Не вдалося видалити SDK з '{0}' до '{1}': {2}"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:489
 #, csharp-format
 msgid "Inner Exception: {0}"
-msgstr ""
+msgstr "Внутрішній виняток: {0}"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:146
 #, csharp-format
 msgid "Plugin with ID {0} not found."
-msgstr ""
+msgstr "Плагін з ID {0} не знайдено."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:218
 msgid "One Time Password"
-msgstr ""
+msgstr "Одноразовий пароль"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:301
 msgid "Units and Language"
-msgstr ""
+msgstr "Одиниці та мова"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:195
 #, csharp-format
 msgid "Loaded plugin: [gray]{0}[/] from [gray]{1}[/]."
-msgstr ""
+msgstr "Завантажено плагін: [gray]{0}[/] з [gray]{1}[/]."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:348
 msgid ""
@@ -2791,143 +3018,154 @@ msgid ""
 "monitors, you can select which one to use here. Please select the monitor the game "
 "is running on, and ensure the game is in fullscreen."
 msgstr ""
+"Монітор, на якому відображатиметься оверлей ETS2LA. Якщо у вас кілька "
+"моніторів, тут можна вибрати потрібний. Виберіть монітор, на якому запущена "
+"гра, і переконайтеся, що гра працює в повноекранному режимі."
 
 #: ../../../ETS2LA.UI/Pages/Error.razor:14
 msgid ""
 "You do not have permission to access this resource. The server understood the "
 "request but refuses to authorize it."
 msgstr ""
+"У вас немає дозволу на доступ до цього ресурсу. Сервер зрозумів запит, але "
+"відмовляє в авторизації."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:188
 msgid "Registration Error"
-msgstr ""
+msgstr "Помилка реєстрації"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:307
 msgid "Display Language"
-msgstr ""
+msgstr "Мова відображення"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:220
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:232
 msgid "Speedlimit Offset"
-msgstr ""
+msgstr "Зсув обмеження швидкості"
 
 #: ../../../ETS2LA.Networking/Updates/Handler.cs:114
 #, csharp-format
 msgid "Changed update source to '{0}'."
-msgstr ""
+msgstr "Джерело оновлень змінено на '{0}'."
 
 #: ../../../ETS2LA.Game/Program.cs:195
 #, csharp-format
 msgid "Removing manually added installation at '{0}'"
-msgstr ""
+msgstr "Видалення вручну доданого встановлення за шляхом '{0}'"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:606
 #, csharp-format
 msgid "Initializing GLFW Version: {0}"
-msgstr ""
+msgstr "Ініціалізація GLFW, версія: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Experiments.razor:36
 msgid "Render Vision Cameras"
-msgstr ""
+msgstr "Відображати камери бачення"
 
 #: ../../../ETS2LA.Game/Installation.cs:203
 #, csharp-format
 msgid "Failed to unpack mod '{0}'"
-msgstr ""
+msgstr "Не вдалося розпакувати мод '{0}'"
 
 #: ../../../ETS2LA.State/Program.cs:139
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:17
 msgid "Imperial"
-msgstr ""
+msgstr "Імперська"
 
 #: ../../../ETS2LA.Game/Installation.cs:244
 msgid "Unpacking Mods"
-msgstr ""
+msgstr "Розпакування модів"
 
 #: ../../../ETS2LA.State/Units.cs:258
 msgid "m/s"
-msgstr ""
+msgstr "м/с"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:163
 #, csharp-format
 msgid "The username {0} is already taken. Please choose a different username."
-msgstr ""
+msgstr "Ім'я користувача {0} вже зайняте. Виберіть інше ім'я користувача."
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:339
 #, csharp-format
 msgid "Click to {0} this window"
-msgstr ""
+msgstr "Натисніть, щоб {0} це вікно"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:348
 #, csharp-format
 msgid "Error rendering interaction mode window controls: {0}"
-msgstr ""
+msgstr "Помилка відображення елементів керування вікна в режимі взаємодії: {0}"
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:367
 msgid "Overlay free CPU time percentage"
-msgstr ""
+msgstr "Відсоток вільного часу процесора для оверлея"
 
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:52
 msgid "Invalid directory"
-msgstr ""
+msgstr "Недійсний каталог"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:159
 msgid "Logout"
-msgstr ""
+msgstr "Вийти"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:152
 msgid "Starting download..."
-msgstr ""
+msgstr "Початок завантаження..."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:14
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:22
 msgid "High"
-msgstr ""
+msgstr "Висока"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/EnsureGameClosed.razor:31
 msgid "Game is still running"
-msgstr ""
+msgstr "Гра все ще запущена"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/DisclaimerStep1.razor:15
 msgid "Final Disclaimer <span class=\"description\">1/2</span>"
-msgstr ""
+msgstr "Остатнє застереження <span class=\"description\">1/2</span>"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:37
 msgid "• ETS2LA Developers, contact@ets2la.com, Poland."
-msgstr ""
+msgstr "• ETS2LA Developers, contact@ets2la.com, Польща."
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:308
 msgid ""
 "Translate news articles to your selected display language. This may take a "
 "while depending on the number of articles and your internet connection."
 msgstr ""
+"Перекладати новинні статті вибраною мовою відображення. Це може тривати "
+"деякий час залежно від кількості статей і вашого інтернет-з'єднання."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:199
 msgid "You are not logged in. Open this page again to login."
-msgstr ""
+msgstr "Ви не ввійшли. Відкрийте цю сторінку знову, щоб увійти."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:165
 msgid "Only copy this to trusted websites, it can do ANYTHING on your behalf."
 msgstr ""
+"Копіюйте це лише на довірені вебсайти, адже воно може зробити ВСЕ від вашого "
+"імені."
 
 #: ../../../ETS2LA.Game/Installation.cs:350
 msgid "Map Data Parsed"
-msgstr ""
+msgstr "Дані карти оброблено"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:168
 msgid ""
 "Adjust the distance ETS2LA will try to maintain from the vehicle in front of "
 "you when using Adaptive Cruise Control."
 msgstr ""
+"Регулює дистанцію, яку ETS2LA намагатиметься підтримувати до попереду йде "
+"транспортного засобу в режимі адаптивного круїз-контролю."
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:159
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:87
 msgid "Unknown Version"
-msgstr ""
+msgstr "Невідома версія"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:233
 msgid "ETS2LA will offset the speedlimit by this percentage."
-msgstr ""
+msgstr "ETS2LA змінюватиме обмеження швидкості на цей відсоток."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:107
 msgid ""
@@ -2935,15 +3173,18 @@ msgid ""
 "amounts of RAM, and may cause your system to become unstable. Please select "
 "a lower fidelity."
 msgstr ""
+"У вашій системі менше 20 ГБ ОЗП. Максимальна точність даних використовує "
+"значні обсяги ОЗП і може призвести до нестабільності системи. Виберіть нижчу "
+"точність."
 
 #: ../../../ETS2LA.Game/Installation.cs:505
 #, csharp-format
 msgid "Successfully uninstalled SDK version '{0}' from '{1}'"
-msgstr ""
+msgstr "Успішно видалено версію SDK '{0}' з '{1}'"
 
 #: ../../../ETS2LA.Overlay/Window/StateWindow.cs:50
 msgid "Desired Speed: "
-msgstr ""
+msgstr "Бажана швидкість: "
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:157
 #, csharp-format
@@ -2951,27 +3192,31 @@ msgid ""
 "Your token will expire on <span class=\"text-text-l\">{0}</span>, you'll be "
 "asked to login again then."
 msgstr ""
+"Термін дії вашого токена спливає <span class=\"text-text-l\">{0}</span>, "
+"після цього вам запропонують увійти знову."
 
 #: ../../../ETS2LA.State/Units.cs:191
 #: ../../../ETS2LA.State/Units.cs:195
 msgid "meters"
-msgstr ""
+msgstr "метрів"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:113
 msgid ""
 "An error occurred while trying to remove your account. Please try again "
 "later. Error: "
 msgstr ""
+"Під час видалення облікового запису сталася помилка. Спробуйте пізніше. "
+"Помилка: "
 
 #: ../../../ETS2LA.Game/Installation.cs:432
 #, csharp-format
 msgid "Deleted old SDK file '{0}'"
-msgstr ""
+msgstr "Видалено старий файл SDK '{0}'"
 
 #: ../../../ETS2LA.State/Units.cs:224
 #: ../../../ETS2LA.State/Units.cs:298
 msgid "°C"
-msgstr ""
+msgstr "°C"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:157
 #, csharp-format
@@ -2983,42 +3228,42 @@ msgstr[1] ""
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:189
 msgid ""
 "An error occurred while trying to register. Please try again later. Error: "
-msgstr ""
+msgstr "Під час реєстрації сталася помилка. Спробуйте пізніше. Помилка: "
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:129
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:58
 msgid "Checking for updates..."
-msgstr ""
+msgstr "Перевірка оновлень..."
 
 #: ../../../ETS2LA.Audio/AudioHandler.cs:241
 msgid "No audio output device available"
-msgstr ""
+msgstr "Немає доступного пристрою звукового виводу"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:78
 msgid "Catalogue"
-msgstr ""
+msgstr "Каталог"
 
 #: ../../../ETS2LA.Backend/Program.cs:40
 msgid "Starting ETS2LA..."
-msgstr ""
+msgstr "Запуск ETS2LA..."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:188
 msgid ""
 "How ETS2LA will warn you about exceeding the speed limit by a major amount."
-msgstr ""
+msgstr "Як ETS2LA попереджатиме вас про значне перевищення обмеження швидкості."
 
 #: ../../../ETS2LA.Game/Installation.cs:332
 #, csharp-format
 msgid "Finished parsing installation at '{0}'"
-msgstr ""
+msgstr "Обробку встановлення за шляхом '{0}' завершено"
 
 #: ../../../ETS2LA.Overlay/Window/StateWindow.cs:44
 msgid "Assist Level: "
-msgstr ""
+msgstr "Рівень допомоги: "
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:248
 msgid "View Privacy Policy"
-msgstr ""
+msgstr "Переглянути політику конфіденційності"
 
 #: ../../../ETS2LA.UI/Shared/Components/SubscriptionGate.razor:33
 msgid ""
@@ -3026,113 +3271,124 @@ msgid ""
 "has an active subscription. You can manage your subscription through the "
 "account settings page."
 msgstr ""
+"У вас немає доступу до цих функцій. Увійдіть в обліковий запис з активною "
+"підпискою. Керувати підпискою можна на сторінці налаштувань облікового "
+"запису."
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:375
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:414
 #, csharp-format
 msgid "Cannot enable plugin {0} because dependency {1} was not found."
-msgstr ""
+msgstr "Неможливо увімкнути плагін {0}, оскільки залежність {1} не знайдено."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Updates.razor:136
 #, csharp-format
 msgid "Download progress: {0}% ({1} / {2})"
-msgstr ""
+msgstr "Прогрес завантаження: {0}% ({1} / {2})"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:125
 msgid "Keybind Behaviour"
-msgstr ""
+msgstr "Поведінка комбінації клавіш"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/WelcomeStep.razor:73
 msgid "Next"
-msgstr ""
+msgstr "Далі"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:317
 msgid ""
 "Your session has expired or you don't have a connection to our servers. "
 "Please log in again if you wish to use server-side features."
 msgstr ""
+"Термін дії сесії минув, або немає з'єднання з нашими серверами. Увійдіть "
+"знову, якщо хочете користуватися серверними функціями."
 
 #: ../../../ETS2LA.Overlay/Window/DemoWindow.cs:13
 msgid "Demo Window"
-msgstr ""
+msgstr "Демо-вікно"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:329
 msgid ""
 "Allow ETS2LA's window to run on Wayland. Wayland might cause compatibility "
 "issues, however you might want to try to enable this option."
 msgstr ""
+"Дозволити вікну ETS2LA працювати у Wayland. Wayland може спричиняти проблеми "
+"з сумісністю, але ви можете спробувати увімкнути цю опцію."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Backup.razor:28
 msgid ""
 "Restoring settings from the cloud requires a restart of ETS2LA to take "
 "effect. Restart now?"
 msgstr ""
+"Відновлення налаштувань з хмари набуде чинності після перезапуску ETS2LA. "
+"Перезапустити зараз?"
 
 #: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:82
 msgid "Help"
-msgstr ""
+msgstr "Довідка"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:343
 #, csharp-format
 msgid "Skipped stale plugin shadow directory [gray]{0}[/]: {1}"
-msgstr ""
+msgstr "Пропущено застарілу тіньову теку плагіна [gray]{0}[/]: {1}"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:316
 msgid ""
 "The zoom level of the ETS2LA window. This can be used to scale the window to "
 "your monitor's DPI settings."
 msgstr ""
+"Рівень масштабу вікна ETS2LA. Це можна використовувати, щоб адаптувати вікно "
+"до налаштувань DPI вашого монітора."
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:265
 #, csharp-format
 msgid "You are blocked until {1}.<br/>Reason: {0}"
-msgstr ""
+msgstr "Вас заблоковано до {1}.<br/>Причина: {0}"
 
 #: ../../../ETS2LA.Controls/Defaults.cs:21
 msgid "Decrease/SET"
-msgstr ""
+msgstr "Зменшення/SET"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:225
 msgid "Finished loading plugins"
-msgstr ""
+msgstr "Завантаження плагінів завершено"
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:207
 #, csharp-format
 msgid "Failed to install dependency {0} for plugin {1}."
-msgstr ""
+msgstr "Не вдалося встановити залежність {0} для плагіна {1}."
 
 #: ../../../ETS2LA.Game/SDK/Semaphores.cs:146
 msgid "Error in semaphore update loop."
-msgstr ""
+msgstr "Помилка в циклі оновлення семафора."
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:372
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:411
 #, csharp-format
 msgid "Missing dependency: {0}"
-msgstr ""
+msgstr "Відсутня залежність: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/DisclaimerStep2.razor:15
 msgid "Final Disclaimer <span class=\"description\">2/2</span>"
-msgstr ""
+msgstr "Остатнє застереження <span class=\"description\">2/2</span>"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:43
 msgid "Logout Failed"
-msgstr ""
+msgstr "Не вдалося вийти"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Assists.razor:143
 #, csharp-format
 msgid "Snap to each 10 {0}"
-msgstr ""
+msgstr "Прив'язка до кожних 10 {0}"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:70
 #, csharp-format
 msgid "Created plugin directory: [gray]{0}[/]"
-msgstr ""
+msgstr "Створено теку плагіна: [gray]{0}[/]"
 
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:460
 #, csharp-format
 msgid "Enabled plugin: [bold]{0}[/]"
-msgstr ""
+msgstr "Увімкнено плагін: [bold]{0}[/]"
 
 #: ../../../ETS2LA.UI/Utils.cs:74
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:35
@@ -3144,10 +3400,12 @@ msgid ""
 "Changing this option requires a restart of ETS2LA to take effect. Restart "
 "now?"
 msgstr ""
+"Зміна цієї опції набуде чинності після перезапуску ETS2LA. Перезапустити "
+"зараз?"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:293
 msgid "And to those who've decided to remain anonymous!"
-msgstr ""
+msgstr "І тим, хто вирішив залишитися анонімним!"
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:41
 msgid ""
@@ -3155,50 +3413,57 @@ msgid ""
 "we don't even collect it. However, we are still obligated to display and "
 "acquire your consent before proceeding."
 msgstr ""
+"Ми не продаємо й не передаємо ваші персональні дані третім особам, фактично "
+"ми навіть їх не збираємо. Однак ми все одно зобов'язані показати це вам і "
+"отримати згоду перед продовженням."
 
 #: ../../../ETS2LA.Networking/Plugins/Client.cs:77
 msgid "Plugin Installer"
-msgstr ""
+msgstr "Встановник плагінів"
 
 #: ../../../ETS2LA.Game/Installation.cs:445
 #, csharp-format
 msgid "Successfully installed SDK version '{0}' to '{1}'"
-msgstr ""
+msgstr "Успішно встановлено версію SDK '{0}' до '{1}'"
 
 #: ../../../ETS2LA.State/Program.cs:384
 #: ../../../ETS2LA.State/Program.cs:434
 msgid "All driving assists have been enabled."
-msgstr ""
+msgstr "Усі помічники водіння увімкнено."
 
 #: ../../../ETS2LA.Overlay/Window/StateWindow.cs:51
 msgid "Display Units: "
-msgstr ""
+msgstr "Одиниці відображення: "
 
 #: ../../../ETS2LA.UI/Pages/Settings/Display.razor:308
 msgid ""
 "The language ETS2LA will be displayed at. Translations are provided by the "
 "community, we cannot guarantee their accuracy."
 msgstr ""
+"Мова, якою відображатиметься ETS2LA. Переклади надає спільнота, ми не можемо "
+"гарантувати їхню точність."
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:148
 msgid ""
 "Warning: Your system has less than 20GB of RAM. You can only select up to "
 "High."
 msgstr ""
+"Попередження: у вашій системі менше 20 ГБ ОЗП. Ви можете вибрати щонайбільше "
+"Високу точність."
 
 #: ../../../ETS2LA.Overlay/Overlay.cs:322
 #: ../../../ETS2LA.Overlay/Overlay.cs:324
 msgid "Interaction Mode"
-msgstr ""
+msgstr "Режим взаємодії"
 
 #: ../../../ETS2LA.Game/Installation.cs:198
 #, csharp-format
 msgid "Adding mod: {0}"
-msgstr ""
+msgstr "Додавання моду: {0}"
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:266
 msgid "Like ETS2LA?"
-msgstr ""
+msgstr "Подобається ETS2LA?"
 
 #: ../../../ETS2LA.UI/Pages/Settings/Experiments.razor:41
 msgid ""
@@ -3207,6 +3472,10 @@ msgid ""
 "of the game. If you enable this and it doesn't work, please report the issue "
 "on our Discord server."
 msgstr ""
+"Дозволяє ETS2LA керувати газом і гальмом шляхом прямого редагування пам'яті. "
+"На деяких системах це може не працювати, але дає змогу керувати навіть у "
+"згорнутому вікні гри. Якщо ви увімкнете це й воно не працюватиме, повідомте "
+"про проблему на нашому сервері Discord."
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:299
 msgid "Show Plugin Updates"
