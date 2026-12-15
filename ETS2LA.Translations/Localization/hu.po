@@ -1,11 +1,12 @@
 # H4ck3r_pr0_g4m3r <hpg@ets2la.com>, 2026.
 # delilevente <delilevente@ets2la.com>, 2026.
+# Tema <tema@ets2la.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: ETS2LA\n"
 "POT-Creation-Date: 2026-11-26 19:49:21+0200\n"
-"PO-Revision-Date: 2026-11-09 19:43+0000\n"
-"Last-Translator: delilevente <delilevente@ets2la.com>\n"
+"PO-Revision-Date: 2026-12-15 07:13+0000\n"
+"Last-Translator: Tema <tema@ets2la.com>\n"
 "Language-Team: Hungarian <http://weblate.ets2la.com/projects/ets2la/ets2la/"
 "hu/>\n"
 "Language: hu\n"
@@ -19,21 +20,24 @@ msgid ""
 "This setting drops redundant information while maintaining most detail "
 "objects (such as signs). Includes all hidden and AI only roads."
 msgstr ""
+"Ez a beállítás elhagyja a felesleges információkat, miközben a legtöbb "
+"részletobjektumot (például táblákat) megtartja. Tartalmazza az összes "
+"rejtett és csak AI által használt utat."
 
 msgid "Unknown Control ID"
-msgstr ""
+msgstr "Ismeretlen vezérlőazonosító"
 
 msgid "Sorry"
 msgstr "Elnézést"
 
 msgid "Stay on Top"
-msgstr ""
+msgstr "Mindig felül"
 
 msgid "Display"
 msgstr "Kijelző"
 
 msgid "Go to Account Settings"
-msgstr ""
+msgstr "Ugrás a fiókbeállításokhoz"
 
 msgid "Overlay Interaction"
 msgstr "Overlay interakció"
@@ -43,54 +47,61 @@ msgstr "SDK telepítése síkertelen"
 
 #, csharp-format
 msgid "Failed to open joystick {0}."
-msgstr ""
+msgstr "Nem sikerült megnyitni a(z) {0}. joystickot."
 
 msgid "Anonymous Telemetry"
-msgstr ""
+msgstr "Névtelen telemetria"
 
 msgid ""
 "Keep the ETS2LA window on top of other windows. If you want to use the "
 "visualization on a single monitor setup, this is recommended."
 msgstr ""
+"Tartsa az ETS2LA ablakát a többi ablak felett. Ha egyetlen monitoros "
+"felállásban szeretné használni a vizualizációt, ez ajánlott."
 
 #, csharp-format
 msgid "Legacy audio path detected: {0}"
-msgstr ""
+msgstr "Régebbi hangútvonal észlelve: {0}"
 
 #, csharp-format
 msgid "Control with ID '{0}' not found for updating bindings."
 msgstr ""
+"A(z) '{0}' azonosítójú vezérlő nem található a hozzárendelések frissítéséhez."
 
 msgid "Monitor"
-msgstr ""
+msgstr "Monitor"
 
 msgid ""
 "Force ETS2LA to load the map on game startup. This can resolve issues where "
 "your game.log.txt is not where ETS2LA expects it."
 msgstr ""
+"Az ETS2LA kényszerítése a térkép betöltésére a játék indításakor. Ez "
+"megoldhatja azokat a problémákat, amikor a game.log.txt nincs ott, ahol az "
+"ETS2LA keresi."
 
 msgid "Gates"
-msgstr ""
+msgstr "Kapuk"
 
 msgid "Game SDK"
 msgstr "SDK"
 
 msgid "Send log"
-msgstr ""
+msgstr "Napló küldése"
 
 #, csharp-format
 msgid "Parsing installation at '{0}' (version: {1})"
-msgstr ""
+msgstr "Telepítés elemzése itt: '{0}' (verzió: {1})"
 
 msgid ""
 "When changing the speed, snap to the nearest 10. i.e. 37 -> 39 -> 40 -> 42..."
 msgstr ""
+"Sebességváltáskor a legközelebbi 10-hez igazít. Pl.: 37 -> 39 -> 40 -> 42..."
 
 msgid "Register"
-msgstr ""
+msgstr "Regisztráció"
 
 msgid "Backup Now"
-msgstr ""
+msgstr "Mentés most"
 
 msgid "kg"
 msgstr "kg"
@@ -100,18 +111,21 @@ msgid ""
 "assist are off, this key acts like SET. Meaning it will set the current "
 "speed to speedlimit."
 msgstr ""
+"Egy lépéssel csökkenti az aktuális célsebességet. Ha a sebességvezérlés és a "
+"sávtartó ki van kapcsolva, ez a gomb a SET funkciót tölti be. Ekkor az "
+"aktuális sebességet a sebességhatárra állítja."
 
 msgid "Logs"
-msgstr ""
+msgstr "Naplók"
 
 msgid "Become a GitHub Sponsor"
-msgstr ""
+msgstr "Legyen GitHub-támogató"
 
 msgid "Game not found"
-msgstr ""
+msgstr "A játék nem található"
 
 msgid "If you've not yet installed it, you can find it in the catalogue."
-msgstr ""
+msgstr "Ha még nem telepítette, megtalálja a katalógusban."
 
 #, csharp-format
 msgid "Installed {0}"
@@ -131,31 +145,35 @@ msgid ""
 "Your username may only contain letters, numbers, underscores, hyphens and "
 "periods, and must start and end with a letter or number."
 msgstr ""
+"A felhasználónév csak betűket, számokat, aláhúzásjeleket, kötőjeleket és "
+"pontokat tartalmazhat, és betűvel vagy számmal kell kezdődnie és végződnie."
 
 msgid ""
 "When the game reports itself being paused, ETS2LA won't render AR elements."
 msgstr ""
+"Amikor a játék szüneteltetnek jelenti magát, az ETS2LA nem jelenít meg AR-"
+"elemeket."
 
 #, csharp-format
 msgid "Connected joystick: [bold]{0}[/] [gray italic]({1})[/]"
 msgstr "Csatlakoztatott joystick: [bold]{0}[/] [gray italic]({1})[/]"
 
 msgid "Username"
-msgstr ""
+msgstr "Felhasználónév"
 
 #, csharp-format
 msgid "Starting binding for control {0} ({1})"
-msgstr ""
+msgstr "Hozzárendelés indítása a(z) {0} ({1}) vezérlőhöz"
 
 #, csharp-format
 msgid "Failed to enable dependency: {0}"
-msgstr ""
+msgstr "Nem sikerült engedélyezni a függőséget: {0}"
 
 msgid "Main"
 msgstr "Fő"
 
 msgid "Only Show Official News"
-msgstr ""
+msgstr "Csak a hivatalos hírek megjelenítése"
 
 #, csharp-format
 msgid ""
@@ -173,18 +191,20 @@ msgstr[1] "{0} utat talált"
 
 #, csharp-format
 msgid "Binding for control {0} ({1}) timed out."
-msgstr ""
+msgstr "A(z) {0} ({1}) vezérlő hozzárendelése lejárt."
 
 msgid "Remove Account"
-msgstr ""
+msgstr "Fiók törlése"
 
 #, csharp-format
 msgid ""
 "Library plugin with ID [gray]{0}[/] is already loaded, skipping duplicate."
 msgstr ""
+"A(z) [gray]{0}[/] azonosítójú könyvtár-plugin már betöltődött, a duplikátum "
+"kihagyva."
 
 msgid "Successfully opened memory for output."
-msgstr ""
+msgstr "A kimenethez tartozó memória sikeresen megnyílt."
 
 msgid "Dashboard"
 msgstr "Irányítópult"
@@ -193,70 +213,82 @@ msgid "Update Available"
 msgstr "Firssítés elérhető"
 
 msgid "Error in navigation update loop."
-msgstr ""
+msgstr "Hiba a navigáció frissítési ciklusában."
 
 msgid ""
 "Warning: Your system has less than 16GB of RAM. You can only select up to "
 "Medium."
 msgstr ""
+"Figyelmeztetés: a rendszerében kevesebb, mint 16 GB RAM van. Legfeljebb "
+"Közepes szintet választhat."
 
 msgid "Window Zoom"
-msgstr ""
+msgstr "Ablak nagyítása"
 
 msgid "Show More Logs"
-msgstr ""
+msgstr "Több napló megjelenítése"
 
 msgid ""
 "Cracked games or demos will block our SDK from loading. They do not work, "
 "and we don't intend to fix this."
 msgstr ""
+"A feltört játékok vagy demók blokkolják az SDK betöltését. Ezek nem "
+"működnek, és nem áll szándékunkban javítani ezen."
 
 msgid "Contact us on Discord"
-msgstr ""
+msgstr "Kapcsolat a Discord szerveren"
 
 msgid "km/h"
 msgstr "km/h"
 
 msgid "Overlay is disabled in settings, skipping initialization."
-msgstr ""
+msgstr "Az overlay le van tiltva a beállításokban, az inicializálás kihagyva."
 
 msgid ""
 "ETS2LA will display information on top of the game. You can interact with "
 "these overlay elements using <span class=\"text-text-accent font-"
 "bold\">Overlay Interaction</span>. Try it!"
 msgstr ""
+"Az ETS2LA a játék fölött jelenít meg információkat. Ezekkel az overlay-"
+"elemekkel az <span class=\"text-text-accent font-bold\">Overlay interakció</"
+"span> segítségével léphet kapcsolatba. Próbálja ki!"
 
 msgid "If you can't interact with the Window, press CTRL+R."
-msgstr ""
+msgstr "Ha nem tud az ablakkal interakcióba lépni, nyomja meg a CTRL+R-t."
 
 msgid "The step size for changing the cruise control speed."
-msgstr ""
+msgstr "A tempomat sebességének változtatásának lépésköze."
 
 msgid "Please enter a username."
-msgstr ""
+msgstr "Kérjük, adjon meg egy felhasználónevet."
 
 #, csharp-format
 msgid "Your username must be at least {0} characters long."
-msgstr ""
+msgstr "A felhasználónévnek legalább {0} karakter hosszúnak kell lennie."
 
 msgid ""
 "Allow ETS2LA's overlay to run on Wayland. Wayland might cause compatibility "
 "issues, however you might want to try to enable this option."
 msgstr ""
+"Engedélyezi, hogy az ETS2LA overlay-e Waylanden fusson. A Wayland "
+"kompatibilitási problémákat okozhat, de érdemes lehet megpróbálni ezt a "
+"beállítást."
 
 msgid "Press anywhere outside the dialog to close it."
-msgstr ""
+msgstr "Kattintson a párbeszédablakon kívülre annak bezárásához."
 
 msgid "Welcome to ETS2LA!"
 msgstr "Üdvözöl az ETS2LA!"
 
 msgid "Account Removal Failed"
-msgstr ""
+msgstr "A fiók törlése sikertelen"
 
 msgid ""
 "<span class=\"text-text-accent\"))>Success!</span> You can find more plugins "
 "in the catalogue later."
 msgstr ""
+"<span class=\"text-text-accent\"))>Siker!</span> További pluginokat később a "
+"katalógusban talál."
 
 msgid "Initializing..."
 msgstr "Telepítés..."
@@ -266,14 +298,17 @@ msgid ""
 "closed</span>. You can start the game after completing the onboarding "
 "process."
 msgstr ""
+"Kérjük, győződjön meg arról, hogy <span class=\"text-text-accent font-bold\""
+">az ETS2 és az ATS zárt állapotban van</span>. A játékot a bevezető folyamat "
+"befejezése után indíthatja el."
 
 #, csharp-format
 msgid "Error rendering window {0}: {1}"
-msgstr ""
+msgstr "Hiba a(z) {0} ablak renderelésekor: {1}"
 
 #, csharp-format
 msgid "Failed to refresh joysticks: {0}"
-msgstr ""
+msgstr "Nem sikerült frissíteni a joystickokat: {0}"
 
 #, csharp-format
 msgid "Error loading '{0}': {1}"
@@ -284,44 +319,47 @@ msgid ""
 "bold\">SDK</span> to get started. Please install the SDK for <span "
 "class=\"text-text-accent font-bold\">at least one game</span> to continue."
 msgstr ""
+"Az ETS2LA használatához telepíteni kell az <span class=\"text-text-accent "
+"font-bold\">SDK-t</span>. Kérjük, telepítse az SDK-t <span class=\"text-text-"
+"accent font-bold\">legalább egy játékhoz</span> a folytatáshoz."
 
 msgid "Enable Memory Output for Pedals"
-msgstr ""
+msgstr "Memóriakimenet engedélyezése a pedálokhoz"
 
 #, csharp-format
 msgid "Successfully updated plugin with ID {0}."
-msgstr ""
+msgstr "A(z) {0} azonosítójú plugin sikeresen frissítve."
 
 msgid "Look in the top left corner."
-msgstr ""
+msgstr "Nézzen a bal felső sarokba."
 
 msgid "Failed to log out. Please try again."
-msgstr ""
+msgstr "Nem sikerült kijelentkezni. Kérjük, próbálja újra."
 
 msgid "Update Information"
-msgstr ""
+msgstr "Frissítési információk"
 
 msgid "Visual"
-msgstr ""
+msgstr "Vizuális"
 
 msgid "Additional"
-msgstr ""
+msgstr "További"
 
 msgid "Install Plugins"
 msgstr "Pluginok telepítése"
 
 msgid "Show Fewer Logs"
-msgstr ""
+msgstr "Kevesebb napló megjelenítése"
 
 msgid "Your login token is invalid or expired."
-msgstr ""
+msgstr "A bejelentkezési token érvénytelen vagy lejárt."
 
 msgid "I won't leave ETS2LA unattended"
-msgstr ""
+msgstr "Nem hagyom felügyelet nélkül az ETS2LA-t"
 
 #, csharp-format
 msgid "Error while downloading update: {0}"
-msgstr ""
+msgstr "Hiba a frissítés letöltésekor: {0}"
 
 msgid "Keyboard"
 msgstr "Billentyűzet"
@@ -329,12 +367,14 @@ msgstr "Billentyűzet"
 #, csharp-format
 msgid "No game executable found in '{0}', not adding it as an installation."
 msgstr ""
+"A(z) '{0}' mappában nem található játék futtatható fájl, nem adjuk hozzá "
+"telepítésként."
 
 msgid "Chime"
-msgstr ""
+msgstr "Csengő"
 
 msgid "Failed to create GLFW window"
-msgstr ""
+msgstr "Nem sikerült létrehozni a GLFW ablakot"
 
 msgid "Fast"
 msgstr "Gyors"
@@ -343,32 +383,35 @@ msgid "Install Update and Restart"
 msgstr "Frissítés telepítése és újraindítás"
 
 msgid "Curve Quality"
-msgstr ""
+msgstr "Görbe minőség"
 
 msgid ""
 "Adjust how ETS2LA will respond to necessary steering changes. This for "
 "example controls how quickly ETS2LA will lane-change."
 msgstr ""
+"Beállítja, hogy az ETS2LA hogyan reagáljon a szükséges kormányzási "
+"változásokra. Ez például azt szabályozza, milyen gyorsan vált sávot az "
+"ETS2LA."
 
 msgid "Logout Successful"
-msgstr ""
+msgstr "Kijelentkezés sikeres"
 
 #, csharp-format
 msgid "Successfully uninstalled plugin with ID {0}."
-msgstr ""
+msgstr "A(z) {0} azonosítójú plugin sikeresen eltávolítva."
 
 msgid "No Update Available"
 msgstr "Nincs elérhető frissítés"
 
 msgid "Exclude Mod"
-msgstr ""
+msgstr "Mod kizárása"
 
 msgid "Performance Overlay"
 msgstr "Teljesítmény overlay"
 
 #, csharp-format
 msgid "Disconnected joystick: [gray italic]({0})[/]"
-msgstr ""
+msgstr "Leválasztott joystick: [gray italic]({0})[/]"
 
 #, csharp-format
 msgid "Update to {0}"
@@ -378,27 +421,35 @@ msgstr "Frissítés erre a verzióra: {0}"
 msgid ""
 "When receiving a speedlimit of {0} {1}, we will set the speed to {2} {3}."
 msgstr ""
+"Ha {0} {1} sebességhatárt kapunk, a sebességet {2} {3} értékre állítjuk."
 
 #, csharp-format
 msgid "Control with ID '{0}' not found for updating axis behavior."
 msgstr ""
+"A(z) '{0}' azonosítójú vezérlő nem található a tengely viselkedésének "
+"frissítéséhez."
 
 msgid "Networking"
-msgstr ""
+msgstr "Hálózat"
 
 msgid ""
 "By clicking <span class=\"font-bold\">Continue</span>, you agree to the "
 "transfer of your possible account information to an international recipient."
 msgstr ""
+"A <span class=\"font-bold\">Folytatás</span> gombra kattintva Ön "
+"beleegyezik, hogy esetleges fiókinformációit nemzetközi címzett részére "
+"továbbítsuk."
 
 #, csharp-format
 msgid ""
 "Press a button or move an axis on your input device to bind it to this "
 "control. This will time out in {0} seconds."
 msgstr ""
+"Nyomjon meg egy gombot, vagy mozgasson egy tengelyt a beviteli eszközén, "
+"hogy hozzárendelje ehhez a vezérlőhöz. Ez {0} másodperc múlva lejár."
 
 msgid "Enable All"
-msgstr ""
+msgstr "Összes engedélyezése"
 
 msgid "Data Parsing"
 msgstr "Adatok kinyerése"
@@ -407,6 +458,8 @@ msgid ""
 "Service unavailable. The server is currently unable to handle the request "
 "due to temporary overloading or maintenance."
 msgstr ""
+"A szolgáltatás nem elérhető. A szerver jelenleg átmeneti túlterhelés vagy "
+"karbantartás miatt nem tudja kiszolgálni a kérést."
 
 msgid "Enabled"
 msgstr "Engedélyezve"
@@ -416,34 +469,46 @@ msgid ""
 "this to off will disable collision avoidance regardless of your enabled "
 "plugins."
 msgstr ""
+"Beállítja, milyen korán próbál az ETS2LA reagálni az esetleges ütközésekre. "
+"Kikapcsolása letiltja az ütközéselkerülést, függetlenül az engedélyezett "
+"pluginoktól."
 
 msgid "The selected file does not exist."
-msgstr ""
+msgstr "A kiválasztott fájl nem létezik."
 
 #, csharp-format
 msgid "Assists Enabled: <span class=\"text-text-accent font-bold\">{0}</span>"
 msgstr ""
+"Engedélyezett asszisztensek: <span class=\"text-text-accent font-bold\""
+">{0}</span>"
 
 msgid ""
 "Only show news articles from official sources, such as the ETS2LA team or "
 "it's developers."
 msgstr ""
+"Csak hivatalos forrásokból származó hírpéldányokat jelenítsen meg, például "
+"az ETS2LA csapattól vagy fejlesztőktől."
 
 msgid ""
 "Memory not available for output, please ensure the game is running and "
 "reinstall the SDK if necessary."
 msgstr ""
+"A memória nem elérhető a kimenethez, kérjük, győződjön meg a játék "
+"futásáról, és szükség esetén telepítse újra az SDK-t."
 
 msgid "All driving assists have been disabled."
-msgstr ""
+msgstr "Minden vezetési asszisztens ki lett kapcsolva."
 
 msgid "Translating release notes..."
-msgstr ""
+msgstr "Kiadási megjegyzések fordítása..."
 
 msgid ""
 "This chatbot is provided for free by <span class=\"text-text-l\">Lun011666</"
 "span>.<br/>For the sake of the community, we ask you not to abuse access."
 msgstr ""
+"Ezt a chatbotot ingyen biztosítja <span class=\"text-text-l\""
+">Lun011666</span>.<br/>A közösség érdekében kérjük, ne éljen vissza a "
+"hozzáféréssel."
 
 #, csharp-format
 msgid "Failed to read version from '{0}': {1}"
@@ -454,36 +519,39 @@ msgstr "Biztos vagy benne?"
 
 #, csharp-format
 msgid "Mod '{0}' has been excluded from future parsing."
-msgstr ""
+msgstr "A(z) '{0}' mod kizárva a jövőbeli feldolgozásból."
 
 #, csharp-format
 msgid "You have successfully logged in as {0}."
-msgstr ""
+msgstr "Sikeresen bejelentkezett {0} felhasználóként."
 
 msgid "Render AR Elements"
-msgstr ""
+msgstr "AR-elemek renderelése"
 
 msgid "Unchanged / Unavailable"
-msgstr ""
+msgstr "Változatlan / Nem elérhető"
 
 msgid ""
 "This key is used to select in UI menus. It also acts as the approval key for "
 "any notifications."
 msgstr ""
+"Ez a gomb a felületek menüiben való kiválasztásra szolgál. Egyben az "
+"értesítések jóváhagyó gombja."
 
 #, csharp-format
 msgid "LoaderException: {0}"
-msgstr ""
+msgstr "LoaderException: {0}"
 
 msgid "Data Fidelity"
-msgstr ""
+msgstr "Adathűség"
 
 #, csharp-format
 msgid "Failed to uninstall current version of plugin with ID {0}."
 msgstr ""
+"Nem sikerült eltávolítani a(z) {0} azonosítójú plugin aktuális verzióját."
 
 msgid "Error retrieving monitor names"
-msgstr ""
+msgstr "Hiba a monitornevek lekérésekor"
 
 msgid "Early"
 msgstr "Korán"
@@ -492,15 +560,17 @@ msgid ""
 "Bad gateway. The server, while acting as a gateway or proxy, received an "
 "invalid response from an inbound server."
 msgstr ""
+"Hibás átjáró. A szerver átjáróként vagy proxiként működve érvénytelen "
+"választ kapott egy bejövő szervertől."
 
 msgid "Already have an account? Log in here."
-msgstr ""
+msgstr "Már van fiókja? Jelentkezzen be itt."
 
 msgid "The server timed out waiting for the request from the client."
-msgstr ""
+msgstr "A szerver időtúllépéssel leállt, miközben a kliens kérésére várt."
 
 msgid "Assists Enabled"
-msgstr ""
+msgstr "Asszisztensek engedélyezve"
 
 msgid "Backend shutdown complete."
 msgstr "Backend leállítva."
@@ -508,67 +578,76 @@ msgstr "Backend leállítva."
 #, csharp-format
 msgid "Control with ID '{0}' not found for event subscription."
 msgstr ""
+"A(z) '{0}' azonosítójú vezérlő nem található az esemény-feliratkozáshoz."
 
 msgid ""
 "Please add the OTP code to your authentication app.<br/><span class=\"text-"
 "text-accent\">Do not close the page before you have added the code. We "
 "cannot recover accounts once they are created!</span>"
 msgstr ""
+"Kérjük, adja hozzá az OTP-kódot a hitelesítő alkalmazásához.<br/><span class"
+"=\"text-text-accent\">Ne zárja be az oldalt, amíg nem adta hozzá a kódot. A "
+"fiókok létrehozása után nem tudjuk visszaállítani őket!</span>"
 
 #, csharp-format
 msgid "Unregistered control: {0} ({1})"
-msgstr ""
+msgstr "Törölt vezérlő: {0} ({1})"
 
 msgid "Contact Us"
-msgstr ""
+msgstr "Kapcsolatfelvétel"
 
 msgid "An error occurred while checking for updates."
-msgstr ""
+msgstr "Hiba történt a frissítések keresésekor."
 
 #, csharp-format
 msgid "Copied '{0}' to '{1}'"
 msgstr "'{0}' másolva ide: '{1}'"
 
 msgid "Clear Console"
-msgstr ""
+msgstr "Konzol törlése"
 
 msgid "show"
 msgstr "Megjelenítsd"
 
 msgid "Select core.scs"
-msgstr ""
+msgstr "core.scs kiválasztása"
 
 msgid "Failed to init ImGui Impl OpenGL3"
-msgstr ""
+msgstr "Nem sikerült inicializálni az ImGui Impl OpenGL3-at"
 
 msgid "Support Multiple Viewports"
-msgstr ""
+msgstr "Több nézetablak támogatása"
 
 msgid ""
 "Consider supporting us by becoming a <span class=\"font-bold text-text-"
 "l\">GitHub Sponsor</span> to cover ongoing development and operational costs."
 msgstr ""
+"Támogassa a fejlesztést <span class=\"font-bold text-text-l\">GitHub-"
+"támogatóként</span>, hogy fedezzük a folyamatos fejlesztés és működés "
+"költségeit."
 
 msgid "You took a wrong turn!"
-msgstr ""
+msgstr "Rossz irányba kanyarodott!"
 
 #, csharp-format
 msgid ""
 "Target speed changed. Current speedlimit: {0} {1}. Offsets are carried over "
 "on speedlimit change."
 msgstr ""
+"A célsebesség megváltozott. Jelenlegi sebességhatár: {0} {1}. Az eltolások "
+"megmaradnak a sebességhatár változásakor."
 
 msgid "Adaptive Cruise Control Only"
-msgstr ""
+msgstr "Csak adaptív tempomat"
 
 msgid "Initializing GLFW..."
 msgstr "GLFW indítása..."
 
 msgid "3D Renderer"
-msgstr ""
+msgstr "3D renderelő"
 
 msgid "SDK Uninstallation Failed"
-msgstr ""
+msgstr "Az SDK eltávolítása sikertelen"
 
 msgid "Max Overlay Framerate"
 msgstr "Overlay maximális képkockasebessége"
@@ -578,21 +657,27 @@ msgid ""
 "How did you get here? What were you even thinking?{0}Do tell us in the {1}"
 "Discord Server{2} or on {3}GitHub{4}."
 msgstr ""
+"Hogy került ide? Min gondolkozott?{0}Mondja el nekünk a {1}Discord "
+"szerveren{2} vagy a {3}GitHub-on{4}."
 
 msgid "You must restart ETS2LA for the font size change to take effect."
 msgstr ""
+"A betűméret változásának érvényesüléséhez újra kell indítania az ETS2LA-t."
 
 msgid "Uninstall"
 msgstr "Eltávolítás"
 
 msgid "Enabled Traffic Rules"
-msgstr ""
+msgstr "Engedélyezett közlekedési szabályok"
 
 msgid ""
 "Anonymous telemetry helps us improve ETS2LA by giving us insights into "
 "users' system specs, crashes, and other usage data. Your data cannot be "
 "identified with any personal information."
 msgstr ""
+"A névtelen telemetria segít az ETS2LA fejlesztésében, mert rálátást biztosít "
+"a rendszerkonfigurációkra, összeomlásokra és egyéb használati adatokra. Az "
+"adatok semmilyen személyes információval nem azonosíthatók."
 
 msgid "SDK Uninstalled"
 msgstr "SDK eltávolítva"
@@ -606,10 +691,14 @@ msgid ""
 "text-accent font-bold\">Please check with your community <i>before</i> using "
 "ETS2LA.</span>"
 msgstr ""
+"Emellett egyes közösségek, például VTC-k, álláskövetők és ranglisták "
+"bizonyos funkciókat vagy az egész ETS2LA-t is betilthatják. <span class"
+"=\"text-text-accent font-bold\">Kérjük, <i>előzetesen</i> érdeklődjön a "
+"közösségénél az ETS2LA használata előtt.</span>"
 
 #, csharp-format
 msgid "Apparent plugin directory {0} does not exist."
-msgstr ""
+msgstr "A megadott pluginmappa {0} nem létezik."
 
 msgid "Visualization"
 msgstr "Vizualizáció"
@@ -624,13 +713,13 @@ msgid "Late"
 msgstr "Későn"
 
 msgid "Please enable the Visualization Sockets plugin."
-msgstr ""
+msgstr "Kérjük, engedélyezze a Visualization Sockets plugint."
 
 msgid "Your account has been successfully removed."
-msgstr ""
+msgstr "A fiókja sikeresen törlésre került."
 
 msgid "Force Map Load"
-msgstr ""
+msgstr "Térkép kényszerített betöltése"
 
 #, csharp-format
 msgid "Failed to uninstall SDK version '{0}' from '{1}': {2}"
@@ -642,29 +731,29 @@ msgstr ""
 "volt."
 
 msgid "Speed Limit Warning"
-msgstr ""
+msgstr "Sebességhatár-figyelmeztetés"
 
 msgid "Your account is not allowed to use the chatbot."
-msgstr ""
+msgstr "A fiókja nem használhatja a chatbotot."
 
 msgid "Speed limit changed"
 msgstr "A sebességhatár megváltozott"
 
 msgid "Your username may not contain repeated separators."
-msgstr ""
+msgstr "A felhasználónév nem tartalmazhat ismételt elválasztójeleket."
 
 #, csharp-format
 msgid "Discovered {0} plugins in total."
 msgid_plural "Discovered {0} plugins in total."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{0} plugint találtunk összesen."
+msgstr[1] "{0} plugint találtunk összesen."
 
 msgid "Failed to init ImGui Impl GLFW"
-msgstr ""
+msgstr "Nem sikerült inicializálni az ImGui Impl GLFW-t"
 
 #, csharp-format
 msgid "Failed to discover Dlls: {0}"
-msgstr ""
+msgstr "Nem sikerült felderíteni a DLL-eket: {0}"
 
 msgid "Not Installed"
 msgstr "Nincs telepítve"
@@ -673,244 +762,277 @@ msgid "gal"
 msgstr "gal"
 
 msgid "Error in camera update loop."
-msgstr ""
+msgstr "Hiba a kamera frissítési ciklusában."
 
 msgid "Enable"
 msgstr "Engedélyezve"
 
 #, csharp-format
 msgid "Loading map data from '{0}'"
-msgstr ""
+msgstr "Térképadatok betöltése innen: '{0}'"
 
 msgid "Warning: Insufficient RAM"
-msgstr ""
+msgstr "Figyelmeztetés: kevés a RAM"
 
 msgid "Error Loading Map Data"
-msgstr ""
+msgstr "Hiba a térképadatok betöltésekor"
 
 msgid ""
 "The following information is sent along with each message to help the "
 "chatbot provide better answers. It does not contain any personal information."
 msgstr ""
+"A következő információkat minden üzenettel együtt elküldjük, hogy a chatbot "
+"jobb válaszokat adhasson. Nem tartalmaz személyes adatokat."
 
 #, csharp-format
 msgid "No update available for plugin with ID {0}."
-msgstr ""
+msgstr "Nincs frissítés a(z) {0} azonosítójú pluginhoz."
 
 msgid "Speed Control Step Size"
-msgstr ""
+msgstr "Sebességvezérlés lépésköze"
 
 msgid "Slow"
 msgstr "Lassú"
 
 msgid "Login Failed"
-msgstr ""
+msgstr "Bejelentkezés sikertelen"
 
 msgid ""
 "Authentication is required. The client must authenticate itself to get the "
 "requested response."
 msgstr ""
+"Hitelesítés szükséges. A kliensnek hitelesítenie kell magát a kért válaszért."
 
 #, csharp-format
 msgid "Connected joystick: [bold]{0}[/] [gray italic]({1}, {2})[/]"
-msgstr ""
+msgstr "Csatlakoztatott joystick: [bold]{0}[/] [gray italic]({1}, {2})[/]"
 
 #, csharp-format
 msgid "Error while checking for updates: {0}"
-msgstr ""
+msgstr "Hiba a frissítések keresésekor: {0}"
 
 msgid "Error Unpacking Mod"
-msgstr ""
+msgstr "Hiba a mod kibontásakor"
 
 msgid "Undetermined"
-msgstr ""
+msgstr "Meghatározatlan"
 
 msgid "meters per second"
 msgstr "méter per másodperc"
 
 msgid "Traffic Lights"
-msgstr ""
+msgstr "Közlekedési lámpák"
 
 msgid "No monitors detected, overlay cannot be initialized."
-msgstr ""
+msgstr "Nem észlelhető monitor, az overlay nem inicializálható."
 
 msgid "Update check skipped, using already cached result."
 msgstr ""
+"Frissítésellenőrzés kihagyva, a gyorsítótárazott eredmény használatával."
 
 msgid "Unable to read the current log."
-msgstr ""
+msgstr "Nem lehet beolvasni az aktuális naplót."
 
 msgid "Open Update Page"
-msgstr ""
+msgstr "Frissítési oldal megnyitása"
 
 #, csharp-format
 msgid "Installed plugin with ID {0} not found."
-msgstr ""
+msgstr "A(z) {0} azonosítójú telepített plugin nem található."
 
 msgid "Audio"
 msgstr "Hang"
 
 msgid "Login Error"
-msgstr ""
+msgstr "Bejelentkezési hiba"
 
 #, csharp-format
 msgid "{0} m/s ({1} in {2})"
-msgstr ""
+msgstr "{0} m/s ({1} itt: {2})"
 
 #, csharp-format
 msgid "Received input from unknown joystick with instance ID {0}."
-msgstr ""
+msgstr "Bemenet érkezett egy ismeretlen joysticktól, példányazonosító: {0}."
 
 msgid ""
 "Adjust how quickly ETS2LA will respond to desired changes in acceleration. "
 "Emergency braking is not affected."
 msgstr ""
+"Beállítja, hogy az ETS2LA milyen gyorsan reagáljon a kívánt "
+"gyorsulásváltozásokra. A vészfékezésre nincs hatással."
 
 msgid "Display Units"
-msgstr ""
+msgstr "Mértékegységek megjelenítése"
 
 msgid "Adjustments"
-msgstr ""
+msgstr "Beállítások"
 
 msgid "State Info"
-msgstr ""
+msgstr "Állapotinformáció"
 
 msgid "Back to Login"
-msgstr ""
+msgstr "Vissza a bejelentkezéshez"
 
 msgid "Contact us on GitHub"
-msgstr ""
+msgstr "Kapcsolat a GitHubon"
 
 #, csharp-format
 msgid "Error in AR rendering: {0}"
-msgstr ""
+msgstr "Hiba az AR renderelésekor: {0}"
 
 msgid ""
 "Some 3rd party websites might want access to your account.<br/>You can press "
 "the button below to display your JWT token."
 msgstr ""
+"Egyes harmadik féltől származó webhelyek hozzáférést kérhetnek a fiókjához.<"
+"br/>Az alábbi gombbal megjelenítheti a JWT tokenjét."
 
 msgid "If you're streaming or recording, now's the time to hide this window."
 msgstr ""
+"Ha közvetítést készít vagy felvételt végez, itt az ideje elrejteni ezt az "
+"ablakot."
 
 msgid "Collision Avoidance"
-msgstr ""
+msgstr "Ütközéselkerülés"
 
 #, csharp-format
 msgid "Monitor {0}: {1}"
-msgstr ""
+msgstr "Monitor {0}: {1}"
 
 msgid ""
 "Disables the overlay entirely. This will fix the black screen issue at the "
 "cost of breaking all features that rely on the overlay, including AR and the "
 "HUD."
 msgstr ""
+"Teljesen letiltja az overlay-t. Ez megoldja a fekete képernyő problémáját, "
+"de az overlay-re támaszkodó összes funkció (például az AR és a HUD) megsérül."
 
 msgid "Overrides"
-msgstr ""
+msgstr "Felülírások"
 
 msgid "Assists Disabled"
-msgstr ""
+msgstr "Asszisztensek kikapcsolva"
 
 msgid ""
 "Cannot save settings to cloud: User is not logged in or JWT token is missing."
 msgstr ""
+"Nem lehet menteni a beállításokat a felhőbe: a felhasználó nincs "
+"bejelentkezve, vagy hiányzik a JWT token."
 
 msgid ""
 "Too many requests. You have sent too many requests in a given amount of time."
-msgstr ""
+msgstr "Túl sok kérés. Túl sok kérést küldött egy adott időtartamon belül."
 
 msgid ""
 "This will disconnect ETS2LA from the game and close the window. You can "
 "minimize the window to keep ETS2LA running."
 msgstr ""
+"Ez leválasztja az ETS2LA-t a játékról és bezárja az ablakot. "
+"Minimalizálhatja az ablakot, hogy az ETS2LA tovább fusson."
 
 #, csharp-format
 msgid "Camera {0} ({1}x{2})"
-msgstr ""
+msgstr "Kamera {0} ({1}x{2})"
 
 msgid "Display JWT Token"
-msgstr ""
+msgstr "JWT token megjelenítése"
 
 msgid "Invalid Input"
-msgstr ""
+msgstr "Érvénytelen bemenet"
 
 msgid ""
 "This setting only loads roads and intersections visible on the in game map. "
 "It discards all other information."
 msgstr ""
+"Ez a beállítás csak a játékbeli térképen látható utakat és kereszteződéseket "
+"tölti be. Minden más információt elhagy."
 
 #, csharp-format
 msgid "Invalid audio job: {0}, does the file exist?"
-msgstr ""
+msgstr "Érvénytelen hangfeladat: {0}, létezik a fájl?"
 
 #, csharp-format
 msgid "Failed to load library plugin from [gray]{0}[/]: {1}"
-msgstr ""
+msgstr "Nem sikerült betölteni a könyvtár-plugint innen: [gray]{0}[/]: {1}"
 
 msgid "Game"
-msgstr ""
+msgstr "Játék"
 
 #, csharp-format
 msgid "Updated bindings for control: {0} ({1}) to Device: {2}, Control: {3}"
 msgstr ""
+"Frissített hozzárendelések a(z) {0} ({1}) vezérlőhöz: eszköz {2}, vezérlő {3}"
 
 msgid ""
 "Driving mode changed, press Cancel/MODE again to cycle through the modes."
 msgstr ""
+"A vezetési mód megváltozott, nyomja meg újra a Cancel/MODE gombot a módok "
+"közötti váltáshoz."
 
 msgid "Pause When Unstable"
-msgstr ""
+msgstr "Szünet instabilitás esetén"
 
 msgid "Stop Rendering When Game is Paused"
-msgstr ""
+msgstr "Renderelés leállítása, ha a játék szünetel"
 
 #, csharp-format
 msgid "File not found: {0}"
-msgstr ""
+msgstr "A fájl nem található: {0}"
 
 msgid "Restart Now"
 msgstr "Újraindítás most"
 
 #, csharp-format
 msgid "New limit {0} {1}"
-msgstr ""
+msgstr "Új határérték: {0} {1}"
 
 msgid "Log sent. Click here to view it."
-msgstr ""
+msgstr "A napló elküldve. Kattintson ide a megtekintéséhez."
 
 #, csharp-format
 msgid "Error playing audio file {0}: {1}"
-msgstr ""
+msgstr "Hiba a(z) {0} hangfájl lejátszásakor: {1}"
 
 msgid "Controls Backend shutdown complete, all controls saved."
 msgstr ""
+"A vezérlők háttérrendszerének leállása befejeződött, minden vezérlő mentve."
 
 msgid ""
 "The units ETS2LA will use when displaying information to a user. Scientific "
 "has only slight differences to metric."
 msgstr ""
+"Az ETS2LA által az információk megjelenítéséhez használt mértékegységek. A "
+"tudományos csak kis mértékben különbözik a metrikustól."
 
 msgid ""
 "Send using <span class=\"text-text-l\">Enter</span>, new line with <span "
 "class=\"text-text-l\">Shift+Enter</span>. Some basic information is sent "
 "along with each message, <span class=\"text-text-l\">click to display</span>."
 msgstr ""
+"Küldés a <span class=\"text-text-l\">Enter</span> gombbal, új sor <span class"
+"=\"text-text-l\">Shift+Enter</span> segítségével. Minden üzenettel alapvető "
+"információkat küldünk, <span class=\"text-text-l\">kattintson a "
+"megjelenítéshez</span>."
 
 #, csharp-format
 msgid "Control with ID '{0}' not found for unregistration."
-msgstr ""
+msgstr "A(z) '{0}' azonosítójú vezérlő nem található a törléshez."
 
 msgid ""
 "I'm sorry, but I cannot answer that question. Please ask something else "
 "ETS2LA related."
 msgstr ""
+"Sajnálom, de nem tudok válaszolni arra a kérdésre. Kérdezzen valami mást, "
+"ami az ETS2LA-hoz kapcsolódik."
 
 msgid ""
 "Your system has less than 16GB of RAM. High data fidelity uses significant "
 "amounts of RAM, and may cause your system to become unstable. Please select "
 "a lower fidelity."
 msgstr ""
+"A rendszerében kevesebb, mint 16 GB RAM van. A magas adathűség jelentős "
+"mennyiségű RAM-ot használ, és instabillá teheti a rendszert. Kérjük, "
+"válasszon alacsonyabb hűséget."
 
 #, csharp-format
 msgid "Failed to shutdown plugin {0}: {1}"
@@ -918,21 +1040,23 @@ msgstr "{0} plugin leállítása sikertelen volt: {1}"
 
 #, csharp-format
 msgid "Plugin with ID {0} not found in available plugins."
-msgstr ""
+msgstr "A(z) {0} azonosítójú plugin nem található az elérhető pluginok között."
 
 msgid "Confirm Account Removal"
-msgstr ""
+msgstr "Fióktörlés megerősítése"
 
 msgid ""
 "Removing your account will delete all your data from our servers. This "
 "action cannot be undone."
 msgstr ""
+"A fiók eltávolítása törli az összes adatát a szervereinkről. Ez a művelet "
+"nem visszavonható."
 
 msgid "Unknown File"
-msgstr ""
+msgstr "Ismeretlen fájl"
 
 msgid "Excluded Mods"
-msgstr ""
+msgstr "Kizárt modok"
 
 msgid "Manager"
 msgstr "Kezelő"
@@ -944,43 +1068,45 @@ msgid "Driving"
 msgstr "Vezetés"
 
 msgid "Failed to initialize SDL3 input backend."
-msgstr ""
+msgstr "Nem sikerült inicializálni az SDL3 bemeneti háttérrendszert."
 
 #, csharp-format
 msgid "{0} not found in supported languages."
-msgstr ""
+msgstr "A(z) {0} nem található a támogatott nyelvek között."
 
 msgid "Assists Enabled: "
-msgstr ""
+msgstr "Asszisztensek engedélyezve: "
 
 #, csharp-format
 msgid "Found {0} prefab"
 msgid_plural "Found {0} prefabs"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{0} előfabrikát találtunk"
+msgstr[1] "{0} előfabrikát találtunk"
 
 msgid "Pascals"
-msgstr ""
+msgstr "Pascal"
 
 msgid "Account Removal Error"
-msgstr ""
+msgstr "Fióktörlési hiba"
 
 msgid "You can enable the plugins we installed in a previous step here."
 msgstr ""
+"Itt engedélyezheti azokat a pluginokat, amelyeket az előző lépésben "
+"telepítettünk."
 
 #, csharp-format
 msgid "Failed to disable {0}: {1}"
-msgstr ""
+msgstr "Nem sikerült letiltani a(z) {0} plugint: {1}"
 
 msgid "Login"
-msgstr ""
+msgstr "Bejelentkezés"
 
 msgid "SDK Installed"
 msgstr "SDK telepítve"
 
 #, csharp-format
 msgid "Bound control {0} ({1}) to device {2} and control {3}"
-msgstr ""
+msgstr "A(z) {0} ({1}) vezérlő hozzárendelve a(z) {2} eszközhöz, {3} vezérlőhöz"
 
 msgid "Current Speed"
 msgstr "Jelenlegi sebesség"
@@ -989,15 +1115,18 @@ msgid "miles per hour"
 msgstr "mérföld per óra"
 
 msgid "Limit Overlay Framerate"
-msgstr ""
+msgstr "Overlay képkockasebességének korlátozása"
 
 msgid ""
 "You'll be asked to save an OTP authentication code after registration. We do "
 "not store or ask for passwords, as those aren't required for authentication."
 msgstr ""
+"Regisztráció után egy OTP hitelesítési kód mentését fogják kérni. Nem "
+"tárolunk és nem kérünk jelszavakat, mert azokra nincs szükség a "
+"hitelesítéshez."
 
 msgid "Test Audio"
-msgstr ""
+msgstr "Hang tesztelése"
 
 msgid "Wiki / FAQ"
 msgstr "Wiki / GYIK"
@@ -1006,48 +1135,55 @@ msgid ""
 "By clicking <span class=\"font-bold\">Continue</span>, you agree to our "
 "Privacy Policy."
 msgstr ""
+"A <span class=\"font-bold\">Folytatás</span> gombra kattintva elfogadja az "
+"Adatvédelmi irányelveinket."
 
 #, csharp-format
 msgid "Failed to install SDK from '{0}' to '{1}': {2}"
-msgstr ""
+msgstr "Nem sikerült telepíteni az SDK-t innen: '{0}' ide: '{1}': {2}"
 
 msgid ""
 "When this key is held, the overlay will receive mouse input and allow you to "
 "interact with it. NOTE: Interaction with items below the overlay is not "
 "possible during this time."
 msgstr ""
+"Amíg ezt a gombot lenyomva tartja, az overlay egérbemenetet kap, és lehetővé "
+"teszi az interakciót. MEGJEGYZÉS: ez idő alatt nem lehet interakcióba lépni "
+"az overlay alatti elemekkel."
 
 msgid ""
 "The request method is recognized by the server but is not supported by the "
 "target resource."
-msgstr ""
+msgstr "A kérési módszert a szerver felismeri, de a célforrás nem támogatja."
 
 msgid "Binding Successful"
-msgstr ""
+msgstr "Sikeres hozzárendelés"
 
 msgid "Disable"
-msgstr ""
+msgstr "Letiltás"
 
 msgid "Controls"
 msgstr "Irányítás"
 
 #, csharp-format
 msgid "Unknown manifest type: {0}"
-msgstr ""
+msgstr "Ismeretlen manifesttípus: {0}"
 
 msgid "Overlay Font Size"
-msgstr ""
+msgstr "Overlay betűméret"
 
 msgid ""
 "Ensure you don't have any mods installed in the root directory. Those have "
 "to be installed in Documents/Euro Truck Simulator 2/mod."
 msgstr ""
+"Győződjön meg arról, hogy nincsenek modok telepítve a gyökérmappába. Azokat "
+"a Documents/Euro Truck Simulator 2/mod mappába kell telepíteni."
 
 msgid "Search for plugins..."
 msgstr "Pluginok keresése..."
 
 msgid "Assists"
-msgstr ""
+msgstr "Asszisztensek"
 
 msgid "SDK Installation"
 msgstr "SDK telepítés"
@@ -1072,36 +1208,47 @@ msgid ""
 "objects (such as signs). Doesn't include any roads / intersections not shown "
 "in the in game map."
 msgstr ""
+"Ez a beállítás elhagyja a felesleges információkat, miközben a legtöbb "
+"részletobjektumot (például táblákat) megtartja. Nem tartalmazza a játékbeli "
+"térképen nem látható utakat és kereszteződéseket."
 
 msgid "bar"
 msgstr "bar"
 
 msgid "Account Removed"
-msgstr ""
+msgstr "Fiók törölve"
 
 msgid ""
 "Couldn't connect to the game. Please open ETS2 or ATS and enable the SDK."
 msgstr ""
+"Nem sikerült csatlakozni a játékhoz. Kérjük, nyissa meg az ETS2-t vagy az "
+"ATS-t, és engedélyezze az SDK-t."
 
 msgid "Button"
 msgstr "Gomb"
 
 msgid "Add Game Manually"
-msgstr ""
+msgstr "Játék hozzáadása kézzel"
 
 msgid ""
 "In most situations, over half of ETS2LA's CPU use is consumed by the "
 "overlay. Limiting the framerate will reduce CPU usage."
 msgstr ""
+"A legtöbb esetben az ETS2LA processzorterhelésének több mint felét az "
+"overlay fogyasztja. A képkockasebesség korlátozása csökkenti a feldolgozó "
+"terhelését."
 
 msgid ""
 "This setting includes all available data, most of which is redundant. <span "
 "class=\"text-warning\">Warning: Extreme uses significant amounts of RAM, "
 "expect over 10GB of usage.</span>"
 msgstr ""
+"Ez a beállítás tartalmazza az összes elérhető adatot, amelyek többsége "
+"felesleges. <span class=\"text-warning\">Figyelmeztetés: az Extrém jelentős "
+"mennyiségű RAM-ot használ, számítson 10 GB feletti használatra.</span>"
 
 msgid "GitHub Sponsorship"
-msgstr ""
+msgstr "GitHub támogatás"
 
 msgid "Restart and Continue"
 msgstr "Újraindítás és folytatás"
@@ -1110,10 +1257,13 @@ msgid ""
 "Using simplified graphics can improve performance on lower-end hardware, or "
 "fix situations in which advanced features like shaders are not supported."
 msgstr ""
+"Az egyszerűsített grafika javíthatja a teljesítményt gyengébb hardveren, "
+"vagy javíthatja azokat a helyzeteket, amikor a fejlettebb funkciók, például "
+"a shaderek nem támogatottak."
 
 #, csharp-format
 msgid "Failed to load map for installation at '{0}'"
-msgstr ""
+msgstr "Nem sikerült betölteni a térképet a(z) '{0}' telepítéshez"
 
 msgid "Not Connected"
 msgstr "Nincs csatlakoztatva"
@@ -1121,6 +1271,7 @@ msgstr "Nincs csatlakoztatva"
 #, csharp-format
 msgid "Plugin with ID [gray]{0}[/] is already loaded, skipping duplicate."
 msgstr ""
+"A(z) [gray]{0}[/] azonosítójú plugin már betöltődött, a duplikátum kihagyva."
 
 msgid "You are running the latest version."
 msgstr "A legfrissebb verziót futtatod."
@@ -1128,42 +1279,53 @@ msgstr "A legfrissebb verziót futtatod."
 #, csharp-format
 msgid "Failed to download plugin with ID {0} from {1}. Status code: {2}"
 msgstr ""
+"Nem sikerült letölteni a(z) {0} azonosítójú plugint innen: {1}. Állapotkód: "
+"{2}"
 
 msgid ""
 "Show news articles about plugin updates, be that official or 3rd party "
 "plugins."
 msgstr ""
+"Hírpéldányok megjelenítése a pluginfrissítésekről, legyenek azok hivatalosak "
+"vagy harmadik féltől származók."
 
 msgid "No plugins found."
-msgstr ""
+msgstr "Nem található plugin."
 
 msgid ""
 "When pressing the SET keybind, what should ETS2LA set as the current cruise "
 "control speed?"
 msgstr ""
+"A SET gomb megnyomásakor milyen sebességre állítsa az ETS2LA a tempomat "
+"jelenlegi sebességét?"
 
 msgid "Allow Wayland"
-msgstr ""
+msgstr "Wayland engedélyezése"
 
 msgid "The selected directory does not exist."
-msgstr ""
+msgstr "A kiválasztott könyvtár nem létezik."
 
 msgid ""
 "Adjust the quality of the curves used for path planning and visualization. "
 "By default this matches the game."
 msgstr ""
+"A pályatervezéshez és vizualizációhoz használt görbék minőségének "
+"beállítása. Alapértelmezés szerint ez megegyezik a játékkal."
 
 msgid "Before we begin."
-msgstr ""
+msgstr "Mielőtt elkezdenénk."
 
 msgid ""
 "This service is not available in your region. <span class=\"hover:underline "
 "hover:cursor-pointer\">Click here to see supported regions.</span>"
 msgstr ""
+"Ez a szolgáltatás nem elérhető az Ön régiójában. <span class="
+"\"hover:underline hover:cursor-pointer\">Kattintson ide a támogatott régiók "
+"megtekintéséhez.</span>"
 
 #, csharp-format
 msgid "Error while applying update: {0}"
-msgstr ""
+msgstr "Hiba a frissítés alkalmazásakor: {0}"
 
 msgid "Following Distance"
 msgstr "Követési távolság"
@@ -1178,85 +1340,103 @@ msgid ""
 "This allows ETS2LA to render in multiple viewports, meaning you can move "
 "overlay windows to any monitor."
 msgstr ""
+"Ez lehetővé teszi, hogy az ETS2LA több nézetablakban rendereljen, azaz az "
+"overlay-ablakokat bármely monitorra átmozgathatja."
 
 msgid ""
 "Select mods that you want to exclude from the data. This can be useful if "
 "you have a mod that is causing issues with the data."
 msgstr ""
+"Válassza ki azokat a modokat, amelyeket ki szeretne zárni az adatokból. Ez "
+"hasznos lehet, ha egy mod problémákat okoz az adatokkal."
 
 msgid ""
 "Adjust the level of detail of the game data we use. Higher values use more "
 "RAM, but include more information. All levels drive the same."
 msgstr ""
+"A felhasznált játékadatok részletességének beállítása. A nagyobb értékek "
+"több RAM-ot használnak, de több információt tartalmaznak. Minden szint "
+"ugyanúgy vezet."
 
 #, csharp-format
 msgid "found {0} node"
 msgid_plural "found {0} nodes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{0} csomópontot találtunk"
+msgstr[1] "{0} csomópontot találtunk"
 
 msgid "Open Source"
-msgstr ""
+msgstr "Nyílt forráskód"
 
 #, csharp-format
 msgid "<span class=\"font-semibold\">{0}</span> until {1}"
-msgstr ""
+msgstr "<span class=\"font-semibold\">{0}</span> – {1}"
 
 msgid "Did you remember to restart after installing them?"
-msgstr ""
+msgstr "Emlékszik rá, hogy telepítésük után újraindította az alkalmazást?"
 
 msgid ""
 "User folder paths are hidden automatically. Review the log for other "
 "personal information before sending."
 msgstr ""
+"A felhasználói mappák útvonalai automatikusan elrejtésre kerülnek. Küldés "
+"előtt ellenőrizze a naplót egyéb személyes információk szempontjából."
 
 msgid "Volume"
 msgstr "Hangerő"
 
 #, csharp-format
 msgid "Parsing sector {0} of {1}..."
-msgstr ""
+msgstr "Szektor elemzése: {0} / {1}..."
 
 msgid "Unbound"
-msgstr ""
+msgstr "Nincs hozzárendelve"
 
 msgid ""
 "ETS2LA uses a control setup that should be similar to real life systems. You "
 "can rebind the default controls on the right side."
 msgstr ""
+"Az ETS2LA a valós rendszerekhez hasonló vezérlési sémát használ. Az "
+"alapértelmezett vezérlőket a jobb oldalon rendelheti át."
 
 #, csharp-format
 msgid "Failed to install latest version of plugin with ID {0}."
 msgstr ""
+"Nem sikerült telepíteni a(z) {0} azonosítójú plugin legfrissebb verzióját."
 
 msgid "I understand, now let me in!"
-msgstr ""
+msgstr "Értem, engedjen be!"
 
 #, csharp-format
 msgid ""
 "If you think this is a bug, please report it in the {0}Discord Server{1} or "
 "on {2}GitHub{3}."
 msgstr ""
+"Ha úgy gondolja, hogy ez hiba, kérjük, jelentse a {0}Discord szerveren{1} "
+"vagy a {2}GitHub-on{3}."
 
 #, csharp-format
 msgid ""
 "You have successfully registered as {0}. Please add the OTP code to your "
 "authentication app."
 msgstr ""
+"Sikeresen regisztrált {0} felhasználónévvel. Kérjük, adja hozzá az OTP-kódot "
+"a hitelesítő alkalmazásához."
 
 msgid "Disable Overlay"
-msgstr ""
+msgstr "Overlay letiltása"
 
 msgid ""
 "The maximum distance at which 3D elements will be rendered. Lowering this "
 "can be used to improve performance on lower-end hardware."
 msgstr ""
+"A maximális távolság, amelyen belül a 3D elemek renderelésre kerülnek. "
+"Csökkentése javíthatja a teljesítményt gyengébb hardveren."
 
 #, csharp-format
 msgid "Fetched {0} plugin from {1}"
 msgid_plural "Fetched {0} plugins from {1}"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{0} plugint kértünk le innen: {1}"
+msgstr[1] "{0} plugint kértünk le innen: {1}"
 
 msgid "Metric"
 msgstr "Metrikus"
@@ -1265,123 +1445,136 @@ msgid ""
 "The font size of the overlay. This can be used to scale the overlay to your "
 "monitor's DPI settings."
 msgstr ""
+"Az overlay betűmérete. Segítségével az overlay a monitor DPI-beállításaihoz "
+"igazítható."
 
 msgid "Error in telemetry update loop."
-msgstr ""
+msgstr "Hiba a telemetria frissítési ciklusában."
 
 msgid ""
 "Internal server error. The server encountered an unexpected condition that "
 "prevented it from fulfilling the request."
 msgstr ""
+"Belső szerverhiba. A szerver váratlan állapotba került, ami miatt nem tudta "
+"teljesíteni a kérést."
 
 #, csharp-format
 msgid "Road template for {0} not found in SII file."
-msgstr ""
+msgstr "A(z) {0} úttípus nem található az SII fájlban."
 
 #, csharp-format
 msgid "Failed to read log file at '{0}': {1}"
-msgstr ""
+msgstr "Nem sikerült beolvasni a naplófájlt innen: '{0}': {1}"
 
 #, csharp-format
 msgid "Updated axis behavior for control: {0} ({1}) to {2}"
-msgstr ""
+msgstr "A(z) {0} ({1}) vezérlő tengelyviselkedése frissítve: {2}"
 
 #, csharp-format
 msgid "Disabled plugin: [bold]{0}[/]"
-msgstr ""
+msgstr "Letiltott plugin: [bold]{0}[/]"
 
 msgid "Continue"
 msgstr "Folytatás"
 
 msgid "Cancel/MODE"
-msgstr ""
+msgstr "Cancel/MODE"
 
 #, csharp-format
 msgid "Failed enable {0}: {1}"
-msgstr ""
+msgstr "Nem sikerült engedélyezni a(z) {0} plugint: {1}"
 
 msgid "Acceleration Response"
-msgstr ""
+msgstr "Gyorsulási válasz"
 
 msgid "Error in parked vehicles update loop."
-msgstr ""
+msgstr "Hiba a parkoló járművek frissítési ciklusában."
 
 msgid "The plugin was enabled successfully."
-msgstr ""
+msgstr "A plugin sikeresen engedélyezve."
 
 msgid ""
 "• If you create an account, we transfer your account information to an "
 "international recipient."
 msgstr ""
+"• Ha fiókot hoz létre, fiókinformációit nemzetközi címzett részére "
+"továbbítjuk."
 
 msgid "Update Settings"
-msgstr ""
+msgstr "Frissítési beállítások"
 
 #, csharp-format
 msgid "<span class=\"font-semibold\">{0}</span> at {1}"
-msgstr ""
+msgstr "<span class=\"font-semibold\">{0}</span> – {1}"
 
 msgid "Normal"
 msgstr "Normál"
 
 msgid "ETS2LA will offset the speedlimit by this amount."
-msgstr ""
+msgstr "Az ETS2LA ennyivel tolja el a sebességhatárt."
 
 msgid "Unknown Control"
-msgstr ""
+msgstr "Ismeretlen vezérlő"
 
 msgid ""
 "When enabled, the overlay will toggle between interaction and non-"
 "interaction mode when you press it's keybind. When disabled, the overlay "
 "will only be interactive while you hold down the keybind."
 msgstr ""
+"Ha engedélyezve van, az overlay a gomb megnyomásakor vált az interakciós és "
+"a nem interakciós mód között. Ha nincs engedélyezve, az overlay csak a gomb "
+"lenyomva tartása közben reagál."
 
 msgid "Latest News"
-msgstr ""
+msgstr "Legfrissebb hírek"
 
 msgid "pounds"
-msgstr ""
+msgstr "font"
 
 #, csharp-format
 msgid "Failed to initialize SDL3 controls backend: {0}"
-msgstr ""
+msgstr "Nem sikerült inicializálni az SDL3 vezérlők háttérrendszerét: {0}"
 
 msgid ""
 "The server cannot find the requested resource. The URL may be misspelled, or "
 "the resource has been removed."
 msgstr ""
+"A szerver nem találja a kért erőforrást. Az URL elírás miatt hibás lehet, "
+"vagy az erőforrást eltávolították."
 
 #, csharp-format
 msgid "Failed to install SDK version '{0}' to '{1}': {2}"
-msgstr ""
+msgstr "Nem sikerült telepíteni a(z) '{0}' SDK-verziót ide: '{1}': {2}"
 
 #, csharp-format
 msgid "Failed to read bundled update source marker: {0}"
-msgstr ""
+msgstr "Nem sikerült beolvasni a beágyazott frissítési forrásjelzőt: {0}"
 
 msgid "liters"
 msgstr "liter"
 
 #, csharp-format
 msgid "No valid versions found for plugin with ID {0}."
-msgstr ""
+msgstr "Nem található érvényes verzió a(z) {0} azonosítójú pluginhoz."
 
 msgid ""
 "Will disable ETS2LA's assists when pressed. If assists are already disabled, "
 "this key will switch between driving modes."
 msgstr ""
+"Megnyomva letiltja az ETS2LA asszisztenseit. Ha az asszisztensek már ki "
+"vannak kapcsolva, ez a gomb a vezetési módok között vált."
 
 #, csharp-format
 msgid "Failed to save settings to cloud: {0}"
-msgstr ""
+msgstr "Nem sikerült menteni a beállításokat a felhőbe: {0}"
 
 msgid "Binding thread started with no control to bind."
-msgstr ""
+msgstr "A hozzárendelési szál vezérlő nélkül indult."
 
 #, csharp-format
 msgid ""
 "Installation at '{0}' is not currently running, waiting for load of profile."
-msgstr ""
+msgstr "A(z) '{0}' telepítés jelenleg nem fut, a profil betöltésére vár."
 
 msgid "Downloading Update"
 msgstr "Frissítés letöltése"
@@ -1390,18 +1583,21 @@ msgid ""
 "When enabled, your settings will be automatically saved to the cloud when "
 "you exit ETS2LA."
 msgstr ""
+"Ha engedélyezve van, a beállításai automatikusan mentésre kerülnek a "
+"felhőbe, amikor kilép az ETS2LA-ból."
 
 msgid "Simplified Graphics"
-msgstr ""
+msgstr "Egyszerűsített grafika"
 
 msgid "Failed to log in. Please check your credentials and try again."
 msgstr ""
+"Nem sikerült bejelentkezni. Kérjük, ellenőrizze az adatait, és próbálja újra."
 
 msgid "Steering Sensitivity"
-msgstr ""
+msgstr "Kormányérzékenység"
 
 msgid "Disabled"
-msgstr ""
+msgstr "Letiltva"
 
 #, csharp-format
 msgid "{0}"
@@ -1409,20 +1605,20 @@ msgstr "{0}"
 
 msgid ""
 "This might take a while depending on your internet connection and the source."
-msgstr ""
+msgstr "Ez az internetkapcsolatától és a forrástól függően eltarthat egy ideig."
 
 msgid "No updates available."
 msgstr "Nincs elérhető frissítés."
 
 msgid "Please log in to use the chatbot."
-msgstr ""
+msgstr "Kérjük, jelentkezzen be a chatbot használatához."
 
 #, csharp-format
 msgid "Error rendering overlay: {0}"
-msgstr ""
+msgstr "Hiba az overlay renderelésekor: {0}"
 
 msgid "You may need to restart the game to apply this change."
-msgstr ""
+msgstr "A változás érvényesüléséhez újra kell indítania a játékot."
 
 msgid "Off"
 msgstr "Kikapcsolva"
@@ -1432,151 +1628,158 @@ msgstr "L"
 
 msgid ""
 "An error occurred while trying to log in. Please try again later. Error: "
-msgstr ""
+msgstr "Hiba történt a bejelentkezés során. Kérjük, próbálja később. Hiba: "
 
 msgid "Installing..."
 msgstr "Telepítés..."
 
 msgid "Failed to add game"
-msgstr ""
+msgstr "Nem sikerült hozzáadni a játékot"
 
 #, csharp-format
 msgid "Font file not found at {0}"
-msgstr ""
+msgstr "A betűtípusfájl nem található itt: {0}"
 
 msgid "No release notes available."
-msgstr ""
+msgstr "Nem érhetők el kiadási megjegyzések."
 
 msgid "Changelog"
-msgstr ""
+msgstr "Változásnapló"
 
 #, csharp-format
 msgid "Detected a switch to {0}, waiting for its game data to be parsed."
-msgstr ""
+msgstr "Váltás észlelve erre: {0}, várakozás a játékadatainak elemzésére."
 
 #, csharp-format
 msgid "Currently running at {0} FPS."
-msgstr ""
+msgstr "Jelenleg {0} FPS-en fut."
 
 msgid "Mod Excluded"
-msgstr ""
+msgstr "Mod kizárva"
 
 #, csharp-format
 msgid "Version {0} not found for plugin with ID {1}."
-msgstr ""
+msgstr "A(z) {0} verzió nem található a(z) {1} azonosítójú pluginhoz."
 
 msgid ""
 "An error occurred while trying to log out. Please try again later. Error: "
-msgstr ""
+msgstr "Hiba történt a kijelentkezés során. Kérjük, próbálja később. Hiba: "
 
 msgid "Invalid file"
-msgstr ""
+msgstr "Érvénytelen fájl"
 
 msgid "Login Successful"
-msgstr ""
+msgstr "Bejelentkezés sikeres"
 
 #, csharp-format
 msgid "Discovered {0} library in total"
 msgid_plural "Discovered {0} libraries in total."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{0} könyvtárat találtunk összesen"
+msgstr[1] "{0} könyvtárat találtunk összesen"
 
 msgid "Console"
 msgstr "Konzol"
 
 msgid "The game has been added successfully."
-msgstr ""
+msgstr "A játék sikeresen hozzáadva."
 
 msgid ""
 "The server could not understand the request due to invalid syntax or "
 "corrupted request data."
 msgstr ""
+"A szerver nem értette a kérést érvénytelen szintaxis vagy sérült kérésadatok "
+"miatt."
 
 #, csharp-format
 msgid "No versions available for plugin with ID {0}."
-msgstr ""
+msgstr "Nincs elérhető verzió a(z) {0} azonosítójú pluginhoz."
 
 #, csharp-format
 msgid ""
 "Manually added game at '{0}' no longer contains a game executable, skipping."
 msgstr ""
+"A(z) '{0}' helyen kézzel hozzáadott játék már nem tartalmaz játék futtatható "
+"fájlt, kihagyva."
 
 msgid "Logout Error"
-msgstr ""
+msgstr "Kijelentkezési hiba"
 
 msgid "Don't have an account?<br/>Register a new one now, no emails required!"
-msgstr ""
+msgstr "Nincs fiókja?<br/>Regisztráljon most, e-mail cím nem szükséges!"
 
 #, csharp-format
 msgid "Found {0} game installation."
 msgid_plural "Found {0} game installations."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{0} játéktelepítést találtunk."
+msgstr[1] "{0} játéktelepítést találtunk."
 
 msgid "Scientific"
-msgstr ""
+msgstr "Tudományos"
 
 msgid "Waiting..."
 msgstr "Várakozás..."
 
 msgid "hide"
-msgstr ""
+msgstr "elrejtés"
 
 #, csharp-format
 msgid "Update available: {0}"
 msgstr "Frissítés elérhető: {0}"
 
 msgid "Error in traffic update loop."
-msgstr ""
+msgstr "Hiba a forgalom frissítési ciklusában."
 
 #, csharp-format
 msgid "Error in plugin {0} Tick: {1}"
-msgstr ""
+msgstr "Hiba a(z) {0} plugin Tick ciklusában: {1}"
 
 msgid ""
 "To get started fast, you can install our <span class=\"text-text-accent font-"
 "bold\">recommended</span> plugins. These contain everything you need to get "
 "driving."
 msgstr ""
+"A gyors kezdéshez telepítheti az <span class=\"text-text-accent font-bold\""
+">ajánlott</span> pluginokat. Ezek mindent tartalmaznak, ami a vezetéshez "
+"kell."
 
 #, csharp-format
 msgid "An error occurred while loading map data: {0}"
-msgstr ""
+msgstr "Hiba történt a térképadatok betöltésekor: {0}"
 
 msgid "The selected game executable was not found."
-msgstr ""
+msgstr "A kiválasztott játék futtatható fájl nem található."
 
 msgid "No update available."
-msgstr ""
+msgstr "Nem érhető el frissítés."
 
 #, csharp-format
 msgid "Loaded library plugin: [gray]{0}[/] from [gray]{1}[/]."
-msgstr ""
+msgstr "Betöltött könyvtár-plugin: [gray]{0}[/] innen: [gray]{1}[/]."
 
 msgid "Backup on Exit"
-msgstr ""
+msgstr "Mentés kilépéskor"
 
 msgid "Enter the OTP generated by your authenticator app."
-msgstr ""
+msgstr "Adja meg a hitelesítő alkalmazása által generált OTP-kódot."
 
 #, csharp-format
 msgid "The username {0} is reserved. Please choose a different username."
-msgstr ""
+msgstr "A(z) {0} felhasználónév foglalt. Kérjük, válasszon másikat."
 
 msgid "Select the game you wish to start."
-msgstr ""
+msgstr "Válassza ki az indítani kívánt játékot."
 
 msgid "Speed Limits"
-msgstr ""
+msgstr "Sebességhatárok"
 
 msgid "Responsiveness"
-msgstr ""
+msgstr "Reagálóképesség"
 
 msgid "Parsing Map Data"
-msgstr ""
+msgstr "Térképadatok elemzése"
 
 msgid "SDKs need to be installed."
-msgstr ""
+msgstr "Az SDK-kat telepíteni kell."
 
 msgid "Hide Installed"
 msgstr "Telepített elrejtése"
@@ -1585,6 +1788,8 @@ msgid ""
 "Cannot load settings from cloud: User is not logged in or JWT token is "
 "missing."
 msgstr ""
+"Nem lehet betölteni a beállításokat a felhőből: a felhasználó nincs "
+"bejelentkezve, vagy hiányzik a JWT token."
 
 msgid "Failed to initialize overlay, OpenGL initialization failed."
 msgstr ""
@@ -1594,32 +1799,43 @@ msgstr ""
 #, csharp-format
 msgid "Plugin '{0}' is missing its DLL at '{1}' and has been removed."
 msgstr ""
+"A(z) '{0}' plugin hiányolja a(z) '{1}' helyen lévő DLL-jét, ezért "
+"eltávolításra került."
 
 msgid ""
 "Increases the current target speed by one step. If assists are disabled, "
 "this key acts like RES. Meaning it will resume the last set target speed. If "
 "a last target speed was not set, this key acts like SET."
 msgstr ""
+"Egy lépéssel növeli az aktuális célsebességet. Ha az asszisztensek ki vannak "
+"kapcsolva, ez a gomb a RES funkciót tölti be: visszaállítja a legutóbb "
+"beállított célsebességet. Ha korábban nem volt célsebesség, a SET funkciót "
+"látja el."
 
 msgid "Account"
 msgstr "Fiók"
 
 msgid "Translate News Articles"
-msgstr ""
+msgstr "Hírcikkek fordítása"
 
 #, csharp-format
 msgid "Found {0} (version: {1}) at '{2}'"
-msgstr ""
+msgstr "Megtalálva: {0} (verzió: {1}) itt: '{2}'"
 
 msgid ""
 "We can render elements in the game world using the overlay. This will use "
 "additional CPU and GPU resources."
 msgstr ""
+"Az overlay segítségével elemeket renderelhetünk a játékvilágban. Ez további "
+"CPU- és GPU-erőforrásokat használ."
 
 msgid ""
 "Select which traffic rules ETS2LA should obey. More might be added later, "
 "and all plugins won't necessarily support all rules."
 msgstr ""
+"Válassza ki, mely közlekedési szabályokat tartsa be az ETS2LA. Később "
+"továbbiak kerülhetnek hozzá, és nem minden plugin támogat majd minden "
+"szabályt."
 
 msgid "kilometers per hour"
 msgstr "kilométer per óra"
@@ -1627,42 +1843,49 @@ msgstr "kilométer per óra"
 #, csharp-format
 msgid "Control with ID '{0}' not found for event unsubscription."
 msgstr ""
+"A(z) '{0}' azonosítójú vezérlő nem található az esemény-leiratkozás "
+"törléséhez."
 
 msgid "Share log"
-msgstr ""
+msgstr "Napló megosztása"
 
 #, csharp-format
 msgid ""
 "An error occurred while unpacking mod '{0}'. Parsing will continue, however "
 "information contained in this mod won't be available to ETS2LA."
 msgstr ""
+"Hiba történt a(z) '{0}' mod kibontásakor. Az elemzés folytatódik, de a "
+"modban lévő információk nem lesznek elérhetők az ETS2LA számára."
 
 msgid "Chatbot"
-msgstr ""
+msgstr "Chatbot"
 
 #, csharp-format
 msgid "Binding {0}"
-msgstr ""
+msgstr "Hozzárendelés: {0}"
 
 #, csharp-format
 msgid "Failed to unload plugin load context: {0}"
-msgstr ""
+msgstr "Nem sikerült kirakni a plugin betöltési környezetét: {0}"
 
 #, csharp-format
 msgid "No download URL found for plugin with ID {0} in region {1}."
 msgstr ""
+"Nem található letöltési URL a(z) {0} azonosítójú pluginhoz a(z) {1} régióban."
 
 msgid ""
 "Changing the display language requires a restart of ETS2LA to take effect. "
 "Restart now?"
 msgstr ""
+"A felületi nyelv módosításához újra kell indítani az ETS2LA-t. Újraindítja "
+"most?"
 
 #, csharp-format
 msgid "Update to {0} from {1}"
-msgstr ""
+msgstr "Frissítés erre: {0} innen: {1}"
 
 msgid "Open Externally"
-msgstr ""
+msgstr "Megnyitás külső alkalmazásban"
 
 msgid "Restarting ETS2LA..."
 msgstr "ETS2LA újraindítása..."
@@ -1671,7 +1894,7 @@ msgid "ETS2LA is running."
 msgstr "Az ETS2LA fut."
 
 msgid "Warnings"
-msgstr ""
+msgstr "Figyelmeztetések"
 
 msgid "Restart"
 msgstr "Újraindítás"
@@ -1688,6 +1911,8 @@ msgstr "lbs"
 #, csharp-format
 msgid "Tried to disable {0}, but it was not found among loaded plugins."
 msgstr ""
+"Megpróbálta letiltani a(z) {0} plugint, de nem található a betöltött "
+"pluginok között."
 
 msgid "Full Self-Driving"
 msgstr "Teljes önvezetés"
@@ -1700,18 +1925,20 @@ msgid ""
 "Tried to change update source to '{0}', but it was not found among available "
 "sources."
 msgstr ""
+"Megpróbálta a frissítési forrást a(z) '{0}' értékre váltani, de nem "
+"található az elérhető források között."
 
 msgid "Error Checking for Updates"
-msgstr ""
+msgstr "Hiba a frissítések keresésekor"
 
 msgid "Speed Limit"
 msgstr "Sebességhatár"
 
 msgid "Vision Cameras"
-msgstr ""
+msgstr "Kamera-képek"
 
 msgid "This page hasn't been created yet, but it's coming <i>soon</i>."
-msgstr ""
+msgstr "Ez az oldal még nem készült el, de <i>hamarosan</i> érkezik."
 
 #, csharp-format
 msgid "This might take a while... ({0}/{1})"
@@ -1721,16 +1948,20 @@ msgid ""
 "Please complete this <span class=\"text-text-accent font-bold\">short</span> "
 "onboarding process to get started."
 msgstr ""
+"Kérjük, fejezze be ezt a <span class=\"text-text-accent font-bold\">rövid</"
+"span> bevezető folyamatot a kezdéshez."
 
 msgid "Remember!"
 msgstr "Ne feledd!"
 
 msgid "Disable All"
-msgstr ""
+msgstr "Összes letiltása"
 
 msgid ""
 "Failed to fetch available plugins. Please check your internet connection."
 msgstr ""
+"Nem sikerült lekérni az elérhető pluginokat. Kérjük, ellenőrizze az "
+"internetkapcsolatát."
 
 msgid "feet"
 msgstr "láb"
@@ -1738,28 +1969,30 @@ msgstr "láb"
 #, csharp-format
 msgid "Overlay is disabled in settings, skipping window registration for {0}."
 msgstr ""
+"Az overlay le van tiltva a beállításokban, a(z) {0} ablakregisztrációja "
+"kihagyva."
 
 msgid "Audio Settings"
-msgstr ""
+msgstr "Hangbeállítások"
 
 msgid "Backup"
-msgstr ""
+msgstr "Mentés"
 
 msgid "Request cancelled."
-msgstr ""
+msgstr "A kérés megszakítva."
 
 msgid "Registration Failed"
-msgstr ""
+msgstr "Regisztráció sikertelen"
 
 msgid "Please close the game before continuing with the onboarding process."
-msgstr ""
+msgstr "Kérjük, zárja be a játékot a bevezető folyamat folytatása előtt."
 
 msgid "Registration Successful"
-msgstr ""
+msgstr "Regisztráció sikeres"
 
 #, csharp-format
 msgid "Your username must be at most {0} characters long."
-msgstr ""
+msgstr "A felhasználónév legfeljebb {0} karakter hosszú lehet."
 
 #, csharp-format
 msgid "Successfully installed plugin {0} ({1}, {2})"
@@ -1767,20 +2000,21 @@ msgstr "Plugin sikeresen telepítve {0} ({1}, {2})"
 
 #, csharp-format
 msgid "Installation at '{0}' has already been parsed."
-msgstr ""
+msgstr "A(z) '{0}' telepítés elemzése már megtörtént."
 
 msgid "Increase/RES"
-msgstr ""
+msgstr "Increase/RES"
 
 #, csharp-format
 msgid "Failed to acquire joystick [gray italic]({0})[/]: {1}"
-msgstr ""
+msgstr "Nem sikerült elérni a joystickot [gray italic]({0})[/]: {1}"
 
 msgid "Far"
 msgstr "Távol"
 
 msgid "For now, please contact us on GitHub or Discord."
 msgstr ""
+"Egyelőre kérjük, vegye fel velünk a kapcsolatot a GitHubon vagy a Discordon."
 
 msgid "K"
 msgstr "K"
@@ -1792,25 +2026,27 @@ msgid ""
 "If you see a fully black screen, see the FAQ at <span class=\"description "
 "hover:underline\">ets2la.com</span>."
 msgstr ""
+"Ha teljesen fekete képernyőt lát, olvassa el a GYIK-et itt: <span class="
+"\"description hover:underline\">ets2la.com</span>."
 
 msgid "Settings"
 msgstr "Beállítások"
 
 msgid "Error Loading File"
-msgstr ""
+msgstr "Hiba a fájl betöltésekor"
 
 #, csharp-format
 msgid "A new update is available: {0}"
 msgstr "Új frissítés elérhető: {0}"
 
 msgid "Force Base Map Name"
-msgstr ""
+msgstr "Alaptérképnév kényszerítése"
 
 msgid "Experiments"
-msgstr ""
+msgstr "Kísérletek"
 
 msgid "Backup Settings"
-msgstr ""
+msgstr "Mentési beállítások"
 
 msgid "gallons"
 msgstr "gallon"
@@ -1819,7 +2055,7 @@ msgid "m"
 msgstr "m"
 
 msgid "SDKs are currently installed."
-msgstr ""
+msgstr "Az SDK-k jelenleg telepítve vannak."
 
 msgid "Restart Required"
 msgstr "Újraindítás szükséges"
@@ -1829,28 +2065,30 @@ msgstr "Értettem"
 
 #, csharp-format
 msgid "No map data found for installation at '{0}'. Is the installation valid?"
-msgstr ""
+msgstr "Nem található térképadat a(z) '{0}' telepítéshez. Érvényes a telepítés?"
 
 msgid "Please log in before using the chatbot."
-msgstr ""
+msgstr "Kérjük, jelentkezzen be a chatbot használata előtt."
 
 #, csharp-format
 msgid "Error rendering context menu for window {0}: {1}"
-msgstr ""
+msgstr "Hiba a(z) {0} ablak helyi menüjének renderelésekor: {1}"
 
 msgid "Audio playback canceled"
-msgstr ""
+msgstr "Hanglejátszás megszakítva"
 
 msgid ""
 "Our application is regularly stolen and cloned by vibe coders. If you have "
 "paid for access, you may have been scammed."
 msgstr ""
+"Az alkalmazásunkat rendszeresen ellopják és lemásolják vibe coderek. Ha "
+"fizetett a hozzáférésért, előfordulhat, hogy átverték."
 
 msgid "kilograms"
 msgstr "kilogramm"
 
 msgid "Username Taken"
-msgstr ""
+msgstr "A felhasználónév foglalt"
 
 msgid "ft"
 msgstr "ft"
@@ -1860,31 +2098,37 @@ msgid ""
 "Failed to clean plugin shadow directory [gray]{0}[/], it will be removed on "
 "the next startup: {1}"
 msgstr ""
+"Nem sikerült megtisztítani a pluginárnyék-könyvtárat [gray]{0}[/], a "
+"következő indításkor eltávolításra kerül: {1}"
 
 #, csharp-format
 msgid "Cannot enable plugin {0} because dependency {1} failed to enable."
 msgstr ""
+"Nem engedélyezhető a(z) {0} plugin, mert a(z) {1} függőség engedélyezése "
+"sikertelen volt."
 
 #, csharp-format
 msgid "Discovered {0} manually installed library"
 msgid_plural "Discovered {0} manually installed libraries."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{0} kézzel telepített könyvtárat fedeztünk fel"
+msgstr[1] "{0} kézzel telepített könyvtárat fedeztünk fel"
 
 msgid "Max Render Distance"
-msgstr ""
+msgstr "Maximális renderelési távolság"
 
 msgid ""
 "Gateway timeout. The server was acting as a gateway or proxy and did not "
 "receive a timely response from the upstream server."
 msgstr ""
+"Átjáró időtúllépés. A szerver átjáróként vagy proxiként működve nem kapott "
+"időben választ a felsőbb szervertől."
 
 msgid "psi"
 msgstr "psi"
 
 #, csharp-format
 msgid "An error occurred while loading file '{0}': {1}"
-msgstr ""
+msgstr "Hiba történt a(z) '{0}' fájl betöltésekor: {1}"
 
 msgid "Next/OK"
 msgstr "Tovább/OK"
@@ -1894,37 +2138,46 @@ msgid ""
 "if you use 3rd party plugins. Select Yes to continue anyway and accept the "
 "risk."
 msgstr ""
+"Az ETS2LA rendszergazdaként fut. Ez veszélyezteti a rendszert, ha harmadik "
+"féltől származó pluginokat használ. Válassza az Igen lehetőséget a "
+"folytatáshoz és a kockázat elfogadásához."
 
 msgid "Recommended Plugins"
 msgstr "Ajánlott pluginok"
 
 msgid "Failed to remove account. Please try again."
-msgstr ""
+msgstr "Nem sikerült eltávolítani a fiókot. Kérjük, próbálja újra."
 
 msgid "Game added"
-msgstr ""
+msgstr "Játék hozzáadva"
 
 msgid ""
 "The maximum speed ETS2LA will accelerate to. It might still drift over this "
 "limit due to momentum."
 msgstr ""
+"Az a maximális sebesség, amire az ETS2LA gyorsít. A lendület miatt ettől még "
+"kissé túllépheti ezt a határt."
 
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Adatvédelmi irányelvek"
 
 #, csharp-format
 msgid "You are permanently banned.<br/>Reason: {0}"
-msgstr ""
+msgstr "Véglegesen kitiltva.<br/>Ok: {0}"
 
 #, csharp-format
 msgid "Unloading parsed map data for installation at '{0}'"
-msgstr ""
+msgstr "A(z) '{0}' telepítés elemzett térképadatainak kiürítése"
 
 msgid ""
 "Some mods implement additional maps like japan.mbd or russia.mbd. If you "
 "find your mods are not loading properly, try enabling this option. This is "
 "known to be required for RusMap."
 msgstr ""
+"Egyes modok további térképeket valósítanak meg, például japan.mbd vagy "
+"russia.mbd. Ha úgy tapasztalja, hogy a modjai nem töltődnek be megfelelően, "
+"próbálja engedélyezni ezt a beállítást. Ez a RusMap esetében bizonyítottan "
+"szükséges."
 
 msgid "Extreme"
 msgstr "Extrém"
@@ -1934,215 +2187,241 @@ msgid ""
 "Cannot uninstall plugin with ID {0} because the following installed plugins "
 "depend on it: {1}"
 msgstr ""
+"Nem távolítható el a(z) {0} azonosítójú plugin, mert a következő telepített "
+"pluginok függnek tőle: {1}"
 
 #, csharp-format
 msgid ""
 "You are currently logged in as <span class=\"text-text-l\">{0}</span>. [{1}]"
 msgstr ""
+"Jelenleg <span class=\"text-text-l\">{0}</span> felhasználóként van "
+"bejelentkezve. [{1}]"
 
 msgid "Restore from Cloud"
-msgstr ""
+msgstr "Visszaállítás a felhőből"
 
 msgid ""
 "We will pause the game when we detect instability or the steering is "
 "unresponsive / disables itself for other reasons."
 msgstr ""
+"Szüneteltetjük a játékot, ha instabilitást észlelünk, vagy a kormányzás nem "
+"reagál, illetve egyéb okból letiltja magát."
 
 msgid ""
 "Render the vision cameras in the game world. This is useful for debugging, "
 "but can cause performance issues."
 msgstr ""
+"A kamera-képek renderelése a játékvilágban. Ez hibakereséshez hasznos, de "
+"teljesítményproblémákat okozhat."
 
 #, csharp-format
 msgid "Deleted '{0}'"
-msgstr ""
+msgstr "Törölve: '{0}'"
 
 msgid "Open SDK Settings"
-msgstr ""
+msgstr "SDK-beállítások megnyitása"
 
 #, csharp-format
 msgid "Target Speed: <span class=\"text-text-accent font-bold\">{0} {1}</span>"
-msgstr ""
+msgstr "Célsebesség: <span class=\"text-text-accent font-bold\">{0} {1}</span>"
 
 #, csharp-format
 msgid "Error initializing memory mapped file: {0}"
-msgstr ""
+msgstr "Hiba a memóriába leképezett fájl inicializálásakor: {0}"
 
 #, csharp-format
 msgid "Assist Mode: <span class=\"text-text-accent font-bold\">{0}</span>"
-msgstr ""
+msgstr "Asszisztens mód: <span class=\"text-text-accent font-bold\">{0}</span>"
 
 #, csharp-format
 msgid "Failed to load plugin from [gray]{0}[/]: {1}"
-msgstr ""
+msgstr "Nem sikerült betölteni a plugint innen: [gray]{0}[/]: {1}"
 
 msgid "View Public Telemetry"
-msgstr ""
+msgstr "Nyilvános telemetria megtekintése"
 
 msgid "Adjust the volume of the audio output."
-msgstr ""
+msgstr "A hangkimenet hangerejének beállítása."
 
 msgid "Thinking..."
-msgstr ""
+msgstr "Gondolkodom..."
 
 #, csharp-format
 msgid ""
 "Selected update source '{0}' not found, defaulting to first available source."
 msgstr ""
+"A kiválasztott frissítési forrás '{0}' nem található, az első elérhető "
+"forrás használata."
 
 msgid "SET Behaviour"
-msgstr ""
+msgstr "SET viselkedése"
 
 #, csharp-format
 msgid "Registered control: {0} [gray italic]({1})[/]"
-msgstr ""
+msgstr "Regisztrált vezérlő: {0} [gray italic]({1})[/]"
 
 msgid "Keybind is Toggle"
-msgstr ""
+msgstr "A gomb kapcsolóként működik"
 
 msgid ""
 "You'll have to reinstall the SDK for <span class=\"text-text-accent font-"
 "bold\">every game update</span>. You'll find the installation page in the "
 "settings."
 msgstr ""
+"Az SDK-t <span class=\"text-text-accent font-bold\">minden játékfrissítés</"
+"span> után újra kell telepítenie. A telepítési oldalt a beállításokban "
+"találja."
 
 msgid "Please see the logs for more information."
-msgstr ""
+msgstr "Kérjük, további információkért tekintse meg a naplókat."
 
 msgid "Start Game"
-msgstr ""
+msgstr "Játék indítása"
 
 msgid "Binding Timed Out"
-msgstr ""
+msgstr "Hozzárendelés időtúllépés"
 
 msgid "Thank you to the following people for their ongoing support:"
-msgstr ""
+msgstr "Köszönet a következő személyeknek folyamatos támogatásukért:"
 
 msgid "Changes will take effect after restarting the application."
-msgstr ""
+msgstr "A változások az alkalmazás újraindítása után lépnek érvénybe."
 
 msgid "Use this button to extend the sidebar."
-msgstr ""
+msgstr "Ezzel a gombbal bővítheti az oldalsávot."
 
 msgid "Lane Assist Only"
-msgstr ""
+msgstr "Csak sávtartó"
 
 msgid ""
 "This is a highly experimental program. ETS2LA is not perfect, and you will "
 "find issues with it's driving and safety. <span class=\"text-text-accent "
 "font-bold\">Do not leave ETS2LA unattended, especially in multiplayer.</span>"
 msgstr ""
+"Ez egy nagyon kísérleti program. Az ETS2LA nem tökéletes, és problémákat fog "
+"találni a vezetésben és a biztonságban. <span class=\"text-text-accent font-"
+"bold\">Ne hagyja felügyelet nélkül az ETS2LA-t, különösen többjátékos "
+"módban.</span>"
 
 msgid "Scammer Notice"
-msgstr ""
+msgstr "Csalásfigyelmeztetés"
 
 #, csharp-format
 msgid "Tried to enable {0}, but it was not found among loaded plugins."
 msgstr ""
+"Megpróbálta engedélyezni a(z) {0} plugint, de nem található a betöltött "
+"pluginok között."
 
 #, csharp-format
 msgid "Failed to load settings from cloud: {0}"
-msgstr ""
+msgstr "Nem sikerült betölteni a beállításokat a felhőből: {0}"
 
 msgid ""
 "Parsing will continue, however information contained in this file won't be "
 "available to ETS2LA."
 msgstr ""
+"Az elemzés folytatódik, de a fájlban lévő információk nem lesznek elérhetők "
+"az ETS2LA számára."
 
 msgid "No options selected"
-msgstr ""
+msgstr "Nincs kiválasztott opció"
 
 msgid "The selected file is not a core.scs file."
-msgstr ""
+msgstr "A kiválasztott fájl nem core.scs fájl."
 
 msgid "Manual Backup and Restore"
-msgstr ""
+msgstr "Kézi mentés és visszaállítás"
 
 msgid "You have successfully logged out."
-msgstr ""
+msgstr "Sikeresen kijelentkezett."
 
 msgid "This game was found at"
-msgstr ""
+msgstr "Ez a játék itt található"
 
 msgid "Translated by:"
 msgstr "Fordítók:"
 
 msgid "Data Quality"
-msgstr ""
+msgstr "Adatminőség"
 
 msgid "Overlay"
 msgstr "Overlay"
 
 #, csharp-format
 msgid "Error in AR OpenGL pass: {0}"
-msgstr ""
+msgstr "Hiba az AR OpenGL-passban: {0}"
 
 msgid "General"
 msgstr "Általános"
 
 #, csharp-format
 msgid "Failed to uninstall SDK from '{0}' to '{1}': {2}"
-msgstr ""
+msgstr "Nem sikerült eltávolítani az SDK-t innen: '{0}' ide: '{1}': {2}"
 
 #, csharp-format
 msgid "Inner Exception: {0}"
-msgstr ""
+msgstr "Belső kivétel: {0}"
 
 #, csharp-format
 msgid "Plugin with ID {0} not found."
 msgstr "A plugin (ID {0}) nem találva."
 
 msgid "One Time Password"
-msgstr ""
+msgstr "Egyszeri jelszó"
 
 msgid "Units and Language"
-msgstr ""
+msgstr "Mértékegységek és nyelv"
 
 #, csharp-format
 msgid "Loaded plugin: [gray]{0}[/] from [gray]{1}[/]."
-msgstr ""
+msgstr "Betöltött plugin: [gray]{0}[/] innen: [gray]{1}[/]."
 
 msgid ""
 "The monitor ETS2LA's overlay will be displayed on. If you have multiple "
 "monitors, you can select which one to use here. Please select the monitor "
 "the game is running on, and ensure the game is in fullscreen."
 msgstr ""
+"Az a monitor, amelyen az ETS2LA overlay-e megjelenik. Ha több monitora van, "
+"itt kiválaszthatja, melyiket használja. Kérjük, válassza azt a monitort, "
+"amelyen a játék fut, és győződjön meg arról, hogy a játék teljes képernyős."
 
 msgid ""
 "You do not have permission to access this resource. The server understood "
 "the request but refuses to authorize it."
 msgstr ""
+"Nincs jogosultsága az erőforrás eléréséhez. A szerver megértette a kérést, "
+"de megtagadja az engedélyezést."
 
 msgid "Registration Error"
-msgstr ""
+msgstr "Regisztrációs hiba"
 
 msgid "Display Language"
 msgstr "Felület nyelve"
 
 msgid "Speedlimit Offset"
-msgstr ""
+msgstr "Sebességhatár-eltolás"
 
 #, csharp-format
 msgid "Changed update source to '{0}'."
-msgstr ""
+msgstr "A frissítési forrás módosítva: '{0}'."
 
 #, csharp-format
 msgid "Removing manually added installation at '{0}'"
-msgstr ""
+msgstr "A(z) '{0}' helyen kézzel hozzáadott telepítés eltávolítása"
 
 #, csharp-format
 msgid "Initializing GLFW Version: {0}"
 msgstr "GLFW inicializálása, verzió: {0}"
 
 msgid "Render Vision Cameras"
-msgstr ""
+msgstr "Kamera-képek renderelése"
 
 #, csharp-format
 msgid "Failed to unpack mod '{0}'"
-msgstr ""
+msgstr "Nem sikerült kibontani a(z) '{0}' modot"
 
 msgid "Imperial"
-msgstr ""
+msgstr "Angolszász"
 
 msgid "Unpacking Mods"
 msgstr "Modok kibontása"
@@ -2152,24 +2431,24 @@ msgstr "m/s"
 
 #, csharp-format
 msgid "The username {0} is already taken. Please choose a different username."
-msgstr ""
+msgstr "A(z) {0} felhasználónév már foglalt. Kérjük, válasszon másikat."
 
 #, csharp-format
 msgid "Click to {0} this window"
-msgstr ""
+msgstr "Kattintson ide az ablak {0} műveletéhez"
 
 #, csharp-format
 msgid "Error rendering interaction mode window controls: {0}"
-msgstr ""
+msgstr "Hiba az interakciós mód ablakvezérlőinek renderelésekor: {0}"
 
 msgid "Overlay free CPU time percentage"
-msgstr ""
+msgstr "Az overlay szabad CPU-idejének százaléka"
 
 msgid "Invalid directory"
 msgstr "Érvénytelen mappa"
 
 msgid "Logout"
-msgstr ""
+msgstr "Kijelentkezés"
 
 msgid "Starting download..."
 msgstr "Letöltés indítása..."
@@ -2178,57 +2457,66 @@ msgid "High"
 msgstr "Magas"
 
 msgid "Game is still running"
-msgstr ""
+msgstr "A játék még fut"
 
 msgid "Final Disclaimer <span class=\"description\">1/2</span>"
-msgstr ""
+msgstr "Záró nyilatkozat <span class=\"description\">1/2</span>"
 
 msgid "• ETS2LA Developers, contact@ets2la.com, Poland."
-msgstr ""
+msgstr "• ETS2LA fejlesztők, contact@ets2la.com, Lengyelország."
 
 msgid ""
 "Translate news articles to your selected display language. This may take a "
 "while depending on the number of articles and your internet connection."
 msgstr ""
+"Hírcikkek fordítása a kiválasztott felületi nyelvre. Ez az "
+"internetkapcsolatától és a cikkek számától függően eltarthat egy ideig."
 
 msgid "You are not logged in. Open this page again to login."
-msgstr ""
+msgstr "Nincs bejelentkezve. Nyissa meg újra ezt az oldalt a bejelentkezéshez."
 
 msgid "Only copy this to trusted websites, it can do ANYTHING on your behalf."
-msgstr ""
+msgstr "Csak megbízható webhelyekre másolja, bármit megtehet az Ön nevében."
 
 msgid "Map Data Parsed"
-msgstr ""
+msgstr "Térképadatok elemezve"
 
 msgid ""
 "Adjust the distance ETS2LA will try to maintain from the vehicle in front of "
 "you when using Adaptive Cruise Control."
 msgstr ""
+"Az adaptív tempomat használatakor beállítja azt a távolságot, amit az ETS2LA "
+"igyekszik tartani az előtte lévő járműtől."
 
 msgid "Unknown Version"
 msgstr "Ismeretlen verzió"
 
 msgid "ETS2LA will offset the speedlimit by this percentage."
-msgstr ""
+msgstr "Az ETS2LA ezzel a százalékkal tolja el a sebességhatárt."
 
 msgid ""
 "Your system has less than 20GB of RAM. Extreme data fidelity uses "
 "significant amounts of RAM, and may cause your system to become unstable. "
 "Please select a lower fidelity."
 msgstr ""
+"A rendszerében kevesebb, mint 20 GB RAM van. Az extrém adathűség jelentős "
+"mennyiségű RAM-ot használ, és instabillá teheti a rendszert. Kérjük, "
+"válasszon alacsonyabb hűséget."
 
 #, csharp-format
 msgid "Successfully uninstalled SDK version '{0}' from '{1}'"
-msgstr ""
+msgstr "Sikeresen eltávolítva a(z) '{0}' SDK-verzió innen: '{1}'"
 
 msgid "Desired Speed: "
-msgstr ""
+msgstr "Kívánt sebesség: "
 
 #, csharp-format
 msgid ""
 "Your token will expire on <span class=\"text-text-l\">{0}</span>, you'll be "
 "asked to login again then."
 msgstr ""
+"A tokenje lejár ekkor: <span class=\"text-text-l\">{0}</span>, ezután újra "
+"be kell jelentkeznie."
 
 msgid "meters"
 msgstr "méter"
@@ -2236,11 +2524,11 @@ msgstr "méter"
 msgid ""
 "An error occurred while trying to remove your account. Please try again "
 "later. Error: "
-msgstr ""
+msgstr "Hiba történt a fiók eltávolítása során. Kérjük, próbálja később. Hiba: "
 
 #, csharp-format
 msgid "Deleted old SDK file '{0}'"
-msgstr ""
+msgstr "Régi SDK-fájl törölve: '{0}'"
 
 msgid "°C"
 msgstr "°C"
@@ -2248,18 +2536,18 @@ msgstr "°C"
 #, csharp-format
 msgid "Discovered {0} manually installed plugin."
 msgid_plural "Discovered {0} manually installed plugins."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{0} kézzel telepített plugint fedeztünk fel."
+msgstr[1] "{0} kézzel telepített plugint fedeztünk fel."
 
 msgid ""
 "An error occurred while trying to register. Please try again later. Error: "
-msgstr ""
+msgstr "Hiba történt a regisztráció során. Kérjük, próbálja később. Hiba: "
 
 msgid "Checking for updates..."
 msgstr "Frissítések keresése..."
 
 msgid "No audio output device available"
-msgstr ""
+msgstr "Nem érhető el hangkimeneti eszköz"
 
 msgid "Catalogue"
 msgstr "Katalógus"
@@ -2269,34 +2557,38 @@ msgstr "ETS2LA indítása..."
 
 msgid ""
 "How ETS2LA will warn you about exceeding the speed limit by a major amount."
-msgstr ""
+msgstr "Hogyan figyelmeztessen az ETS2LA jelentős sebességtúllépésre."
 
 #, csharp-format
 msgid "Finished parsing installation at '{0}'"
-msgstr ""
+msgstr "A(z) '{0}' telepítés elemzése befejeződött"
 
 msgid "Assist Level: "
-msgstr ""
+msgstr "Asszisztens szint: "
 
 msgid "View Privacy Policy"
-msgstr ""
+msgstr "Adatvédelmi irányelvek megtekintése"
 
 msgid ""
 "You do not have access to these features. Please log in with an account that "
 "has an active subscription. You can manage your subscription through the "
 "account settings page."
 msgstr ""
+"Nincs hozzáférése ezekhez a funkciókhoz. Kérjük, jelentkezzen be egy aktív "
+"előfizetéssel rendelkező fiókkal. Az előfizetését a fiókbeállítások oldalán "
+"kezelheti."
 
 #, csharp-format
 msgid "Cannot enable plugin {0} because dependency {1} was not found."
 msgstr ""
+"Nem engedélyezhető a(z) {0} plugin, mert a(z) {1} függőség nem található."
 
 #, csharp-format
 msgid "Download progress: {0}% ({1} / {2})"
-msgstr ""
+msgstr "Letöltési folyamat: {0}% ({1} / {2})"
 
 msgid "Keybind Behaviour"
-msgstr ""
+msgstr "Gomb viselkedése"
 
 msgid "Next"
 msgstr "Tovább"
@@ -2305,6 +2597,8 @@ msgid ""
 "Your session has expired or you don't have a connection to our servers. "
 "Please log in again if you wish to use server-side features."
 msgstr ""
+"A munkamenete lejárt, vagy nincs kapcsolata a szerverünkkel. Kérjük, "
+"jelentkezzen be újra, ha szerveroldali funkciókat szeretne használni."
 
 msgid "Demo Window"
 msgstr "Demó ablak"
@@ -2313,99 +2607,115 @@ msgid ""
 "Allow ETS2LA's window to run on Wayland. Wayland might cause compatibility "
 "issues, however you might want to try to enable this option."
 msgstr ""
+"Engedélyezi, hogy az ETS2LA ablaka Waylanden fusson. A Wayland "
+"kompatibilitási problémákat okozhat, de érdemes lehet megpróbálni ezt a "
+"beállítást."
 
 msgid ""
 "Restoring settings from the cloud requires a restart of ETS2LA to take "
 "effect. Restart now?"
 msgstr ""
+"A beállítások felhőből történő visszaállításához újra kell indítani az "
+"ETS2LA-t. Újraindítja most?"
 
 msgid "Help"
 msgstr "Segítség"
 
 #, csharp-format
 msgid "Skipped stale plugin shadow directory [gray]{0}[/]: {1}"
-msgstr ""
+msgstr "Elavult pluginárnyék-könyvtár kihagyva [gray]{0}[/]: {1}"
 
 msgid ""
 "The zoom level of the ETS2LA window. This can be used to scale the window to "
 "your monitor's DPI settings."
 msgstr ""
+"Az ETS2LA ablakának nagyítási szintje. Segítségével az ablak a monitor DPI-"
+"beállításaihoz igazítható."
 
 #, csharp-format
 msgid "You are blocked until {1}.<br/>Reason: {0}"
-msgstr ""
+msgstr "Ki van tiltva eddig: {1}.<br/>Ok: {0}"
 
 msgid "Decrease/SET"
-msgstr ""
+msgstr "Decrease/SET"
 
 msgid "Finished loading plugins"
-msgstr ""
+msgstr "Pluginok betöltése befejeződött"
 
 #, csharp-format
 msgid "Failed to install dependency {0} for plugin {1}."
-msgstr ""
+msgstr "Nem sikerült telepíteni a(z) {0} függőséget a(z) {1} pluginhoz."
 
 msgid "Error in semaphore update loop."
-msgstr ""
+msgstr "Hiba a szemafor frissítési ciklusában."
 
 #, csharp-format
 msgid "Missing dependency: {0}"
-msgstr ""
+msgstr "Hiányzó függőség: {0}"
 
 msgid "Final Disclaimer <span class=\"description\">2/2</span>"
-msgstr ""
+msgstr "Záró nyilatkozat <span class=\"description\">2/2</span>"
 
 msgid "Logout Failed"
-msgstr ""
+msgstr "Kijelentkezés sikertelen"
 
 #, csharp-format
 msgid "Snap to each 10 {0}"
-msgstr ""
+msgstr "Igazítás minden 10 {0} értékhez"
 
 #, csharp-format
 msgid "Created plugin directory: [gray]{0}[/]"
-msgstr ""
+msgstr "Pluginmappa létrehozva: [gray]{0}[/]"
 
 #, csharp-format
 msgid "Enabled plugin: [bold]{0}[/]"
-msgstr ""
+msgstr "Engedélyezett plugin: [bold]{0}[/]"
 
 msgid ""
 "Changing this option requires a restart of ETS2LA to take effect. Restart "
 "now?"
 msgstr ""
+"Ennek a beállításnak a módosításához újra kell indítani az ETS2LA-t. "
+"Újraindítja most?"
 
 msgid "And to those who've decided to remain anonymous!"
-msgstr ""
+msgstr "És azoknak, akik úgy döntöttek, hogy névtelenek maradnak!"
 
 msgid ""
 "We don't sell or transfer your personal data to any third parties, in fact, "
 "we don't even collect it. However, we are still obligated to display and "
 "acquire your consent before proceeding."
 msgstr ""
+"Nem adjuk el és nem továbbítjuk személyes adatait harmadik feleknek, sőt mi "
+"nem is gyűjtjük őket. Ennek ellenére kötelesek vagyunk megjeleníteni és "
+"megszerezni az Ön hozzájárulását a folytatás előtt."
 
 msgid "Plugin Installer"
 msgstr "Plugin telepítő"
 
 #, csharp-format
 msgid "Successfully installed SDK version '{0}' to '{1}'"
-msgstr ""
+msgstr "Sikeresen telepítve a(z) '{0}' SDK-verzió ide: '{1}'"
 
 msgid "All driving assists have been enabled."
-msgstr ""
+msgstr "Minden vezetési asszisztens engedélyezve."
 
 msgid "Display Units: "
-msgstr ""
+msgstr "Mértékegységek megjelenítése: "
 
 msgid ""
 "The language ETS2LA will be displayed at. Translations are provided by the "
 "community, we cannot guarantee their accuracy."
 msgstr ""
+"Az a nyelv, amelyen az ETS2LA megjelenik. A fordításokat a közösség készíti, "
+"pontosságukat nem tudjuk garantálni."
 
 msgid ""
 "Warning: Your system has less than 20GB of RAM. You can only select up to "
 "High."
 msgstr ""
+"Figyelmeztetés: a rendszerében kevesebb, mint 20 GB RAM van. Legfeljebb "
+"Magas szintet választhat."
 
 msgid "Interaction Mode"
 msgstr "Interakciós mód"
@@ -2415,7 +2725,7 @@ msgid "Adding mod: {0}"
 msgstr "Mod hozzáadása: {0}"
 
 msgid "Like ETS2LA?"
-msgstr ""
+msgstr "Tetszik az ETS2LA?"
 
 msgid ""
 "Allows ETS2LA to control throttle and brake using direct memory editing. "
@@ -2423,13 +2733,17 @@ msgid ""
 "tabbed out of the game. If you enable this and it doesn't work, please "
 "report the issue on our Discord server."
 msgstr ""
+"Lehetővé teszi, hogy az ETS2LA közvetlen memóriakonfigurálással vezérelje a "
+"gázt és a féket. Ez nem minden rendszeren működik, de lehetővé teszi a "
+"vezérlést akkor is, ha a játékablak nincs előtérben. Ha engedélyezi, és nem "
+"működik, kérjük, jelentse a Discord szerverünkön."
 
 msgid "Show Plugin Updates"
-msgstr ""
+msgstr "Pluginok frissítéseinek megjelenítése"
 
 #, csharp-format
 msgid "Not all dependencies for plugin {0} are installed."
-msgstr ""
+msgstr "A(z) {0} pluginhoz nem minden függőség van telepítve."
 
 #, csharp-format
 #~ msgid "Latest Version: {0}"
